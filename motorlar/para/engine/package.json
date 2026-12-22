@@ -1,0 +1,12 @@
+{
+  "name": "para-stili-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Money-story paper style: 2D puppet cards in three.js sets + Canvas 2D, frame-exact capture with puppeteer.",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1",
+    "three": "0.170.0"
+  }
+}

@@ -1,0 +1,2672 @@
+{
+ "id": "p01",
+ "ornek_arasi_sn": 4,
+ "kareler": [
+  {
+   "t": 2,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "world map, buildings as lit pillars, green crown",
+   "t_gercek": 4
+  },
+  {
+   "t": 6,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Jensen Huang laughing close-up, name tag, restaurant",
+   "t_gercek": 8
+  },
+  {
+   "t": 10,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang and Alice at dinner table, waiter",
+   "t_gercek": 12
+  },
+  {
+   "t": 14,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "rainy hotel facade at night, establishing",
+   "t_gercek": 16
+  },
+  {
+   "t": 18,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "corkboard, Alice Huang photo, red string, Singapore note",
+   "t_gercek": 20
+  },
+  {
+   "t": 22,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dinner toast, two characters",
+   "t_gercek": 24
+  },
+  {
+   "t": 26,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "hand passes glowing green chip, $1,057,587",
+   "t_gercek": 28
+  },
+  {
+   "t": 30,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: The kind China isn't allowed to have",
+   "t_gercek": 32
+  },
+  {
+   "t": 34,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dinner seen through window, spy-camera viewfinder frame",
+   "t_gercek": 36
+  },
+  {
+   "t": 38,
+   "tur": "bolum_karti",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "desk, top secret folder, Capitol window, title HOW A typing",
+   "t_gercek": 40
+  },
+  {
+   "t": 42,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "night apartment towers, lit windows",
+   "t_gercek": 44
+  },
+  {
+   "t": 46,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark silhouette on rooftop terrace",
+   "t_gercek": 48
+  },
+  {
+   "t": 50,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: He started in a bathroom",
+   "t_gercek": 52
+  },
+  {
+   "t": 54,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Taiwan map, boy with suitcase, red pin",
+   "t_gercek": 56
+  },
+  {
+   "t": 58,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "flight arc Taiwan to AMERICA map",
+   "t_gercek": 60
+  },
+  {
+   "t": 62,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "two kids, SCHOOL envelope, bar chart on wall",
+   "t_gercek": 64
+  },
+  {
+   "t": 66,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "porch, boy with suitcase, kids on swing, flyer",
+   "t_gercek": 68
+  },
+  {
+   "t": 70,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "flyer Our Rules with magnifier, boys' faces",
+   "t_gercek": 72
+  },
+  {
+   "t": 74,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "kitchen, two boys, chores list",
+   "t_gercek": 76
+  },
+  {
+   "t": 78,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Kentucky cornfield, red barn, boy",
+   "t_gercek": 80
+  },
+  {
+   "t": 82,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "dark bathroom corridor, sign 100 boys",
+   "t_gercek": 84
+  },
+  {
+   "t": 86,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Huang with microphone, ON AIR, framed photo",
+   "t_gercek": 88
+  },
+  {
+   "t": 90,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "dorm bunk beds, boy, lockers",
+   "t_gercek": 92
+  },
+  {
+   "t": 94,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "dorm, rules board NO RUNNING LIGHTS OUT",
+   "t_gercek": 96
+  },
+  {
+   "t": 98,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "dorm, bandaged boy",
+   "t_gercek": 100
+  },
+  {
+   "t": 102,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Decades Later tag, school building, $0 check",
+   "t_gercek": 104
+  },
+  {
+   "t": 106,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same school, $2,000,000 check",
+   "t_gercek": 108
+  },
+  {
+   "t": 110,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: The boy who cleaned its bathrooms...",
+   "t_gercek": 112
+  },
+  {
+   "t": 114,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "Denny's kitchen, plate tower, boy at sink",
+   "t_gercek": 116
+  },
+  {
+   "t": 118,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "BUSBOY tag, boy washing dishes",
+   "t_gercek": 120
+  },
+  {
+   "t": 122,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "dish tower grows, clock",
+   "t_gercek": 124
+  },
+  {
+   "t": 126,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Denny's diner, 1993 calendar tag",
+   "t_gercek": 128
+  },
+  {
+   "t": 130,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "night booth, street signs Berryessa Rd",
+   "t_gercek": 132
+  },
+  {
+   "t": 134,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "booth, name tags Malachowsky, Priem",
+   "t_gercek": 136
+  },
+  {
+   "t": 138,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "booth, Bottomless Coffee sign",
+   "t_gercek": 140
+  },
+  {
+   "t": 142,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "booth, notepad foreground",
+   "t_gercek": 144
+  },
+  {
+   "t": 146,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "waitress at booth, steaming cups",
+   "t_gercek": 148
+  },
+  {
+   "t": 150,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "$600 cash and chip blueprint on cream",
+   "t_gercek": 152
+  },
+  {
+   "t": 154,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "used couch $600 tag, rival skyscrapers",
+   "t_gercek": 156
+  },
+  {
+   "t": 158,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "garage office, 1997 calendar, glowing chip",
+   "t_gercek": 160
+  },
+  {
+   "t": 162,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: Nvidia had about one",
+   "t_gercek": 164
+  },
+  {
+   "t": 166,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "employees gather at desk",
+   "t_gercek": 168
+  },
+  {
+   "t": 170,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "wall banner 30 days from out of business, days-left sign",
+   "t_gercek": 172
+  },
+  {
+   "t": 174,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "Days Left 30 countdown sign, desk",
+   "t_gercek": 176
+  },
+  {
+   "t": 178,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "boxes on conveyor, counter 987,348",
+   "t_gercek": 180
+  },
+  {
+   "t": 182,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "stage curtain, host presents NV chip",
+   "t_gercek": 184
+  },
+  {
+   "t": 186,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "split: chef with cake vs chip x1",
+   "t_gercek": 188
+  },
+  {
+   "t": 190,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "split: army of chefs vs chip",
+   "t_gercek": 192
+  },
+  {
+   "t": 194,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "kid bedroom, CRT TV game",
+   "t_gercek": 196
+  },
+  {
+   "t": 198,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bedroom, two scientists, kid",
+   "t_gercek": 200
+  },
+  {
+   "t": 202,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bedroom, TV game",
+   "t_gercek": 204
+  },
+  {
+   "t": 206,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "server hall corridor, ladder",
+   "t_gercek": 208
+  },
+  {
+   "t": 210,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "queue at NVIDIA storefront at night",
+   "t_gercek": 212
+  },
+  {
+   "t": 214,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "queue at NVIDIA storefront",
+   "t_gercek": 216
+  },
+  {
+   "t": 218,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "green grid, NOW SERVING 12 counter",
+   "t_gercek": 220
+  },
+  {
+   "t": 222,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "cash register $0, 2025 tag, empty bill grid",
+   "t_gercek": 224
+  },
+  {
+   "t": 226,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "86 of every $100, bills grid, register $1",
+   "t_gercek": 228
+  },
+  {
+   "t": 230,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Denny's 2023, balloons, plaque",
+   "t_gercek": 232
+  },
+  {
+   "t": 234,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "plaque: booth that launched a $1 trillion company",
+   "t_gercek": 236
+  },
+  {
+   "t": 238,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "Huang serves pancakes to crowd",
+   "t_gercek": 240
+  },
+  {
+   "t": 242,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "Denny's kitchen, two old men",
+   "t_gercek": 244
+  },
+  {
+   "t": 246,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: Two years later, Nvidia became...",
+   "t_gercek": 248
+  },
+  {
+   "t": 250,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "booth, $12 from every $1",
+   "t_gercek": 252
+  },
+  {
+   "t": 254,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "boy mopping bathroom",
+   "t_gercek": 256
+  },
+  {
+   "t": 258,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang holds golden key on black",
+   "t_gercek": 260
+  },
+  {
+   "t": 262,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Huang at podium, Capitol, flags",
+   "t_gercek": 264
+  },
+  {
+   "t": 266,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark room, man on ladder, portrait",
+   "t_gercek": 268
+  },
+  {
+   "t": 270,
+   "tur": "bolum_karti",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "title card: The Locked Door",
+   "t_gercek": 272
+  },
+  {
+   "t": 274,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "US map, OCT 2022 tag, pin",
+   "t_gercek": 276
+  },
+  {
+   "t": 278,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "split: Capitol desk / whiteboard Best chips blocked",
+   "t_gercek": 280
+  },
+  {
+   "t": 282,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "split, A year later OCT 2023",
+   "t_gercek": 284
+  },
+  {
+   "t": 286,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "whiteboard text BEST CHIPS BLOCKED, China $17B/year",
+   "t_gercek": 288
+  },
+  {
+   "t": 290,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark locker corridor, two men, document",
+   "t_gercek": 292
+  },
+  {
+   "t": 294,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "close-up man's frowning face",
+   "t_gercek": 296
+  },
+  {
+   "t": 298,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "scale weighing chip vs car, locker hall",
+   "t_gercek": 300
+  },
+  {
+   "t": 302,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "clipboard with sketch",
+   "t_gercek": 304
+  },
+  {
+   "t": 306,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "pie wedge 95%, Huang in armchair",
+   "t_gercek": 308
+  },
+  {
+   "t": 310,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "Huang tied with strings on blue stage",
+   "t_gercek": 312
+  },
+  {
+   "t": 314,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "chips on shelf, padlock, hand",
+   "t_gercek": 316
+  },
+  {
+   "t": 318,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "interview table, sign Who can buy",
+   "t_gercek": 320
+  },
+  {
+   "t": 322,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "MSS building at night",
+   "t_gercek": 324
+  },
+  {
+   "t": 326,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Ministry of State Security, red MSS stamp",
+   "t_gercek": 328
+  },
+  {
+   "t": 330,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "vault door, small character",
+   "t_gercek": 332
+  },
+  {
+   "t": 334,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "file cabinets, File K-417 Alice Huang recruited",
+   "t_gercek": 336
+  },
+  {
+   "t": 338,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: But an American memo",
+   "t_gercek": 340
+  },
+  {
+   "t": 342,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "desk, photos, hand with folder",
+   "t_gercek": 344
+  },
+  {
+   "t": 346,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "agent at desk, lamp, wall map",
+   "t_gercek": 348
+  },
+  {
+   "t": 350,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice at desk, lamp",
+   "t_gercek": 352
+  },
+  {
+   "t": 354,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice with document",
+   "t_gercek": 356
+  },
+  {
+   "t": 358,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: And that",
+   "t_gercek": 360
+  },
+  {
+   "t": 362,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "open office, 2022 tag, iRoad sign",
+   "t_gercek": 364
+  },
+  {
+   "t": 366,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "same office, 2023 tag",
+   "t_gercek": 368
+  },
+  {
+   "t": 370,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Southeast Asia map, container, tags",
+   "t_gercek": 372
+  },
+  {
+   "t": 374,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Alice sunset office, Managing Director plate",
+   "t_gercek": 376
+  },
+  {
+   "t": 378,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "yellow-suit worker with phone",
+   "t_gercek": 380
+  },
+  {
+   "t": 382,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "desk, clipboard cover story",
+   "t_gercek": 384
+  },
+  {
+   "t": 386,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "clipboard and notepad, hand drawing",
+   "t_gercek": 388
+  },
+  {
+   "t": 390,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "notepad cloud full of cash, clipboard Singapore",
+   "t_gercek": 392
+  },
+  {
+   "t": 394,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice in front of SE Asia map",
+   "t_gercek": 396
+  },
+  {
+   "t": 398,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "clipboard checked, desk",
+   "t_gercek": 400
+  },
+  {
+   "t": 402,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "car lot, NO CARS sign, kids",
+   "t_gercek": 404
+  },
+  {
+   "t": 406,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: no-entry road, car lot",
+   "t_gercek": 408
+  },
+  {
+   "t": 410,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark open-plan office, monitor rows, perspective",
+   "t_gercek": 412
+  },
+  {
+   "t": 414,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "green glowing cable through lattice",
+   "t_gercek": 416
+  },
+  {
+   "t": 418,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "sweating man close-up, bookshelf",
+   "t_gercek": 420
+  },
+  {
+   "t": 422,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice at desk, night city",
+   "t_gercek": 424
+  },
+  {
+   "t": 426,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Megaspeed ledger book, 31 Dec 2023",
+   "t_gercek": 428
+  },
+  {
+   "t": 430,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "storefront row Noodles, Megaspeed, Laundry",
+   "t_gercek": 432
+  },
+  {
+   "t": 434,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: So sh",
+   "t_gercek": 436
+  },
+  {
+   "t": 438,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "NVIDIA store, palms, people waiting",
+   "t_gercek": 440
+  },
+  {
+   "t": 442,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang beside tall green stack",
+   "t_gercek": 444
+  },
+  {
+   "t": 446,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Denny's counter, people in row",
+   "t_gercek": 448
+  },
+  {
+   "t": 450,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "podium John Rizzo, photo wall",
+   "t_gercek": 452
+  },
+  {
+   "t": 454,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "photo wall grows, 1,000s",
+   "t_gercek": 456
+  },
+  {
+   "t": 458,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: She was about to become one of those",
+   "t_gercek": 460
+  },
+  {
+   "t": 462,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Taipei 101 at night, date tag",
+   "t_gercek": 464
+  },
+  {
+   "t": 466,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Whiskey bar alley",
+   "t_gercek": 468
+  },
+  {
+   "t": 470,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: right beside h",
+   "t_gercek": 472
+  },
+  {
+   "t": 474,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "bar, Alice and Huang, Megaspeed card",
+   "t_gercek": 476
+  },
+  {
+   "t": 478,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bar, thought cloud",
+   "t_gercek": 480
+  },
+  {
+   "t": 482,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice in sunglasses toast, bokeh",
+   "t_gercek": 484
+  },
+  {
+   "t": 486,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: Later, someone will.",
+   "t_gercek": 488
+  },
+  {
+   "t": 490,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Megaspeed Malaysia office, Q4 target chart",
+   "t_gercek": 492
+  },
+  {
+   "t": 494,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Alice in Megaspeed office",
+   "t_gercek": 496
+  },
+  {
+   "t": 498,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "desk, collateral tags",
+   "t_gercek": 500
+  },
+  {
+   "t": 502,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "loan application document over desk",
+   "t_gercek": 504
+  },
+  {
+   "t": 506,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "office, whiteboard, two people",
+   "t_gercek": 508
+  },
+  {
+   "t": 510,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "container yard, worker, shipment 150",
+   "t_gercek": 512
+  },
+  {
+   "t": 514,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "container with $2 BILLION lettering",
+   "t_gercek": 516
+  },
+  {
+   "t": 518,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "worker shows $2B divided by $30,000",
+   "t_gercek": 520
+  },
+  {
+   "t": 522,
+   "tur": "grafik",
+   "uc_boyut": true,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "parking lot of units, 60,000 counter",
+   "t_gercek": 524
+  },
+  {
+   "t": 526,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "whiteboard bar $33M end 2023",
+   "t_gercek": 528
+  },
+  {
+   "t": 530,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "whiteboard bars end 2023, end 2024",
+   "t_gercek": 532
+  },
+  {
+   "t": 534,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "bars, $2.4B deposits tag",
+   "t_gercek": 536
+  },
+  {
+   "t": 538,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "bar chart $33M vs $3B on paper",
+   "t_gercek": 540
+  },
+  {
+   "t": 542,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "lemonade stand, suburb",
+   "t_gercek": 544
+  },
+  {
+   "t": 546,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "lemonade $33, box tower split",
+   "t_gercek": 548
+  },
+  {
+   "t": 550,
+   "tur": "karakter_set",
+   "uc_boyut": true,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "warehouse door, DATA CENTER sign, night",
+   "t_gercek": 552
+  },
+  {
+   "t": 554,
+   "tur": "karakter_set",
+   "uc_boyut": true,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "LATE 2024 Malaysia, flashlight man, truck",
+   "t_gercek": 556
+  },
+  {
+   "t": 558,
+   "tur": "karakter_set",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "warehouse aisle, helmet character",
+   "t_gercek": 560
+  },
+  {
+   "t": 562,
+   "tur": "karakter_set",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "NVIDIA boxes, flashlight, helmet",
+   "t_gercek": 564
+  },
+  {
+   "t": 566,
+   "tur": "karakter_set",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "tilted angle, man with clipboard, boxes",
+   "t_gercek": 568
+  },
+  {
+   "t": 570,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: And nothing h",
+   "t_gercek": 572
+  },
+  {
+   "t": 574,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "SE Asia map, ships, invoices",
+   "t_gercek": 576
+  },
+  {
+   "t": 578,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "data hall, two staff with clipboards",
+   "t_gercek": 580
+  },
+  {
+   "t": 582,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Huang on LIVE TV interview",
+   "t_gercek": 584
+  },
+  {
+   "t": 586,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "padlock on fence, server racks",
+   "t_gercek": 588
+  },
+  {
+   "t": 590,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: What almost nobody",
+   "t_gercek": 592
+  },
+  {
+   "t": 594,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark office, green glow figure",
+   "t_gercek": 596
+  },
+  {
+   "t": 598,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark office, monitors, TARGET photo, sparks",
+   "t_gercek": 600
+  },
+  {
+   "t": 602,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "SIGNALS REPORT screen, waveforms",
+   "t_gercek": 604
+  },
+  {
+   "t": 606,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "operators with headset at screen",
+   "t_gercek": 608
+  },
+  {
+   "t": 610,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "screen shows Jensen Huang, two analysts",
+   "t_gercek": 612
+  },
+  {
+   "t": 614,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "CALL LOG screen, Singapore dates",
+   "t_gercek": 616
+  },
+  {
+   "t": 618,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "screen with photos, operator",
+   "t_gercek": 620
+  },
+  {
+   "t": 622,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "data hall, yellow route line on floor",
+   "t_gercek": 624
+  },
+  {
+   "t": 626,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "blurred warehouse, robot silhouette",
+   "t_gercek": 628
+  },
+  {
+   "t": 630,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "red Inspur robot, partly state-owned",
+   "t_gercek": 632
+  },
+  {
+   "t": 634,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "AMERICA club, velvet rope, server bouncers",
+   "t_gercek": 636
+  },
+  {
+   "t": 638,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "AMERICA club entrance, queue",
+   "t_gercek": 640
+  },
+  {
+   "t": 642,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "server boxes, Dec 2024 to Jan 2026",
+   "t_gercek": 644
+  },
+  {
+   "t": 646,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "boxes, glowing lamp, two people",
+   "t_gercek": 648
+  },
+  {
+   "t": 650,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "boxes, $4.0B from Alives",
+   "t_gercek": 652
+  },
+  {
+   "t": 654,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Malaysia yellow guy, lab window",
+   "t_gercek": 656
+  },
+  {
+   "t": 658,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "long library aisle, perspective, dark",
+   "t_gercek": 660
+  },
+  {
+   "t": 662,
+   "tur": "nesne_metafor",
+   "uc_boyut": true,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "library aisle, $4.8B on lit path",
+   "t_gercek": 664
+  },
+  {
+   "t": 666,
+   "tur": "nesne_metafor",
+   "uc_boyut": true,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "library door, $4.8 BILLION, sister firm",
+   "t_gercek": 668
+  },
+  {
+   "t": 670,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "man at lit door, night building",
+   "t_gercek": 672
+  },
+  {
+   "t": 674,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "man and police, crate with lobster",
+   "t_gercek": 676
+  },
+  {
+   "t": 678,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "DECEMBER, seal, NVIDIA boxes",
+   "t_gercek": 680
+  },
+  {
+   "t": 682,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "stack of NVIDIA boxes, $160M tag",
+   "t_gercek": 684
+  },
+  {
+   "t": 686,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Q2 sales office, invoice, lobster",
+   "t_gercek": 688
+  },
+  {
+   "t": 690,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "notebook DINNERS WHISKEY RETURN, hands",
+   "t_gercek": 692
+  },
+  {
+   "t": 694,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice at desk, lamp",
+   "t_gercek": 696
+  },
+  {
+   "t": 698,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "agent at desk, lamp, map",
+   "t_gercek": 700
+  },
+  {
+   "t": 702,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice at desk, lamp",
+   "t_gercek": 704
+  },
+  {
+   "t": 706,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "data hall corridor, awning",
+   "t_gercek": 708
+  },
+  {
+   "t": 710,
+   "tur": "bolum_karti",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "title card: What She Was After",
+   "t_gercek": 712
+  },
+  {
+   "t": 714,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "scale with chip vs throne, Alice, dinner",
+   "t_gercek": 716
+  },
+  {
+   "t": 718,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "Nvidia statement card, zero information",
+   "t_gercek": 720
+  },
+  {
+   "t": 722,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: The prize was the man,",
+   "t_gercek": 724
+  },
+  {
+   "t": 726,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "split: Capitol desk / whiteboard APR 2025",
+   "t_gercek": 728
+  },
+  {
+   "t": 730,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "whiteboard, laptop, man",
+   "t_gercek": 732
+  },
+  {
+   "t": 734,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "whiteboard strikethroughs, laptop",
+   "t_gercek": 736
+  },
+  {
+   "t": 738,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "split, DEC 2025 calendar",
+   "t_gercek": 740
+  },
+  {
+   "t": 742,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "newspapers CHIP BLOCKED, 15% DEAL",
+   "t_gercek": 744
+  },
+  {
+   "t": 746,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice with 15% DEAL paper",
+   "t_gercek": 748
+  },
+  {
+   "t": 750,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Alice at desk, papers",
+   "t_gercek": 752
+  },
+  {
+   "t": 754,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "pallets with $4.5B tag, red tape",
+   "t_gercek": 756
+  },
+  {
+   "t": 758,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "shop row, $13 each",
+   "t_gercek": 760
+  },
+  {
+   "t": 762,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "red phone, APR 2025 calendar",
+   "t_gercek": 764
+  },
+  {
+   "t": 766,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang at podium, spotlight, eyes",
+   "t_gercek": 768
+  },
+  {
+   "t": 770,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "world map on stage screen, Huang",
+   "t_gercek": 772
+  },
+  {
+   "t": 774,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "hearing room, red phone",
+   "t_gercek": 776
+  },
+  {
+   "t": 778,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "hearing room, globe, J. HUANG tag",
+   "t_gercek": 780
+  },
+  {
+   "t": 782,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Computex Taipei May 2025 press table",
+   "t_gercek": 784
+  },
+  {
+   "t": 786,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "earnings call screen grid of faces",
+   "t_gercek": 788
+  },
+  {
+   "t": 790,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "China Market $50B shuttered stall",
+   "t_gercek": 792
+  },
+  {
+   "t": 794,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "long banquet table, $150 each",
+   "t_gercek": 796
+  },
+  {
+   "t": 798,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark stage, race screen",
+   "t_gercek": 800
+  },
+  {
+   "t": 802,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "London Nov 2025 tag, race screen",
+   "t_gercek": 804
+  },
+  {
+   "t": 806,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang close-up with phone",
+   "t_gercek": 808
+  },
+  {
+   "t": 810,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "phone screen with Jensen post",
+   "t_gercek": 812
+  },
+  {
+   "t": 814,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "phone post, Huang face",
+   "t_gercek": 816
+  },
+  {
+   "t": 818,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "hardware store, workers in line",
+   "t_gercek": 820
+  },
+  {
+   "t": 822,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: One chip is wor",
+   "t_gercek": 824
+  },
+  {
+   "t": 826,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "stone tower wall, night, shaded blocks",
+   "t_gercek": 828
+  },
+  {
+   "t": 830,
+   "tur": "diger",
+   "uc_boyut": true,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "castle tower, gate, China Market $50B",
+   "t_gercek": 832
+  },
+  {
+   "t": 834,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "agent at desk, lamp",
+   "t_gercek": 836
+  },
+  {
+   "t": 838,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "desk close-up, photo, pencil",
+   "t_gercek": 840
+  },
+  {
+   "t": 842,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "agent at desk",
+   "t_gercek": 844
+  },
+  {
+   "t": 846,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "green blank screen, glow",
+   "t_gercek": 848
+  },
+  {
+   "t": 850,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "MEMORANDUM paper, LATER tag",
+   "t_gercek": 852
+  },
+  {
+   "t": 854,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "snow, Capitol, APPROVED sign, NOV 2025",
+   "t_gercek": 856
+  },
+  {
+   "t": 858,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "snow, Capitol, APPROVED, DEC",
+   "t_gercek": 860
+  },
+  {
+   "t": 862,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "podium seal, SMUGGLING sign",
+   "t_gercek": 864
+  },
+  {
+   "t": 866,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "customs office, handshake",
+   "t_gercek": 868
+  },
+  {
+   "t": 870,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "customs booth, man",
+   "t_gercek": 872
+  },
+  {
+   "t": 874,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: Even the approved buyers weren't...",
+   "t_gercek": 876
+  },
+  {
+   "t": 878,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "dark, flashlight man, notice",
+   "t_gercek": 880
+  },
+  {
+   "t": 882,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "dark, 17 MONTHS OLD tag, notice",
+   "t_gercek": 884
+  },
+  {
+   "t": 886,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark, silhouette with flashlight",
+   "t_gercek": 888
+  },
+  {
+   "t": 890,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "dark, faded text lines, flashlight",
+   "t_gercek": 892
+  },
+  {
+   "t": 894,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Alice desk, Mid 2025 order, servers",
+   "t_gercek": 896
+  },
+  {
+   "t": 898,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "same, order paper",
+   "t_gercek": 900
+  },
+  {
+   "t": 902,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: walked away from an order worth...",
+   "t_gercek": 904
+  },
+  {
+   "t": 906,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Senate hearing, WHO OWNS IT whiteboard",
+   "t_gercek": 908
+  },
+  {
+   "t": 910,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Senate, speaker caption",
+   "t_gercek": 912
+  },
+  {
+   "t": 914,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "NYT front page, $2 BILLION OF CHIPS",
+   "t_gercek": 916
+  },
+  {
+   "t": 918,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "dark warehouse, $2 BILLION, statement card",
+   "t_gercek": 920
+  },
+  {
+   "t": 922,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dim room, man, machine panel",
+   "t_gercek": 924
+  },
+  {
+   "t": 926,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Bain Capital tag, man plugs cable",
+   "t_gercek": 928
+  },
+  {
+   "t": 930,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "man with cable, panel",
+   "t_gercek": 932
+  },
+  {
+   "t": 934,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "operators, headsets, corkboard",
+   "t_gercek": 936
+  },
+  {
+   "t": 938,
+   "tur": "bolum_karti",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "title card: The Memo",
+   "t_gercek": 940
+  },
+  {
+   "t": 942,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "rainy windshield, binoculars, couple in window",
+   "t_gercek": 944
+  },
+  {
+   "t": 946,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "REC viewfinder, street, meeting",
+   "t_gercek": 948
+  },
+  {
+   "t": 950,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "REC viewfinder, handshake",
+   "t_gercek": 952
+  },
+  {
+   "t": 954,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: In the spring of twenty twenty-six",
+   "t_gercek": 956
+  },
+  {
+   "t": 958,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Secretary of State office, tag",
+   "t_gercek": 960
+  },
+  {
+   "t": 962,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "MEMORANDUM, line underlined in red",
+   "t_gercek": 964
+  },
+  {
+   "t": 966,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "meeting room, officials, papers",
+   "t_gercek": 968
+  },
+  {
+   "t": 970,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "top-down table, officials, green centre",
+   "t_gercek": 972
+  },
+  {
+   "t": 974,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "map, Beijing tag, flight arc",
+   "t_gercek": 976
+  },
+  {
+   "t": 978,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Oval Office, desk",
+   "t_gercek": 980
+  },
+  {
+   "t": 982,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "split: man with headset / Huang with phone",
+   "t_gercek": 984
+  },
+  {
+   "t": 986,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Alaska airplane, snow, stairs",
+   "t_gercek": 988
+  },
+  {
+   "t": 990,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "film reels with newspaper, date Oct 29 2026",
+   "t_gercek": 992
+  },
+  {
+   "t": 994,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "newspaper A SPY AT NVIDIA'S TABLE",
+   "t_gercek": 996
+  },
+  {
+   "t": 998,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "newspaper headline, Alice photo, map",
+   "t_gercek": 1000
+  },
+  {
+   "t": 1002,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Tech Summit street, reporter and Huang",
+   "t_gercek": 1004
+  },
+  {
+   "t": 1006,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "reporter interviews Huang",
+   "t_gercek": 1008
+  },
+  {
+   "t": 1010,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "Chinese press conference, red flag",
+   "t_gercek": 1012
+  },
+  {
+   "t": 1014,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "podium, crowd, red seal",
+   "t_gercek": 1016
+  },
+  {
+   "t": 1018,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "closed-door briefing, three officials",
+   "t_gercek": 1020
+  },
+  {
+   "t": 1022,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "three officials, paper",
+   "t_gercek": 1024
+  },
+  {
+   "t": 1026,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "NOV 6 stamp, desk papers",
+   "t_gercek": 1028
+  },
+  {
+   "t": 1030,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "SPY MEMO, sweating man, laptop",
+   "t_gercek": 1032
+  },
+  {
+   "t": 1034,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "official at podium, eye chip",
+   "t_gercek": 1036
+  },
+  {
+   "t": 1038,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Huang laptop, NEW MESSAGES",
+   "t_gercek": 1040
+  },
+  {
+   "t": 1042,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "snowy field, two men, Capitol",
+   "t_gercek": 1044
+  },
+  {
+   "t": 1046,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "shield, DEFENSIVE BRIEFING clipboard",
+   "t_gercek": 1048
+  },
+  {
+   "t": 1050,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "2015 tag, office with palms",
+   "t_gercek": 1052
+  },
+  {
+   "t": 1054,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "office, photo of woman",
+   "t_gercek": 1056
+  },
+  {
+   "t": 1058,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark corridor, tiny figure",
+   "t_gercek": 1060
+  },
+  {
+   "t": 1062,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "REPORT, JENSEN HUANG circled",
+   "t_gercek": 1064
+  },
+  {
+   "t": 1066,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark meeting room, candle",
+   "t_gercek": 1068
+  },
+  {
+   "t": 1070,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "lit window silhouettes, door sign",
+   "t_gercek": 1072
+  },
+  {
+   "t": 1074,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: she got closer",
+   "t_gercek": 1076
+  },
+  {
+   "t": 1078,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "email To: A, SEND button, hands",
+   "t_gercek": 1080
+  },
+  {
+   "t": 1082,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang at desk, laptop, lamp",
+   "t_gercek": 1084
+  },
+  {
+   "t": 1086,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "email to ALL STAFF, apology",
+   "t_gercek": 1088
+  },
+  {
+   "t": 1090,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "boardroom, green eye screen",
+   "t_gercek": 1092
+  },
+  {
+   "t": 1094,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "boardroom, magnifier over staff",
+   "t_gercek": 1096
+  },
+  {
+   "t": 1098,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "boardroom, shield and eye",
+   "t_gercek": 1100
+  },
+  {
+   "t": 1102,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: A",
+   "t_gercek": 1104
+  },
+  {
+   "t": 1106,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "grid of bills, S&P 500 index fund",
+   "t_gercek": 1108
+  },
+  {
+   "t": 1110,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "bills gone, S&P 500 index fund label",
+   "t_gercek": 1112
+  },
+  {
+   "t": 1114,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "sweating man, circled document, laptop",
+   "t_gercek": 1116
+  },
+  {
+   "t": 1118,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "China-US map, NVDA chart, pinned paper",
+   "t_gercek": 1120
+  },
+  {
+   "t": 1122,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "calendar pages MAR 2025",
+   "t_gercek": 1124
+  },
+  {
+   "t": 1126,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Wall Street red ticker, panic crowd",
+   "t_gercek": 1128
+  },
+  {
+   "t": 1130,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "office, red laptop, -$99.7B on board",
+   "t_gercek": 1132
+  },
+  {
+   "t": 1134,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "sweating man and laptop man",
+   "t_gercek": 1136
+  },
+  {
+   "t": 1138,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: It was",
+   "t_gercek": 1140
+  },
+  {
+   "t": 1142,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "calendar NOVEMBER 2026, moon",
+   "t_gercek": 1144
+  },
+  {
+   "t": 1146,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "calendar, EARNINGS circled on 17",
+   "t_gercek": 1148
+  },
+  {
+   "t": 1150,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Huang with Capitol, +2 WEEKS tag",
+   "t_gercek": 1152
+  },
+  {
+   "t": 1154,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "empty desk, night city",
+   "t_gercek": 1156
+  },
+  {
+   "t": 1158,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Megaspeed company filing, DIRECTORS, hand",
+   "t_gercek": 1160
+  },
+  {
+   "t": 1162,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Huang and Alice dinner",
+   "t_gercek": 1164
+  },
+  {
+   "t": 1166,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: The chair next to Jensen",
+   "t_gercek": 1168
+  },
+  {
+   "t": 1170,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "empty red chair, candle, wine",
+   "t_gercek": 1172
+  },
+  {
+   "t": 1174,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "text: So who's",
+   "t_gercek": 1176
+  },
+  {
+   "t": 1178,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "dark corridor, tiny figure",
+   "t_gercek": 1180
+  },
+  {
+   "t": 1182,
+   "tur": "diger",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "building windows glowing, moon",
+   "t_gercek": 1184
+  }
+ ],
+ "t_duzeltme_sn": 2,
+ "not": "t = contact-sheet label; the frame shown is really at t_gercek = t + 2 s (fps filter rounding, fixed in kontak.py on 2026-12-04)"
+}

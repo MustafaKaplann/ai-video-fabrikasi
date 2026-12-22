@@ -1,0 +1,2065 @@
+{
+ "_aciklama": {
+  "kaynak": "Kanalın kendi altyazıları (metin, noktalama) + otomatik altyazıdaki kelime başlangıç saatleri; iki liste hizalandı.",
+  "sessizlik": "İki kelimenin başlangıcı arasındaki süre 0,6 saniyeyi geçiyorsa aşan kısım sessizlik sayıldı (müzik ve efekt sürüyor).",
+  "sayi": "Rakamla yazılan her sayı ve yazıyla two…twelve, half, tens/dozens, hundred…quadrillion. Yan yana sayılar tek söz. \"one\" ve sıra sayıları yok.",
+  "cumle": "Kanalın altyazısındaki nokta, soru ve ünlem işaretlerine göre. Sesli okunan bölüm başlıkları ayrı cümle sayıldı.",
+  "zaman": "Saniyeler videonun başından. k01 önünde 12 saniyelik canlı çekim mağaza duyurusu var."
+ },
+ "k01": {
+  "video_id": "fEjvSbI_PT4",
+  "baslik": "Dying Is Complicated",
+  "video_sure_sn": 840,
+  "hizalama_pct": 97.5,
+  "bolumler": {
+   "on_reklam": {
+    "bas_sn": 0,
+    "bit_sn": 12.05,
+    "sure_sn": 12.1,
+    "kelime": 29,
+    "kelime_sn_genel": 2.41,
+    "kelime_sn_konusurken": 2.87,
+    "cumle": 3,
+    "cumle_ort_kelime": 9.7,
+    "cumle_ortanca_kelime": 8,
+    "cumle_en_uzun": 15,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 3.4,
+    "ben_pct": 0.0,
+    "biz_pct": 3.4,
+    "olumsuz_pct": 0.0,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 2.0,
+    "sessizlik_pct": 16.2,
+    "bosluk_adet": 5,
+    "en_uzun_bosluk_sn": 1.65,
+    "en_uzun_ic_bosluk_sn": 1.2,
+    "baglacla_baslayan_pct": 33.3,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "our": 1,
+     "head": 1,
+     "and": 1
+    }
+   },
+   "kanca": {
+    "bas_sn": 12.05,
+    "bit_sn": 70.25,
+    "sure_sn": 58.2,
+    "kelime": 126,
+    "kelime_sn_genel": 2.16,
+    "kelime_sn_konusurken": 2.83,
+    "cumle": 10,
+    "cumle_ort_kelime": 12.6,
+    "cumle_ortanca_kelime": 12.0,
+    "cumle_en_uzun": 18,
+    "kisa_cumle_pct": 10.0,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 7.9,
+    "ben_pct": 0.0,
+    "biz_pct": 0.8,
+    "olumsuz_pct": 4.0,
+    "sayi": 2,
+    "sayi_dk": 2.1,
+    "ilk_sayi_sn": 22.2,
+    "soru": 1,
+    "ilk_soru_sn": 42.3,
+    "sessizlik_sn": 13.8,
+    "sessizlik_pct": 23.6,
+    "bosluk_adet": 34,
+    "en_uzun_bosluk_sn": 1.7,
+    "en_uzun_ic_bosluk_sn": 1.7,
+    "baglacla_baslayan_pct": 10.0,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "your": 3,
+     "death": 2,
+     "for": 1,
+     "but": 1,
+     "what": 1,
+     "you": 1,
+     "let": 1
+    }
+   },
+   "baslik_sorusu": {
+    "bas_sn": 70.25,
+    "bit_sn": 73.55,
+    "sure_sn": 3.3,
+    "kelime": 7,
+    "kelime_sn_genel": 2.12,
+    "kelime_sn_konusurken": 2.86,
+    "cumle": 1,
+    "cumle_ort_kelime": 7.0,
+    "cumle_ortanca_kelime": 7,
+    "cumle_en_uzun": 7,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 0.0,
+    "ben_pct": 0.0,
+    "biz_pct": 0.0,
+    "olumsuz_pct": 0.0,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 1,
+    "ilk_soru_sn": 70.4,
+    "sessizlik_sn": 0.9,
+    "sessizlik_pct": 25.8,
+    "bosluk_adet": 1,
+    "en_uzun_bosluk_sn": 1.45,
+    "en_uzun_ic_bosluk_sn": 0.5,
+    "baglacla_baslayan_pct": 0.0,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "what": 1
+    }
+   },
+   "govde_1": {
+    "bas_sn": 73.55,
+    "bit_sn": 149.54,
+    "sure_sn": 76.0,
+    "kelime": 195,
+    "kelime_sn_genel": 2.57,
+    "kelime_sn_konusurken": 2.89,
+    "cumle": 11,
+    "cumle_ort_kelime": 17.7,
+    "cumle_ortanca_kelime": 15,
+    "cumle_en_uzun": 38,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 27.3,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 8.7,
+    "ben_pct": 0.0,
+    "biz_pct": 0.0,
+    "olumsuz_pct": 1.5,
+    "sayi": 4,
+    "sayi_dk": 3.2,
+    "ilk_sayi_sn": 87.4,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 8.5,
+    "sessizlik_pct": 11.1,
+    "bosluk_adet": 31,
+    "en_uzun_bosluk_sn": 1.5,
+    "en_uzun_ic_bosluk_sn": 1.5,
+    "baglacla_baslayan_pct": 18.2,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "and": 2,
+     "if": 2,
+     "in": 1,
+     "your": 1,
+     "this": 1,
+     "wherever": 1,
+     "it": 1,
+     "less": 1
+    }
+   },
+   "sponsor_ara": {
+    "bas_sn": 149.54,
+    "bit_sn": 229.24,
+    "sure_sn": 79.7,
+    "kelime": 222,
+    "kelime_sn_genel": 2.79,
+    "kelime_sn_konusurken": 3.27,
+    "cumle": 18,
+    "cumle_ort_kelime": 12.3,
+    "cumle_ortanca_kelime": 8.5,
+    "cumle_en_uzun": 34,
+    "kisa_cumle_pct": 33.3,
+    "uzun_cumle_pct": 11.1,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 5.0,
+    "ben_pct": 1.4,
+    "biz_pct": 1.4,
+    "olumsuz_pct": 0.5,
+    "sayi": 3,
+    "sayi_dk": 2.3,
+    "ilk_sayi_sn": 164.6,
+    "soru": 2,
+    "ilk_soru_sn": 154.6,
+    "sessizlik_sn": 11.7,
+    "sessizlik_pct": 14.7,
+    "bosluk_adet": 32,
+    "en_uzun_bosluk_sn": 3.7,
+    "en_uzun_ic_bosluk_sn": 3.7,
+    "baglacla_baslayan_pct": 16.7,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "and": 3,
+     "did": 2,
+     "your": 2,
+     "that's": 1,
+     "silence": 1,
+     "just": 1,
+     "in": 1,
+     "you": 1
+    }
+   },
+   "govde_2": {
+    "bas_sn": 229.24,
+    "bit_sn": 732.85,
+    "sure_sn": 503.6,
+    "kelime": 1309,
+    "kelime_sn_genel": 2.6,
+    "kelime_sn_konusurken": 3.0,
+    "cumle": 89,
+    "cumle_ort_kelime": 14.7,
+    "cumle_ortanca_kelime": 14,
+    "cumle_en_uzun": 47,
+    "kisa_cumle_pct": 10.1,
+    "uzun_cumle_pct": 10.1,
+    "uzun_sonra_kisa": 3,
+    "sen_pct": 4.7,
+    "ben_pct": 0.0,
+    "biz_pct": 0.1,
+    "olumsuz_pct": 1.2,
+    "sayi": 8,
+    "sayi_dk": 1.0,
+    "ilk_sayi_sn": 249.5,
+    "soru": 2,
+    "ilk_soru_sn": 353.0,
+    "sessizlik_sn": 66.6,
+    "sessizlik_pct": 13.2,
+    "bosluk_adet": 245,
+    "en_uzun_bosluk_sn": 2.35,
+    "en_uzun_ic_bosluk_sn": 1.7,
+    "baglacla_baslayan_pct": 14.6,
+    "ama_cumle": 7,
+    "ilk_kelimeler": {
+     "the": 10,
+     "but": 7,
+     "your": 7,
+     "as": 4,
+     "they": 4,
+     "and": 4,
+     "a": 3,
+     "this": 2
+    }
+   },
+   "kapanis": {
+    "bas_sn": 732.85,
+    "bit_sn": 762.15,
+    "sure_sn": 29.3,
+    "kelime": 63,
+    "kelime_sn_genel": 2.15,
+    "kelime_sn_konusurken": 2.87,
+    "cumle": 7,
+    "cumle_ort_kelime": 9.0,
+    "cumle_ortanca_kelime": 5,
+    "cumle_en_uzun": 24,
+    "kisa_cumle_pct": 57.1,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 11.1,
+    "ben_pct": 0.0,
+    "biz_pct": 1.6,
+    "olumsuz_pct": 0.0,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 4,
+    "ilk_soru_sn": 736.5,
+    "sessizlik_sn": 7.4,
+    "sessizlik_pct": 25.1,
+    "bosluk_adet": 14,
+    "en_uzun_bosluk_sn": 3.45,
+    "en_uzun_ic_bosluk_sn": 1.9,
+    "baglacla_baslayan_pct": 28.6,
+    "ama_cumle": 2,
+    "ilk_kelimeler": {
+     "but": 2,
+     "your": 2,
+     "at": 1,
+     "when": 1,
+     "we": 1
+    }
+   },
+   "magaza": {
+    "bas_sn": 762.15,
+    "bit_sn": 823.0,
+    "sure_sn": 60.9,
+    "kelime": 164,
+    "kelime_sn_genel": 2.7,
+    "kelime_sn_konusurken": 3.22,
+    "cumle": 11,
+    "cumle_ort_kelime": 14.9,
+    "cumle_ortanca_kelime": 14,
+    "cumle_en_uzun": 20,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 6.7,
+    "ben_pct": 0.0,
+    "biz_pct": 4.3,
+    "olumsuz_pct": 0.6,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 9.9,
+    "sessizlik_pct": 16.3,
+    "bosluk_adet": 28,
+    "en_uzun_bosluk_sn": 2.9,
+    "en_uzun_ic_bosluk_sn": 1.5,
+    "baglacla_baslayan_pct": 9.1,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "it's": 2,
+     "we": 1,
+     "but": 1,
+     "get": 1,
+     "the": 1,
+     "taking": 1,
+     "to": 1,
+     "complete": 1
+    }
+   },
+   "son_kart": {
+    "bas_sn": 823.0,
+    "bit_sn": 840,
+    "sure_sn": 17.0,
+    "kelime": 0
+   }
+  },
+  "kanca_cumleleri": [
+   {
+    "sn": 12.2,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 20.6,
+    "kelime": 10,
+    "soru": false,
+    "sayi": 1
+   },
+   {
+    "sn": 25.6,
+    "kelime": 18,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 33.6,
+    "kelime": 11,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 37.2,
+    "kelime": 13,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 42.3,
+    "kelime": 5,
+    "soru": true,
+    "sayi": 0
+   },
+   {
+    "sn": 44.5,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 49.8,
+    "kelime": 11,
+    "soru": false,
+    "sayi": 2
+   },
+   {
+    "sn": 55.7,
+    "kelime": 18,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 63.7,
+    "kelime": 16,
+    "soru": false,
+    "sayi": 0
+   }
+  ],
+  "vuruslar": [
+   {
+    "ad": "Ön duyuru (canlı çekim, mağaza)",
+    "bas_sn": 0,
+    "sure_sn": 12.1,
+    "kelime": 29,
+    "cumle": 3,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.41,
+    "sessizlik_sn": 2.0
+   },
+   {
+    "ad": "Kanca: son kalp atışı",
+    "bas_sn": 12.05,
+    "sure_sn": 58.2,
+    "kelime": 126,
+    "cumle": 10,
+    "sayi": 2,
+    "soru": 1,
+    "kelime_sn": 2.16,
+    "sessizlik_sn": 13.8
+   },
+   {
+    "ad": "Başlık sorusu",
+    "bas_sn": 70.25,
+    "sure_sn": 3.3,
+    "kelime": 7,
+    "cumle": 1,
+    "sayi": 0,
+    "soru": 1,
+    "kelime_sn": 2.12,
+    "sessizlik_sn": 0.9
+   },
+   {
+    "ad": "İlke: ölüm oksijensizliktir",
+    "bas_sn": 73.55,
+    "sure_sn": 53.1,
+    "kelime": 136,
+    "cumle": 7,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.56,
+    "sessizlik_sn": 6.1
+   },
+   {
+    "ad": "İlk ölen beyin",
+    "bas_sn": 126.64,
+    "sure_sn": 22.9,
+    "kelime": 59,
+    "cumle": 4,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.58,
+    "sessizlik_sn": 2.3
+   },
+   {
+    "ad": "Sponsor arası (hikâyenin içinden)",
+    "bas_sn": 149.54,
+    "sure_sn": 79.7,
+    "kelime": 222,
+    "cumle": 18,
+    "sayi": 3,
+    "soru": 2,
+    "kelime_sn": 2.79,
+    "sessizlik_sn": 11.7
+   },
+   {
+    "ad": "Nöron nasıl ölür: zar, iyonlar, kalsiyum",
+    "bas_sn": 229.24,
+    "sure_sn": 108.5,
+    "kelime": 275,
+    "cumle": 18,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.53,
+    "sessizlik_sn": 14.2
+   },
+   {
+    "ad": "Zincirleme çöküş",
+    "bas_sn": 337.74,
+    "sure_sn": 15.1,
+    "kelime": 35,
+    "cumle": 2,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.32,
+    "sessizlik_sn": 2.1
+   },
+   {
+    "ad": "Bir şey hissediyor musun? Beyin kaybı, yasal ölüm",
+    "bas_sn": 352.84,
+    "sure_sn": 62.5,
+    "kelime": 163,
+    "cumle": 13,
+    "sayi": 1,
+    "soru": 2,
+    "kelime_sn": 2.61,
+    "sessizlik_sn": 8.9
+   },
+   {
+    "ad": "2. perde: ağır sanayi (organlar)",
+    "bas_sn": 415.35,
+    "sure_sn": 51.3,
+    "kelime": 137,
+    "cumle": 7,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.67,
+    "sessizlik_sn": 5.9
+   },
+   {
+    "ad": "Hücreler kendini sindiriyor",
+    "bas_sn": 466.65,
+    "sure_sn": 39.9,
+    "kelime": 105,
+    "cumle": 6,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.63,
+    "sessizlik_sn": 5.0
+   },
+   {
+    "ad": "Ölüm katılığı ve son kalp kasılması",
+    "bas_sn": 506.55,
+    "sure_sn": 35.2,
+    "kelime": 96,
+    "cumle": 7,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.73,
+    "sessizlik_sn": 2.9
+   },
+   {
+    "ad": "3. perde: nekrobiyom",
+    "bas_sn": 541.75,
+    "sure_sn": 48.4,
+    "kelime": 112,
+    "cumle": 11,
+    "sayi": 3,
+    "soru": 0,
+    "kelime_sn": 2.31,
+    "sessizlik_sn": 8.0
+   },
+   {
+    "ad": "Bağışıklığın son direnişi",
+    "bas_sn": 590.15,
+    "sure_sn": 52.4,
+    "kelime": 136,
+    "cumle": 11,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.6,
+    "sessizlik_sn": 6.4
+   },
+   {
+    "ad": "Bakteriler de kaybediyor",
+    "bas_sn": 642.55,
+    "sure_sn": 13.4,
+    "kelime": 36,
+    "cumle": 3,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.69,
+    "sessizlik_sn": 2.2
+   },
+   {
+    "ad": "Ölüm paradoksu: hâlâ yaşayan hücreler",
+    "bas_sn": 655.95,
+    "sure_sn": 76.9,
+    "kelime": 214,
+    "cumle": 11,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.78,
+    "sessizlik_sn": 9.7
+   },
+   {
+    "ad": "Kapanış: ne zaman öldün?",
+    "bas_sn": 732.85,
+    "sure_sn": 29.3,
+    "kelime": 63,
+    "cumle": 7,
+    "sayi": 0,
+    "soru": 4,
+    "kelime_sn": 2.15,
+    "sessizlik_sn": 7.4
+   },
+   {
+    "ad": "Mağaza bölümü",
+    "bas_sn": 762.15,
+    "sure_sn": 60.9,
+    "kelime": 164,
+    "cumle": 11,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.7,
+    "sessizlik_sn": 9.9
+   },
+   {
+    "ad": "Son kart",
+    "bas_sn": 823.0,
+    "sure_sn": 17.0,
+    "kelime": 0,
+    "cumle": 0,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 0,
+    "sessizlik_sn": 0
+   }
+  ],
+  "film": {
+   "araliklar": [
+    [
+     12.05,
+     149.54
+    ],
+    [
+     229.24,
+     762.15
+    ]
+   ],
+   "sure_sn": 670.4,
+   "kelime": 1700,
+   "kelime_sn_genel": 2.54,
+   "kelime_sn_konusurken": 2.97,
+   "cumle": 118,
+   "cumle_ort_kelime": 14.4,
+   "cumle_ortanca_kelime": 13.5,
+   "cumle_en_uzun": 47,
+   "kisa_cumle_pct": 11.9,
+   "uzun_cumle_pct": 10.2,
+   "uzun_sonra_kisa": 3,
+   "sen_pct": 5.6,
+   "ben_pct": 0.0,
+   "biz_pct": 0.2,
+   "olumsuz_pct": 1.4,
+   "sayi": 14,
+   "sayi_dk": 1.3,
+   "soru": 8,
+   "sessizlik_sn": 97.5,
+   "sessizlik_pct": 14.5,
+   "ama_cumle": 10,
+   "bosluk_adet": 325,
+   "en_uzun_bosluk_sn": 3.45,
+   "baglacla_baslayan_pct": 15.2
+  },
+  "bolum_basliklari_sn": [
+   {
+    "sn": 70.4,
+    "kelime": 7
+   },
+   {
+    "sn": 415.5,
+    "kelime": 6
+   },
+   {
+    "sn": 546.5,
+    "kelime": 3
+   },
+   {
+    "sn": 656.1,
+    "kelime": 3
+   }
+  ],
+  "son_kart_kelime_otomatik": 35
+ },
+ "k02": {
+  "video_id": "5_Fayfx2NUM",
+  "baslik": "How I Survived Late-Stage Cancer (A Fun Story)",
+  "video_sure_sn": 894,
+  "hizalama_pct": 97.2,
+  "bolumler": {
+   "kanca": {
+    "bas_sn": 0,
+    "bit_sn": 117.81,
+    "sure_sn": 117.8,
+    "kelime": 291,
+    "kelime_sn_genel": 2.47,
+    "kelime_sn_konusurken": 2.92,
+    "cumle": 25,
+    "cumle_ort_kelime": 11.6,
+    "cumle_ortanca_kelime": 8,
+    "cumle_en_uzun": 27,
+    "kisa_cumle_pct": 28.0,
+    "uzun_cumle_pct": 8.0,
+    "uzun_sonra_kisa": 5,
+    "sen_pct": 0.7,
+    "ben_pct": 6.5,
+    "biz_pct": 0.3,
+    "olumsuz_pct": 0.3,
+    "sayi": 4,
+    "sayi_dk": 2.0,
+    "ilk_sayi_sn": 10.5,
+    "soru": 1,
+    "ilk_soru_sn": 93.3,
+    "sessizlik_sn": 18.1,
+    "sessizlik_pct": 15.4,
+    "bosluk_adet": 66,
+    "en_uzun_bosluk_sn": 1.44,
+    "en_uzun_ic_bosluk_sn": 1.44,
+    "baglacla_baslayan_pct": 28.0,
+    "ama_cumle": 3,
+    "ilk_kelimeler": {
+     "a": 3,
+     "but": 3,
+     "and": 3,
+     "one": 2,
+     "the": 2,
+     "my": 2,
+     "this": 1,
+     "going": 1
+    }
+   },
+   "govde": {
+    "bas_sn": 117.81,
+    "bit_sn": 631.87,
+    "sure_sn": 514.1,
+    "kelime": 1301,
+    "kelime_sn_genel": 2.53,
+    "kelime_sn_konusurken": 2.97,
+    "cumle": 86,
+    "cumle_ort_kelime": 15.1,
+    "cumle_ortanca_kelime": 14.0,
+    "cumle_en_uzun": 35,
+    "kisa_cumle_pct": 7.0,
+    "uzun_cumle_pct": 11.6,
+    "uzun_sonra_kisa": 4,
+    "sen_pct": 2.2,
+    "ben_pct": 0.5,
+    "biz_pct": 0.1,
+    "olumsuz_pct": 1.8,
+    "sayi": 15,
+    "sayi_dk": 1.8,
+    "ilk_sayi_sn": 135.1,
+    "soru": 1,
+    "ilk_soru_sn": 309.4,
+    "sessizlik_sn": 76.1,
+    "sessizlik_pct": 14.8,
+    "bosluk_adet": 258,
+    "en_uzun_bosluk_sn": 1.69,
+    "en_uzun_ic_bosluk_sn": 1.6,
+    "baglacla_baslayan_pct": 17.4,
+    "ama_cumle": 4,
+    "ilk_kelimeler": {
+     "the": 9,
+     "cisplatin": 6,
+     "and": 6,
+     "in": 5,
+     "but": 4,
+     "it": 3,
+     "if": 3,
+     "your": 3
+    }
+   },
+   "kapanis": {
+    "bas_sn": 631.87,
+    "bit_sn": 732.83,
+    "sure_sn": 101.0,
+    "kelime": 263,
+    "kelime_sn_genel": 2.6,
+    "kelime_sn_konusurken": 3.21,
+    "cumle": 25,
+    "cumle_ort_kelime": 10.5,
+    "cumle_ortanca_kelime": 9,
+    "cumle_en_uzun": 22,
+    "kisa_cumle_pct": 28.0,
+    "uzun_cumle_pct": 0.0,
+    "uzun_sonra_kisa": 1,
+    "sen_pct": 2.3,
+    "ben_pct": 7.6,
+    "biz_pct": 1.1,
+    "olumsuz_pct": 4.2,
+    "sayi": 1,
+    "sayi_dk": 0.6,
+    "ilk_sayi_sn": 649.9,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 18.9,
+    "sessizlik_pct": 18.8,
+    "bosluk_adet": 47,
+    "en_uzun_bosluk_sn": 3.69,
+    "en_uzun_ic_bosluk_sn": 1.56,
+    "baglacla_baslayan_pct": 12.0,
+    "ama_cumle": 3,
+    "ilk_kelimeler": {
+     "but": 3,
+     "it": 2,
+     "i": 2,
+     "this": 2,
+     "to": 2,
+     "final": 1,
+     "at": 1,
+     "cancer": 1
+    }
+   },
+   "sponsor": {
+    "bas_sn": 732.83,
+    "bit_sn": 828.35,
+    "sure_sn": 95.5,
+    "kelime": 232,
+    "kelime_sn_genel": 2.43,
+    "kelime_sn_konusurken": 2.91,
+    "cumle": 17,
+    "cumle_ort_kelime": 13.6,
+    "cumle_ortanca_kelime": 14,
+    "cumle_en_uzun": 26,
+    "kisa_cumle_pct": 11.8,
+    "uzun_cumle_pct": 17.6,
+    "uzun_sonra_kisa": 1,
+    "sen_pct": 7.3,
+    "ben_pct": 0.0,
+    "biz_pct": 1.3,
+    "olumsuz_pct": 0.4,
+    "sayi": 3,
+    "sayi_dk": 1.9,
+    "ilk_sayi_sn": 741.1,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 15.7,
+    "sessizlik_pct": 16.4,
+    "bosluk_adet": 47,
+    "en_uzun_bosluk_sn": 4.05,
+    "en_uzun_ic_bosluk_sn": 1.36,
+    "baglacla_baslayan_pct": 17.6,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "and": 3,
+     "kurzgesagt": 1,
+     "it's": 1,
+     "even": 1,
+     "that's": 1,
+     "odoo": 1,
+     "we": 1,
+     "for": 1
+    }
+   },
+   "magaza": {
+    "bas_sn": 828.35,
+    "bit_sn": 878.0,
+    "sure_sn": 49.6,
+    "kelime": 123,
+    "kelime_sn_genel": 2.48,
+    "kelime_sn_konusurken": 2.89,
+    "cumle": 8,
+    "cumle_ort_kelime": 15.4,
+    "cumle_ortanca_kelime": 16.0,
+    "cumle_en_uzun": 26,
+    "kisa_cumle_pct": 12.5,
+    "uzun_cumle_pct": 12.5,
+    "uzun_sonra_kisa": 1,
+    "sen_pct": 4.1,
+    "ben_pct": 0.0,
+    "biz_pct": 6.5,
+    "olumsuz_pct": 0.0,
+    "sayi": 1,
+    "sayi_dk": 1.2,
+    "ilk_sayi_sn": 842.3,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 7.1,
+    "sessizlik_pct": 14.3,
+    "bosluk_adet": 27,
+    "en_uzun_bosluk_sn": 2.22,
+    "en_uzun_ic_bosluk_sn": 1.24,
+    "baglacla_baslayan_pct": 0.0,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "every": 1,
+     "this": 1,
+     "12": 1,
+     "it's": 1,
+     "the": 1,
+     "by": 1,
+     "thank": 1,
+     "get": 1
+    }
+   },
+   "son_kart": {
+    "bas_sn": 878.0,
+    "bit_sn": 894,
+    "sure_sn": 16.0,
+    "kelime": 0
+   }
+  },
+  "kanca_cumleleri": [
+   {
+    "sn": 0.0,
+    "kelime": 6,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 2.52,
+    "kelime": 21,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 10.32,
+    "kelime": 23,
+    "soru": false,
+    "sayi": 2
+   },
+   {
+    "sn": 17.68,
+    "kelime": 4,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 20.44,
+    "kelime": 7,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 23.92,
+    "kelime": 16,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 28.8,
+    "kelime": 5,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 31.92,
+    "kelime": 6,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 34.44,
+    "kelime": 3,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 36.68,
+    "kelime": 7,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 40.4,
+    "kelime": 15,
+    "soru": false,
+    "sayi": 1
+   },
+   {
+    "sn": 46.32,
+    "kelime": 21,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 53.52,
+    "kelime": 2,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 55.12,
+    "kelime": 16,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 62.84,
+    "kelime": 20,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 69.92,
+    "kelime": 5,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 72.68,
+    "kelime": 7,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 74.72,
+    "kelime": 14,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 80.32,
+    "kelime": 27,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 88.32,
+    "kelime": 4,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 90.44,
+    "kelime": 4,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 93.28,
+    "kelime": 11,
+    "soru": true,
+    "sayi": 0
+   },
+   {
+    "sn": 98.48,
+    "kelime": 27,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 109.32,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 113.52,
+    "kelime": 8,
+    "soru": false,
+    "sayi": 1
+   }
+  ],
+  "vuruslar": [
+   {
+    "ad": "Kanca: beklenti kırma + teşhis",
+    "bas_sn": 0,
+    "sure_sn": 23.8,
+    "kelime": 61,
+    "cumle": 5,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.57,
+    "sessizlik_sn": 3.3
+   },
+   {
+    "ad": "Kanca: anı (tek damla)",
+    "bas_sn": 23.77,
+    "sure_sn": 69.4,
+    "kelime": 172,
+    "cumle": 16,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.48,
+    "sessizlik_sn": 10.5
+   },
+   {
+    "ad": "Kanca: soru + söz",
+    "bas_sn": 93.13,
+    "sure_sn": 24.7,
+    "kelime": 58,
+    "cumle": 4,
+    "sayi": 1,
+    "soru": 1,
+    "kelime_sn": 2.35,
+    "sessizlik_sn": 4.0
+   },
+   {
+    "ad": "Bölüm 1: tesadüfi keşif (1960'lar)",
+    "bas_sn": 117.81,
+    "sure_sn": 44.6,
+    "kelime": 96,
+    "cumle": 6,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.15,
+    "sessizlik_sn": 8.9
+   },
+   {
+    "ad": "Fareler, sonra insan deneyleri: felaket",
+    "bas_sn": 162.42,
+    "sure_sn": 78.1,
+    "kelime": 202,
+    "cumle": 14,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.59,
+    "sessizlik_sn": 11.3
+   },
+   {
+    "ad": "Dönüm noktası: 11 hasta, 3 tam iyileşme",
+    "bas_sn": 240.54,
+    "sure_sn": 53.2,
+    "kelime": 123,
+    "cumle": 8,
+    "sayi": 6,
+    "soru": 0,
+    "kelime_sn": 2.31,
+    "sessizlik_sn": 9.1
+   },
+   {
+    "ad": "Bugün: %95 sağkalım + köprü sorusu",
+    "bas_sn": 293.78,
+    "sure_sn": 22.8,
+    "kelime": 56,
+    "cumle": 4,
+    "sayi": 1,
+    "soru": 1,
+    "kelime_sn": 2.46,
+    "sessizlik_sn": 3.4
+   },
+   {
+    "ad": "Bölüm 2: ilaç vücuda giriyor",
+    "bas_sn": 316.54,
+    "sure_sn": 57.0,
+    "kelime": 157,
+    "cumle": 10,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.75,
+    "sessizlik_sn": 6.5
+   },
+   {
+    "ad": "Hücrenin içi: DNA fermuarı, sakız",
+    "bas_sn": 373.59,
+    "sure_sn": 87.5,
+    "kelime": 212,
+    "cumle": 14,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.42,
+    "sessizlik_sn": 13.5
+   },
+   {
+    "ad": "Hızlı bölünen hücreler ve yan etkiler",
+    "bas_sn": 461.1,
+    "sure_sn": 48.1,
+    "kelime": 132,
+    "cumle": 8,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.74,
+    "sessizlik_sn": 6.1
+   },
+   {
+    "ad": "Kanser hücresi neden dayanamıyor",
+    "bas_sn": 509.19,
+    "sure_sn": 75.7,
+    "kelime": 190,
+    "cumle": 11,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.51,
+    "sessizlik_sn": 9.5
+   },
+   {
+    "ad": "Anlatıcının sonucu ve izleyiciye söz",
+    "bas_sn": 584.91,
+    "sure_sn": 47.0,
+    "kelime": 133,
+    "cumle": 11,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.83,
+    "sessizlik_sn": 6.5
+   },
+   {
+    "ad": "Son düşünceler",
+    "bas_sn": 631.87,
+    "sure_sn": 101.0,
+    "kelime": 263,
+    "cumle": 25,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.6,
+    "sessizlik_sn": 18.9
+   },
+   {
+    "ad": "Sponsor",
+    "bas_sn": 732.83,
+    "sure_sn": 95.5,
+    "kelime": 232,
+    "cumle": 17,
+    "sayi": 3,
+    "soru": 0,
+    "kelime_sn": 2.43,
+    "sessizlik_sn": 15.7
+   },
+   {
+    "ad": "Takvim bölümü",
+    "bas_sn": 828.35,
+    "sure_sn": 49.6,
+    "kelime": 123,
+    "cumle": 8,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.48,
+    "sessizlik_sn": 7.1
+   },
+   {
+    "ad": "Son kart",
+    "bas_sn": 878.0,
+    "sure_sn": 16.0,
+    "kelime": 0,
+    "cumle": 0,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 0,
+    "sessizlik_sn": 0
+   }
+  ],
+  "film": {
+   "araliklar": [
+    [
+     0,
+     732.83
+    ]
+   ],
+   "sure_sn": 732.8,
+   "kelime": 1855,
+   "kelime_sn_genel": 2.53,
+   "kelime_sn_konusurken": 2.99,
+   "cumle": 136,
+   "cumle_ort_kelime": 13.6,
+   "cumle_ortanca_kelime": 13.0,
+   "cumle_en_uzun": 35,
+   "kisa_cumle_pct": 14.7,
+   "uzun_cumle_pct": 8.8,
+   "uzun_sonra_kisa": 10,
+   "sen_pct": 2.0,
+   "ben_pct": 2.4,
+   "biz_pct": 0.3,
+   "olumsuz_pct": 1.9,
+   "sayi": 20,
+   "sayi_dk": 1.6,
+   "soru": 2,
+   "sessizlik_sn": 113.4,
+   "sessizlik_pct": 15.5,
+   "ama_cumle": 10,
+   "bosluk_adet": 371,
+   "en_uzun_bosluk_sn": 3.69,
+   "baglacla_baslayan_pct": 18.4
+  },
+  "bolum_basliklari_sn": [
+   {
+    "sn": 117.96,
+    "kelime": 6
+   },
+   {
+    "sn": 316.69,
+    "kelime": 7
+   },
+   {
+    "sn": 632.02,
+    "kelime": 2
+   }
+  ],
+  "son_kart_kelime_otomatik": 34
+ },
+ "k03": {
+  "video_id": "PXbVn-f_wuM",
+  "baslik": "You Will Only Like Half of This Video",
+  "video_sure_sn": 213,
+  "hizalama_pct": 98.6,
+  "bolumler": {
+   "kanca": {
+    "bas_sn": 0,
+    "bit_sn": 73.29,
+    "sure_sn": 73.3,
+    "kelime": 181,
+    "kelime_sn_genel": 2.47,
+    "kelime_sn_konusurken": 2.77,
+    "cumle": 11,
+    "cumle_ort_kelime": 16.5,
+    "cumle_ortanca_kelime": 17,
+    "cumle_en_uzun": 25,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 27.3,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 1.1,
+    "ben_pct": 0.0,
+    "biz_pct": 5.0,
+    "olumsuz_pct": 2.2,
+    "sayi": 4,
+    "sayi_dk": 3.3,
+    "ilk_sayi_sn": 44.1,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 7.9,
+    "sessizlik_pct": 10.8,
+    "bosluk_adet": 38,
+    "en_uzun_bosluk_sn": 1.48,
+    "en_uzun_ic_bosluk_sn": 1.48,
+    "baglacla_baslayan_pct": 18.2,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "hey": 1,
+     "that's": 1,
+     "this": 1,
+     "when": 1,
+     "human": 1,
+     "today": 1,
+     "last": 1,
+     "that": 1
+    }
+   },
+   "tanitim": {
+    "bas_sn": 73.29,
+    "bit_sn": 199.0,
+    "sure_sn": 125.7,
+    "kelime": 308,
+    "kelime_sn_genel": 2.45,
+    "kelime_sn_konusurken": 2.87,
+    "cumle": 17,
+    "cumle_ort_kelime": 18.1,
+    "cumle_ortanca_kelime": 18,
+    "cumle_en_uzun": 32,
+    "kisa_cumle_pct": 5.9,
+    "uzun_cumle_pct": 23.5,
+    "uzun_sonra_kisa": 1,
+    "sen_pct": 1.9,
+    "ben_pct": 0.0,
+    "biz_pct": 4.5,
+    "olumsuz_pct": 2.3,
+    "sayi": 4,
+    "sayi_dk": 1.9,
+    "ilk_sayi_sn": 107.7,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 18.4,
+    "sessizlik_pct": 14.6,
+    "bosluk_adet": 51,
+    "en_uzun_bosluk_sn": 2.28,
+    "en_uzun_ic_bosluk_sn": 1.92,
+    "baglacla_baslayan_pct": 5.9,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "that's": 2,
+     "the": 2,
+     "our": 1,
+     "we": 1,
+     "for": 1,
+     "it": 1,
+     "in": 1,
+     "but": 1
+    }
+   }
+  },
+  "kanca_cumleleri": [
+   {
+    "sn": 1.0,
+    "kelime": 8,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 4.92,
+    "kelime": 25,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 15.32,
+    "kelime": 17,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 21.68,
+    "kelime": 25,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 29.24,
+    "kelime": 18,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 36.92,
+    "kelime": 15,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 43.16,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 3
+   },
+   {
+    "sn": 48.52,
+    "kelime": 8,
+    "soru": false,
+    "sayi": 2
+   },
+   {
+    "sn": 52.04,
+    "kelime": 22,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 61.2,
+    "kelime": 25,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 70.8,
+    "kelime": 6,
+    "soru": false,
+    "sayi": 0
+   }
+  ],
+  "vuruslar": [
+   {
+    "ad": "Kanca: uyarı + tanım",
+    "bas_sn": 0,
+    "sure_sn": 15.2,
+    "kelime": 33,
+    "cumle": 2,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.18,
+    "sessizlik_sn": 2.1
+   },
+   {
+    "ad": "Tehlike: toplum için",
+    "bas_sn": 15.17,
+    "sure_sn": 21.6,
+    "kelime": 60,
+    "cumle": 3,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.78,
+    "sessizlik_sn": 1.8
+   },
+   {
+    "ad": "Sayılar",
+    "bas_sn": 36.77,
+    "sure_sn": 33.9,
+    "kelime": 82,
+    "cumle": 5,
+    "sayi": 4,
+    "soru": 0,
+    "kelime_sn": 2.42,
+    "sessizlik_sn": 3.5
+   },
+   {
+    "ad": "Dönüş cümlesi",
+    "bas_sn": 70.65,
+    "sure_sn": 2.6,
+    "kelime": 6,
+    "cumle": 1,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.27,
+    "sessizlik_sn": 0.0
+   },
+   {
+    "ad": "Takvim tanıtımı",
+    "bas_sn": 73.29,
+    "sure_sn": 139.7,
+    "kelime": 308,
+    "cumle": 17,
+    "sayi": 4,
+    "soru": 0,
+    "kelime_sn": 2.2,
+    "sessizlik_sn": 32.4
+   }
+  ],
+  "film": {
+   "araliklar": [
+    [
+     0,
+     73.29
+    ]
+   ],
+   "sure_sn": 73.3,
+   "kelime": 181,
+   "kelime_sn_genel": 2.47,
+   "kelime_sn_konusurken": 2.77,
+   "cumle": 11,
+   "cumle_ort_kelime": 16.5,
+   "cumle_ortanca_kelime": 17,
+   "cumle_en_uzun": 25,
+   "kisa_cumle_pct": 0.0,
+   "uzun_cumle_pct": 27.3,
+   "uzun_sonra_kisa": 0,
+   "sen_pct": 1.1,
+   "ben_pct": 0.0,
+   "biz_pct": 5.0,
+   "olumsuz_pct": 2.2,
+   "sayi": 4,
+   "sayi_dk": 3.3,
+   "soru": 0,
+   "sessizlik_sn": 7.9,
+   "sessizlik_pct": 10.8,
+   "ama_cumle": 1,
+   "bosluk_adet": 38,
+   "en_uzun_bosluk_sn": 1.48,
+   "baglacla_baslayan_pct": 18.2
+  },
+  "bolum_basliklari_sn": [],
+  "son_kart_kelime_otomatik": 0
+ },
+ "k04": {
+  "video_id": "_y9JuojAIg0",
+  "baslik": "We Finally Know More About Humanity's First Civilization",
+  "video_sure_sn": 1050,
+  "hizalama_pct": 97.4,
+  "bolumler": {
+   "kanca": {
+    "bas_sn": 0,
+    "bit_sn": 80.25,
+    "sure_sn": 80.2,
+    "kelime": 187,
+    "kelime_sn_genel": 2.33,
+    "kelime_sn_konusurken": 2.78,
+    "cumle": 12,
+    "cumle_ort_kelime": 15.6,
+    "cumle_ortanca_kelime": 11.5,
+    "cumle_en_uzun": 33,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 25.0,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 1.6,
+    "ben_pct": 0.0,
+    "biz_pct": 6.4,
+    "olumsuz_pct": 2.7,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 13.1,
+    "sessizlik_pct": 16.3,
+    "bosluk_adet": 42,
+    "en_uzun_bosluk_sn": 1.8,
+    "en_uzun_ic_bosluk_sn": 1.8,
+    "baglacla_baslayan_pct": 8.3,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "we": 3,
+     "you": 1,
+     "what": 1,
+     "much": 1,
+     "invisible": 1,
+     "almost": 1,
+     "the": 1,
+     "only": 1
+    }
+   },
+   "on_kabul": {
+    "bas_sn": 80.25,
+    "bit_sn": 175.61,
+    "sure_sn": 95.4,
+    "kelime": 246,
+    "kelime_sn_genel": 2.58,
+    "kelime_sn_konusurken": 3.12,
+    "cumle": 13,
+    "cumle_ort_kelime": 18.9,
+    "cumle_ortanca_kelime": 20,
+    "cumle_en_uzun": 34,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 23.1,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 0.8,
+    "ben_pct": 0.0,
+    "biz_pct": 6.1,
+    "olumsuz_pct": 0.0,
+    "sayi": 6,
+    "sayi_dk": 3.8,
+    "ilk_sayi_sn": 86.8,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 16.6,
+    "sessizlik_pct": 17.4,
+    "bosluk_adet": 44,
+    "en_uzun_bosluk_sn": 2.64,
+    "en_uzun_ic_bosluk_sn": 2.64,
+    "baglacla_baslayan_pct": 23.1,
+    "ama_cumle": 1,
+    "ilk_kelimeler": {
+     "and": 2,
+     "the": 2,
+     "this": 2,
+     "first": 1,
+     "it": 1,
+     "if": 1,
+     "you": 1,
+     "modern": 1
+    }
+   },
+   "govde": {
+    "bas_sn": 175.61,
+    "bit_sn": 896.77,
+    "sure_sn": 721.2,
+    "kelime": 1822,
+    "kelime_sn_genel": 2.53,
+    "kelime_sn_konusurken": 2.95,
+    "cumle": 105,
+    "cumle_ort_kelime": 17.4,
+    "cumle_ortanca_kelime": 15,
+    "cumle_en_uzun": 49,
+    "kisa_cumle_pct": 4.8,
+    "uzun_cumle_pct": 19.0,
+    "uzun_sonra_kisa": 3,
+    "sen_pct": 0.2,
+    "ben_pct": 0.0,
+    "biz_pct": 1.3,
+    "olumsuz_pct": 0.8,
+    "sayi": 23,
+    "sayi_dk": 1.9,
+    "ilk_sayi_sn": 193.8,
+    "soru": 5,
+    "ilk_soru_sn": 217.1,
+    "sessizlik_sn": 102.8,
+    "sessizlik_pct": 14.3,
+    "bosluk_adet": 342,
+    "en_uzun_bosluk_sn": 2.0,
+    "en_uzun_ic_bosluk_sn": 2.0,
+    "baglacla_baslayan_pct": 9.5,
+    "ama_cumle": 4,
+    "ilk_kelimeler": {
+     "the": 8,
+     "we": 6,
+     "it": 5,
+     "in": 4,
+     "a": 4,
+     "but": 4,
+     "and": 4,
+     "this": 3
+    }
+   },
+   "kapanis": {
+    "bas_sn": 896.77,
+    "bit_sn": 941.37,
+    "sure_sn": 44.6,
+    "kelime": 117,
+    "kelime_sn_genel": 2.62,
+    "kelime_sn_konusurken": 3.36,
+    "cumle": 7,
+    "cumle_ort_kelime": 16.7,
+    "cumle_ortanca_kelime": 14,
+    "cumle_en_uzun": 33,
+    "kisa_cumle_pct": 14.3,
+    "uzun_cumle_pct": 14.3,
+    "uzun_sonra_kisa": 1,
+    "sen_pct": 0.0,
+    "ben_pct": 0.0,
+    "biz_pct": 3.4,
+    "olumsuz_pct": 1.7,
+    "sayi": 0,
+    "sayi_dk": 0.0,
+    "ilk_sayi_sn": null,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 9.8,
+    "sessizlik_pct": 21.9,
+    "bosluk_adet": 20,
+    "en_uzun_bosluk_sn": 4.29,
+    "en_uzun_ic_bosluk_sn": 1.76,
+    "baglacla_baslayan_pct": 0.0,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "it": 2,
+     "kushim": 1,
+     "a": 1,
+     "what": 1,
+     "we": 1,
+     "all": 1
+    }
+   },
+   "magaza": {
+    "bas_sn": 941.37,
+    "bit_sn": 1035.5,
+    "sure_sn": 94.1,
+    "kelime": 232,
+    "kelime_sn_genel": 2.46,
+    "kelime_sn_konusurken": 2.87,
+    "cumle": 13,
+    "cumle_ort_kelime": 17.8,
+    "cumle_ortanca_kelime": 17,
+    "cumle_en_uzun": 31,
+    "kisa_cumle_pct": 0.0,
+    "uzun_cumle_pct": 23.1,
+    "uzun_sonra_kisa": 0,
+    "sen_pct": 3.0,
+    "ben_pct": 0.0,
+    "biz_pct": 5.6,
+    "olumsuz_pct": 0.9,
+    "sayi": 5,
+    "sayi_dk": 3.2,
+    "ilk_sayi_sn": 947.6,
+    "soru": 0,
+    "ilk_soru_sn": null,
+    "sessizlik_sn": 13.4,
+    "sessizlik_pct": 14.2,
+    "bosluk_adet": 51,
+    "en_uzun_bosluk_sn": 1.68,
+    "en_uzun_ic_bosluk_sn": 1.68,
+    "baglacla_baslayan_pct": 7.7,
+    "ama_cumle": 0,
+    "ilk_kelimeler": {
+     "that's": 2,
+     "it": 1,
+     "we": 1,
+     "our": 1,
+     "each": 1,
+     "it's": 1,
+     "pair": 1,
+     "or": 1
+    }
+   },
+   "son_kart": {
+    "bas_sn": 1035.5,
+    "bit_sn": 1050,
+    "sure_sn": 14.5,
+    "kelime": 0
+   }
+  },
+  "kanca_cumleleri": [
+   {
+    "sn": 0.48,
+    "kelime": 10,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 4.92,
+    "kelime": 10,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 7.92,
+    "kelime": 11,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 12.08,
+    "kelime": 10,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 15.72,
+    "kelime": 9,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 21.16,
+    "kelime": 27,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 29.88,
+    "kelime": 18,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 38.8,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 43.8,
+    "kelime": 12,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 49.4,
+    "kelime": 8,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 54.28,
+    "kelime": 33,
+    "soru": false,
+    "sayi": 0
+   },
+   {
+    "sn": 68.52,
+    "kelime": 27,
+    "soru": false,
+    "sayi": 0
+   }
+  ],
+  "vuruslar": [
+   {
+    "ad": "Kanca: bildiğini sanıyorsun",
+    "bas_sn": 0,
+    "sure_sn": 54.1,
+    "kelime": 127,
+    "cumle": 10,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.35,
+    "sessizlik_sn": 9.3
+   },
+   {
+    "ad": "Kanca: yeni yöntemler + davet",
+    "bas_sn": 54.13,
+    "sure_sn": 26.1,
+    "kelime": 60,
+    "cumle": 2,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.3,
+    "sessizlik_sn": 3.6
+   },
+   {
+    "ad": "Ön kabul: takvimi 10.000 yıl kaydır",
+    "bas_sn": 80.25,
+    "sure_sn": 85.3,
+    "kelime": 222,
+    "cumle": 12,
+    "sayi": 6,
+    "soru": 0,
+    "kelime_sn": 2.6,
+    "sessizlik_sn": 14.6
+   },
+   {
+    "ad": "Köprü: sahne kuruldu",
+    "bas_sn": 165.57,
+    "sure_sn": 10.0,
+    "kelime": 24,
+    "cumle": 1,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.39,
+    "sessizlik_sn": 1.8
+   },
+   {
+    "ad": "Bölüm 1: Karahan Tepe, yılın ilk günü",
+    "bas_sn": 175.61,
+    "sure_sn": 114.4,
+    "kelime": 292,
+    "cumle": 16,
+    "sayi": 4,
+    "soru": 4,
+    "kelime_sn": 2.55,
+    "sessizlik_sn": 17.3
+   },
+   {
+    "ad": "Tarımın kökleri",
+    "bas_sn": 290.01,
+    "sure_sn": 42.6,
+    "kelime": 113,
+    "cumle": 5,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.66,
+    "sessizlik_sn": 4.7
+   },
+   {
+    "ad": "Taş Tepeler yayılıyor",
+    "bas_sn": 332.57,
+    "sure_sn": 35.2,
+    "kelime": 92,
+    "cumle": 4,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.62,
+    "sessizlik_sn": 4.7
+   },
+   {
+    "ad": "Bölüm 2: obsidyen ağları",
+    "bas_sn": 367.73,
+    "sure_sn": 60.8,
+    "kelime": 142,
+    "cumle": 11,
+    "sayi": 4,
+    "soru": 0,
+    "kelime_sn": 2.33,
+    "sessizlik_sn": 10.0
+   },
+   {
+    "ad": "Çatalhöyük: ev, yemek, ölüler",
+    "bas_sn": 428.57,
+    "sure_sn": 96.3,
+    "kelime": 250,
+    "cumle": 15,
+    "sayi": 2,
+    "soru": 1,
+    "kelime_sn": 2.6,
+    "sessizlik_sn": 11.6
+   },
+   {
+    "ad": "Bölüm 3: çiftçiler yayılıyor",
+    "bas_sn": 524.89,
+    "sure_sn": 42.9,
+    "kelime": 104,
+    "cumle": 7,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.42,
+    "sessizlik_sn": 5.1
+   },
+   {
+    "ad": "Şiddet ve kayıp hikâyeler",
+    "bas_sn": 567.81,
+    "sure_sn": 85.9,
+    "kelime": 217,
+    "cumle": 11,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.53,
+    "sessizlik_sn": 12.5
+   },
+   {
+    "ad": "Bölüm 4: buz barajı çöküyor",
+    "bas_sn": 653.73,
+    "sure_sn": 56.7,
+    "kelime": 144,
+    "cumle": 9,
+    "sayi": 2,
+    "soru": 0,
+    "kelime_sn": 2.54,
+    "sessizlik_sn": 8.7
+   },
+   {
+    "ad": "Kuraklık ve uyum, göç",
+    "bas_sn": 710.41,
+    "sure_sn": 41.4,
+    "kelime": 100,
+    "cumle": 7,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.41,
+    "sessizlik_sn": 5.9
+   },
+   {
+    "ad": "Nil ve Mezopotamya",
+    "bas_sn": 751.85,
+    "sure_sn": 60.0,
+    "kelime": 159,
+    "cumle": 7,
+    "sayi": 1,
+    "soru": 0,
+    "kelime_sn": 2.65,
+    "sessizlik_sn": 7.5
+   },
+   {
+    "ad": "Bölüm 5: dev yerleşimler, Uruk",
+    "bas_sn": 811.89,
+    "sure_sn": 60.4,
+    "kelime": 153,
+    "cumle": 9,
+    "sayi": 7,
+    "soru": 0,
+    "kelime_sn": 2.53,
+    "sessizlik_sn": 9.2
+   },
+   {
+    "ad": "Yöneticiler, sayım, yazı",
+    "bas_sn": 872.29,
+    "sure_sn": 24.5,
+    "kelime": 56,
+    "cumle": 4,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.29,
+    "sessizlik_sn": 3.8
+   },
+   {
+    "ad": "Kapanış: ilk isim ve unutulanlar",
+    "bas_sn": 896.77,
+    "sure_sn": 44.6,
+    "kelime": 117,
+    "cumle": 7,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 2.62,
+    "sessizlik_sn": 9.8
+   },
+   {
+    "ad": "Takvim bölümü",
+    "bas_sn": 941.37,
+    "sure_sn": 94.1,
+    "kelime": 232,
+    "cumle": 13,
+    "sayi": 5,
+    "soru": 0,
+    "kelime_sn": 2.46,
+    "sessizlik_sn": 13.4
+   },
+   {
+    "ad": "Son kart",
+    "bas_sn": 1035.5,
+    "sure_sn": 14.5,
+    "kelime": 0,
+    "cumle": 0,
+    "sayi": 0,
+    "soru": 0,
+    "kelime_sn": 0,
+    "sessizlik_sn": 0
+   }
+  ],
+  "film": {
+   "araliklar": [
+    [
+     0,
+     941.37
+    ]
+   ],
+   "sure_sn": 941.4,
+   "kelime": 2372,
+   "kelime_sn_genel": 2.52,
+   "kelime_sn_konusurken": 2.97,
+   "cumle": 137,
+   "cumle_ort_kelime": 17.3,
+   "cumle_ortanca_kelime": 15,
+   "cumle_en_uzun": 49,
+   "kisa_cumle_pct": 4.4,
+   "uzun_cumle_pct": 19.7,
+   "uzun_sonra_kisa": 4,
+   "sen_pct": 0.4,
+   "ben_pct": 0.0,
+   "biz_pct": 2.3,
+   "olumsuz_pct": 0.9,
+   "sayi": 29,
+   "sayi_dk": 1.8,
+   "soru": 5,
+   "sessizlik_sn": 142.7,
+   "sessizlik_pct": 15.2,
+   "ama_cumle": 6,
+   "bosluk_adet": 448,
+   "en_uzun_bosluk_sn": 4.29,
+   "baglacla_baslayan_pct": 10.2
+  },
+  "bolum_basliklari_sn": [
+   {
+    "sn": 175.76,
+    "kelime": 6
+   },
+   {
+    "sn": 367.88,
+    "kelime": 7
+   },
+   {
+    "sn": 525.04,
+    "kelime": 7
+   },
+   {
+    "sn": 653.88,
+    "kelime": 4
+   },
+   {
+    "sn": 812.04,
+    "kelime": 7
+   }
+  ],
+  "son_kart_kelime_otomatik": 37
+ }
+}

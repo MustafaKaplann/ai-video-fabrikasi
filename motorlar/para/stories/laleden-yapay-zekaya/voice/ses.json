@@ -1,0 +1,10 @@
+{
+ "kaynak": "Google AI Studio (2026-12-05), tek anlatıcı; kayıt cümle cümle kesildi: satir/<id>.wav. Karakter replikleri aynı sesin perdesi kaydırılarak yapıldı (perde).",
+ "ayri_sesler": false,
+ "perde": {
+  "alici": 1.19,
+  "satici": 0.84,
+  "yatirimci": 0.92
+ },
+ "perde_notu": "anlatıcı ~135 Hz. alıcı +3 yarım ton (ince), satıcı -3 (kalın), yatırımcı -1.4 (biraz kalın). rubberband, formantlar perdeyle kayar."
+}

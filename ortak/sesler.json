@@ -1,0 +1,7 @@
+{
+  "_not": "Gemini TTS ses ayarları. 'ses' alanı Gemini'deki ses kimliği. Yeni ses eklemek için buraya bir satır yaz.",
+  "tr-erkek": {"ses": "tr-tr-storyteller-1", "dil": "tr", "tarif": "61 yaşında İstanbullu hikâye anlatıcısı; derin, kadifemsi, acelesiz"},
+  "tr-kadin": {"ses": "tr-tr-tutor-1", "dil": "tr", "tarif": "52 yaşında öğretmen; enerjik, sıcak, ilgi çekici"},
+  "en-kadin": {"ses": "Laomedeia", "dil": "en", "tarif": "Neşeli, enerjik, olumlu; sosyal medya için önerilen ses"},
+  "en-erkek": {"ses": "Puck", "dil": "en", "tarif": "Neşeli, enerjik, sıcak; Pisa videosunda kullanılan ses"}
+}

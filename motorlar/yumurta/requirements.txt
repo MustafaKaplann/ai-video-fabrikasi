@@ -1,0 +1,7 @@
+# Python 3.10+
+# audio/mix.py; AI Fabrika ortak/zarf.py, ortak/bosluk_kes.py
+numpy
+# AI Fabrika ortak/kelime_saat.py (Whisper word times)
+torch
+transformers
+librosa

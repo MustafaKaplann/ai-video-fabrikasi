@@ -1,0 +1,7 @@
+# AI Fabrika Python paketleri: py fabrika.py kur
+# numpy: müzik/efekt sentezi ve miks (bütün motorlar)
+numpy
+# Whisper kelime saatleri (ortak/kelime_saat.py): yumurta ve satır bölme
+torch
+transformers
+librosa

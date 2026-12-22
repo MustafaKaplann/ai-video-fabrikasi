@@ -1,0 +1,14 @@
+{
+  "name": "kurzgesagt-stili-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Flat vector explainer look (glow, gradients, no outlines) in plain Canvas 2D: frame-exact capture with puppeteer, no Remotion.",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  },
+  "devDependencies": {
+    "@fontsource/poppins": "^5.1.0"
+  }
+}

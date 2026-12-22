@@ -1,0 +1,2024 @@
+{
+ "id": "p03",
+ "ornek_arasi_sn": 4,
+ "kareler": [
+  {
+   "t": 2,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "chip glowing on cliff, worried exec, -$399B",
+   "t_gercek": 4
+  },
+  {
+   "t": 6,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 8
+  },
+  {
+   "t": 10,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "bank, capitol, ECONOMY clipboard montage, tags",
+   "t_gercek": 12
+  },
+  {
+   "t": 14,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "S&P 500 skyline bars, red line, -$7.45B",
+   "t_gercek": 16
+  },
+  {
+   "t": 18,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "green balloon and stopwatch 0:55",
+   "t_gercek": 20
+  },
+  {
+   "t": 22,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 24
+  },
+  {
+   "t": 26,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "exec inside bubble, green bars, needle, THE AI BUBBLE?",
+   "t_gercek": 28
+  },
+  {
+   "t": 30,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "trading floor party, confetti, BEST SINCE 1982",
+   "t_gercek": 32
+  },
+  {
+   "t": 34,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 36
+  },
+  {
+   "t": 38,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "three bankers beside vault, night city",
+   "t_gercek": 40
+  },
+  {
+   "t": 42,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "OCT 31 calendar page, clock, chart",
+   "t_gercek": 44
+  },
+  {
+   "t": 46,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Nvidia HQ street, car, Santa Clara tag",
+   "t_gercek": 48
+  },
+  {
+   "t": 50,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Nvidia share price as desert hills, sunset",
+   "t_gercek": 52
+  },
+  {
+   "t": 54,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "vault of cash, scale, S&P 2026 tag",
+   "t_gercek": 56
+  },
+  {
+   "t": 58,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "dollar bill 'whole market' S&P, scissors",
+   "t_gercek": 60
+  },
+  {
+   "t": 62,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "office desk, S&P index fund box, sticky notes",
+   "t_gercek": 64
+  },
+  {
+   "t": 66,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same desk, SAFE/BORING stickers added",
+   "t_gercek": 68
+  },
+  {
+   "t": 70,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "apple, google, chip, windows mascots in desert town",
+   "t_gercek": 72
+  },
+  {
+   "t": 74,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "apple on throne, server racks, amazon box street",
+   "t_gercek": 76
+  },
+  {
+   "t": 78,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same split set, $35 of every $100 tag",
+   "t_gercek": 80
+  },
+  {
+   "t": 82,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "two characters, pie on table labeled 500",
+   "t_gercek": 84
+  },
+  {
+   "t": 86,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "pie chart 35% of companies, character",
+   "t_gercek": 88
+  },
+  {
+   "t": 90,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 92
+  },
+  {
+   "t": 94,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "seesaw 2000 27% vs now 39%, casino table, mascots",
+   "t_gercek": 96
+  },
+  {
+   "t": 98,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "cloud mascots with cash wheelbarrows, construction site",
+   "t_gercek": 100
+  },
+  {
+   "t": 102,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same site, $39B sign",
+   "t_gercek": 104
+  },
+  {
+   "t": 106,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 108
+  },
+  {
+   "t": 110,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "cost list receipt, NVIDIA CHIPS $$$$ over server hall",
+   "t_gercek": 112
+  },
+  {
+   "t": 114,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "bars $47B vs $96B, chip, exec",
+   "t_gercek": 116
+  },
+  {
+   "t": 118,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "chip on cliff, exec, sunset",
+   "t_gercek": 120
+  },
+  {
+   "t": 122,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "chip tilted, 30 date, lightning",
+   "t_gercek": 124
+  },
+  {
+   "t": 126,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "toy train track, Nvidia building, exec",
+   "t_gercek": 128
+  },
+  {
+   "t": 130,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "train track, AI lab, chip rental",
+   "t_gercek": 132
+  },
+  {
+   "t": 134,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "agreement easel, CoreWeave warehouse, stake flag",
+   "t_gercek": 136
+  },
+  {
+   "t": 138,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "agreement easel $6.3B, chips for rent sign",
+   "t_gercek": 140
+  },
+  {
+   "t": 142,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 144
+  },
+  {
+   "t": 146,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "earnings call transcript quote card",
+   "t_gercek": 148
+  },
+  {
+   "t": 150,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "two men swap money bag, $ BILLIONS",
+   "t_gercek": 152
+  },
+  {
+   "t": 154,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "desk loan scene, money bag, order form",
+   "t_gercek": 156
+  },
+  {
+   "t": 158,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "bank street, character carries chips, bank row",
+   "t_gercek": 160
+  },
+  {
+   "t": 162,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "chips for rent shop, ladder, loan window",
+   "t_gercek": 164
+  },
+  {
+   "t": 166,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "golden scale debt per $1 equity, night",
+   "t_gercek": 168
+  },
+  {
+   "t": 170,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "pawn shop WE BUY GOLD, chips as collateral",
+   "t_gercek": 172
+  },
+  {
+   "t": 174,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "factory conveyor, robot arms, NVIDIA sign",
+   "t_gercek": 176
+  },
+  {
+   "t": 178,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same factory, 2025/2024 chips, new every 1-2 years",
+   "t_gercek": 180
+  },
+  {
+   "t": 182,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Burry office, ledger 2008, night",
+   "t_gercek": 184
+  },
+  {
+   "t": 186,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "PROFITS bars on lined paper, green character, magnifier",
+   "t_gercek": 188
+  },
+  {
+   "t": 190,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "bank street at night, cart of chips",
+   "t_gercek": 192
+  },
+  {
+   "t": 194,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "pawn shop, clock, photo wall",
+   "t_gercek": 196
+  },
+  {
+   "t": 198,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "row of characters in seats, dark",
+   "t_gercek": 200
+  },
+  {
+   "t": 202,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "chip building lightning, 3 countdown",
+   "t_gercek": 204
+  },
+  {
+   "t": 206,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "IOU easel $63B, July 26 calendar tag",
+   "t_gercek": 208
+  },
+  {
+   "t": 210,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "silhouettes at round table, green pie",
+   "t_gercek": 212
+  },
+  {
+   "t": 214,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "three buyers 44% pie on table",
+   "t_gercek": 216
+  },
+  {
+   "t": 218,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "diner counter, plates stacked, OPEN sign",
+   "t_gercek": 220
+  },
+  {
+   "t": 222,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "cracked chip night, CRACK 4",
+   "t_gercek": 224
+  },
+  {
+   "t": 226,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 228
+  },
+  {
+   "t": 230,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "US east coast map, data-center capital tag",
+   "t_gercek": 232
+  },
+  {
+   "t": 234,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "worker, trucks, sign 'about 6 years', night",
+   "t_gercek": 236
+  },
+  {
+   "t": 238,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "sunset power lines, houses for sale",
+   "t_gercek": 240
+  },
+  {
+   "t": 242,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "map with red pins and string, counter 13",
+   "t_gercek": 244
+  },
+  {
+   "t": 246,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "kitchen, family, factory view through window",
+   "t_gercek": 248
+  },
+  {
+   "t": 250,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "fridge board, pinned notes, pencil",
+   "t_gercek": 252
+  },
+  {
+   "t": 254,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "electric bill pinned, bars, +$25-30 a month",
+   "t_gercek": 256
+  },
+  {
+   "t": 258,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 260
+  },
+  {
+   "t": 262,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "woman at night kitchen, data center in window",
+   "t_gercek": 264
+  },
+  {
+   "t": 266,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 268
+  },
+  {
+   "t": 270,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "red trading floor, Oct 22 calendar, Google mascot",
+   "t_gercek": 272
+  },
+  {
+   "t": 274,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "same, Oct 29 calendar",
+   "t_gercek": 276
+  },
+  {
+   "t": 278,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: Google mascot, Intel, trading floor",
+   "t_gercek": 280
+  },
+  {
+   "t": 282,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "triptych Google, Intel, Apple on podium",
+   "t_gercek": 284
+  },
+  {
+   "t": 286,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "skyline of 91 AI chip stocks, Nov 2 calendar",
+   "t_gercek": 288
+  },
+  {
+   "t": 290,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same skyline, red line falls, -$5 TRILLION",
+   "t_gercek": 292
+  },
+  {
+   "t": 294,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "dot-com vs AI 2026 timeline, snail",
+   "t_gercek": 296
+  },
+  {
+   "t": 298,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same, line falls, 4 WEEKS stamp",
+   "t_gercek": 300
+  },
+  {
+   "t": 302,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "Capitol at night, flags, searchlights",
+   "t_gercek": 304
+  },
+  {
+   "t": 306,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "ELECTION NIGHT screen, crowd, Capitol",
+   "t_gercek": 308
+  },
+  {
+   "t": 310,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "local data-center votes checklist",
+   "t_gercek": 312
+  },
+  {
+   "t": 314,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 316
+  },
+  {
+   "t": 318,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "map with NO stickers, 21 in Ohio",
+   "t_gercek": 320
+  },
+  {
+   "t": 322,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "map on TV screen, character at podium, stamp",
+   "t_gercek": 324
+  },
+  {
+   "t": 326,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same, red states stamped",
+   "t_gercek": 328
+  },
+  {
+   "t": 330,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 332
+  },
+  {
+   "t": 334,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: official with bill, woman at ballot box",
+   "t_gercek": 336
+  },
+  {
+   "t": 338,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: official, VOTE box, cash stack",
+   "t_gercek": 340
+  },
+  {
+   "t": 342,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "cash pile with character, $463 MILLION",
+   "t_gercek": 344
+  },
+  {
+   "t": 346,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same, AT LEAST $494 MILLION",
+   "t_gercek": 348
+  },
+  {
+   "t": 350,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "character on cash, Musk tweet card, night",
+   "t_gercek": 352
+  },
+  {
+   "t": 354,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "construction fence with padlocks LAND POWER PERMIT",
+   "t_gercek": 356
+  },
+  {
+   "t": 358,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "three panels SOLD, power line, permit DENIED",
+   "t_gercek": 360
+  },
+  {
+   "t": 362,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "blueprint board, planned expansion grid, red moratorium rows",
+   "t_gercek": 364
+  },
+  {
+   "t": 366,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same board, 45% AT RISK",
+   "t_gercek": 368
+  },
+  {
+   "t": 370,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Capitol lawn, servers, sleeping Capitol",
+   "t_gercek": 372
+  },
+  {
+   "t": 374,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Capitol with face, Democratic Congress banner",
+   "t_gercek": 376
+  },
+  {
+   "t": 378,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Capitol face fills frame, RULES? sticky note",
+   "t_gercek": 380
+  },
+  {
+   "t": 382,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: map pin, bill, build-out gauge",
+   "t_gercek": 384
+  },
+  {
+   "t": 386,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "hearing room, Rep. Garcia nameplate",
+   "t_gercek": 388
+  },
+  {
+   "t": 390,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "hearing room wide, five seated",
+   "t_gercek": 392
+  },
+  {
+   "t": 394,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Capitol face, red pen, banner",
+   "t_gercek": 396
+  },
+  {
+   "t": 398,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 400
+  },
+  {
+   "t": 402,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "$1 trillion shopping list held by exec",
+   "t_gercek": 404
+  },
+  {
+   "t": 406,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same list, magnifier on NVIDIA CHIPS",
+   "t_gercek": 408
+  },
+  {
+   "t": 410,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "trading floor green confetti, GREEN",
+   "t_gercek": 412
+  },
+  {
+   "t": 414,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "Dow +1,532 green line, ticker wall",
+   "t_gercek": 416
+  },
+  {
+   "t": 418,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "2022 year board, trophy",
+   "t_gercek": 420
+  },
+  {
+   "t": 422,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "trading floor, OIL -9%",
+   "t_gercek": 424
+  },
+  {
+   "t": 426,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "trading floor, Dow +1,569, Capitol screen",
+   "t_gercek": 428
+  },
+  {
+   "t": 430,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Wednesday morning, VP desk, midterms chart",
+   "t_gercek": 432
+  },
+  {
+   "t": 434,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "JD Vance tweet card, bearded man",
+   "t_gercek": 436
+  },
+  {
+   "t": 438,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Iran map, Wednesday, Brent crude tag",
+   "t_gercek": 440
+  },
+  {
+   "t": 442,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Iran map, Thursday, oil chart",
+   "t_gercek": 444
+  },
+  {
+   "t": 446,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "pre-market, Reuters printer, trading floor",
+   "t_gercek": 448
+  },
+  {
+   "t": 450,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 452
+  },
+  {
+   "t": 454,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "port, H200 crates 600,000, Beijing? customs",
+   "t_gercek": 456
+  },
+  {
+   "t": 458,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Jan 2026 calendar, top-hat man, approved stamp",
+   "t_gercek": 460
+  },
+  {
+   "t": 462,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "dark warehouse, broken H200 crates",
+   "t_gercek": 464
+  },
+  {
+   "t": 466,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "freight truck, Mainland China, red customs light",
+   "t_gercek": 468
+  },
+  {
+   "t": 470,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Washington phone call, export licence approved",
+   "t_gercek": 472
+  },
+  {
+   "t": 474,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "customs officer stamping IMPORT",
+   "t_gercek": 476
+  },
+  {
+   "t": 478,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "exec in warehouse of H200 crates",
+   "t_gercek": 480
+  },
+  {
+   "t": 482,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "exec, $400M charge, excess inventory",
+   "t_gercek": 484
+  },
+  {
+   "t": 486,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 488
+  },
+  {
+   "t": 490,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Thursday trading floor, clock 9:30",
+   "t_gercek": 492
+  },
+  {
+   "t": 494,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "green balloon, stopwatch 1:56",
+   "t_gercek": 496
+  },
+  {
+   "t": 498,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "NASDAQ -1% red board, traders",
+   "t_gercek": 500
+  },
+  {
+   "t": 502,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "elevator, Dow -645",
+   "t_gercek": 504
+  },
+  {
+   "t": 506,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "S&P skyline, red line, -$2 TRILLION",
+   "t_gercek": 508
+  },
+  {
+   "t": 510,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 512
+  },
+  {
+   "t": 514,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "scale, Amazon 2026 building budget, boxes",
+   "t_gercek": 516
+  },
+  {
+   "t": 518,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "VIX fear gauge, trading floor",
+   "t_gercek": 520
+  },
+  {
+   "t": 522,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "CRASH INSURANCE, today's price 22",
+   "t_gercek": 524
+  },
+  {
+   "t": 526,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Dow red line falls, second day after midterm",
+   "t_gercek": 528
+  },
+  {
+   "t": 530,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "papers fly, red falling line, 2026 WORST",
+   "t_gercek": 532
+  },
+  {
+   "t": 534,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "TV studio, anchors, AMD chart, 1:32 PM",
+   "t_gercek": 536
+  },
+  {
+   "t": 538,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "studio, Lisa Su name tag, AMD -15%",
+   "t_gercek": 540
+  },
+  {
+   "t": 542,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Lisa Su at studio, AMD red line",
+   "t_gercek": 544
+  },
+  {
+   "t": 546,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Lisa Su, studio lights, lower-third",
+   "t_gercek": 548
+  },
+  {
+   "t": 550,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "investor at desk, DO WHAT YOU LOVE",
+   "t_gercek": 552
+  },
+  {
+   "t": 554,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "phone MY PORTFOLIO, S&P 500 index fund card",
+   "t_gercek": 556
+  },
+  {
+   "t": 558,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "phone balance $250,000, index fund",
+   "t_gercek": 560
+  },
+  {
+   "t": 562,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "phone, fund card -$990",
+   "t_gercek": 564
+  },
+  {
+   "t": 566,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "red-lit office, $105M, sell tags",
+   "t_gercek": 568
+  },
+  {
+   "t": 570,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 572
+  },
+  {
+   "t": 574,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "man holding phone, BUY / SELL buttons",
+   "t_gercek": 576
+  },
+  {
+   "t": 578,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "Vanda Research note, crowd below",
+   "t_gercek": 580
+  },
+  {
+   "t": 582,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "same note, highlighted quote",
+   "t_gercek": 584
+  },
+  {
+   "t": 586,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Nomura strategist name tag, dark screen",
+   "t_gercek": 588
+  },
+  {
+   "t": 590,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 592
+  },
+  {
+   "t": 594,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "2026's biggest winners, officer figurines on felt",
+   "t_gercek": 596
+  },
+  {
+   "t": 598,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "smug character, cash stacks, Nov/Dec calendar",
+   "t_gercek": 600
+  },
+  {
+   "t": 602,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "winner figurines, cash piles, safe",
+   "t_gercek": 604
+  },
+  {
+   "t": 606,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 608
+  },
+  {
+   "t": 610,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "office, boss and employee with file",
+   "t_gercek": 612
+  },
+  {
+   "t": 614,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "stock board, AMD CRASH tiles",
+   "t_gercek": 616
+  },
+  {
+   "t": 618,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "closing bell, red trading floor",
+   "t_gercek": 620
+  },
+  {
+   "t": 622,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "closing bars Dow -3.94%",
+   "t_gercek": 624
+  },
+  {
+   "t": 626,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "closing bars Dow, S&P -4.36%",
+   "t_gercek": 628
+  },
+  {
+   "t": 630,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "Nasdaq line peak, APR 2025, 19 months",
+   "t_gercek": 632
+  },
+  {
+   "t": 634,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "chip on cliff, 4:00 PM clock",
+   "t_gercek": 636
+  },
+  {
+   "t": 638,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 640
+  },
+  {
+   "t": 642,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "burned-out trading floor, fire bin",
+   "t_gercek": 644
+  },
+  {
+   "t": 646,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "AppLovin green up arrow among red down arrows",
+   "t_gercek": 648
+  },
+  {
+   "t": 650,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: AppLovin arrow, photo of 109 new partners",
+   "t_gercek": 652
+  },
+  {
+   "t": 654,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "same split, class of 2026 plaque",
+   "t_gercek": 656
+  },
+  {
+   "t": 658,
+   "tur": "bolum_karti",
+   "uc_boyut": false,
+   "yazi": "baslik",
+   "isik": "karanlik",
+   "ne": "black card Who Gets Hurt",
+   "t_gercek": 660
+  },
+  {
+   "t": 662,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "limo, workers in street, cafe sign",
+   "t_gercek": 664
+  },
+  {
+   "t": 666,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "night map of US lit dots, 69,866,772 savers counter",
+   "t_gercek": 668
+  },
+  {
+   "t": 670,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "piggy banks on conveyor to S&P 500",
+   "t_gercek": 672
+  },
+  {
+   "t": 674,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "company mascots stage line-up",
+   "t_gercek": 676
+  },
+  {
+   "t": 678,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "insurers building, construction cranes, sunset",
+   "t_gercek": 680
+  },
+  {
+   "t": 682,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "insurers, borrowed money, loan tags on site",
+   "t_gercek": 684
+  },
+  {
+   "t": 686,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "map, pin, data center icon",
+   "t_gercek": 688
+  },
+  {
+   "t": 690,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Washington, 401k gate, hand, data center",
+   "t_gercek": 692
+  },
+  {
+   "t": 694,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 696
+  },
+  {
+   "t": 698,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "diner, HOT PIE, data center, builder",
+   "t_gercek": 700
+  },
+  {
+   "t": 702,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "diner counter, hard hats, $218,339",
+   "t_gercek": 704
+  },
+  {
+   "t": 706,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "same, $260,000 per year",
+   "t_gercek": 708
+  },
+  {
+   "t": 710,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 712
+  },
+  {
+   "t": 714,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: SALE character, red line, ticker",
+   "t_gercek": 716
+  },
+  {
+   "t": 718,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "split: SALE, retiring in spring cake",
+   "t_gercek": 720
+  },
+  {
+   "t": 722,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card question Did the Bubble Pop?",
+   "t_gercek": 724
+  },
+  {
+   "t": 726,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "wanted posters, mob with torches",
+   "t_gercek": 728
+  },
+  {
+   "t": 730,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 732
+  },
+  {
+   "t": 734,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "three characters, import stamp, 2026 gains",
+   "t_gercek": 736
+  },
+  {
+   "t": 738,
+   "tur": "yakin",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "exec holding chip overhead, close up",
+   "t_gercek": 740
+  },
+  {
+   "t": 742,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 744
+  },
+  {
+   "t": 746,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "aydinlik",
+   "ne": "headline STOCK MARKET CRASHES, magnifier",
+   "t_gercek": 748
+  },
+  {
+   "t": 750,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "1/3 AI pie on date timeline, red line",
+   "t_gercek": 752
+  },
+  {
+   "t": 754,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "chip on cliff, 3 DAYS, gains bag",
+   "t_gercek": 756
+  },
+  {
+   "t": 758,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "chip on cliff, 600,000 crates",
+   "t_gercek": 760
+  },
+  {
+   "t": 762,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 764
+  },
+  {
+   "t": 766,
+   "tur": "sayac_takvim",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "sepia station, YEAR 1845 board",
+   "t_gercek": 768
+  },
+  {
+   "t": 770,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "barrel Britain's economy, steam train",
+   "t_gercek": 772
+  },
+  {
+   "t": 774,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "railway shares 100, top-hat crowd",
+   "t_gercek": 776
+  },
+  {
+   "t": 778,
+   "tur": "harita",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Britain map rail lines, 1/3 or more never built",
+   "t_gercek": 780
+  },
+  {
+   "t": 782,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "1840s train on viaduct",
+   "t_gercek": 784
+  },
+  {
+   "t": 786,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "station platform at sunset",
+   "t_gercek": 788
+  },
+  {
+   "t": 790,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "server hall chip, 2026 tag, $$$$",
+   "t_gercek": 792
+  },
+  {
+   "t": 794,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "chip on cliff, 5 NOV tag",
+   "t_gercek": 796
+  },
+  {
+   "t": 798,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "S&P 500 one-day falls, two red bars",
+   "t_gercek": 800
+  },
+  {
+   "t": 802,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "one-day fall bar, erased -$4.6 TRILLION",
+   "t_gercek": 804
+  },
+  {
+   "t": 806,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "unemployment office, declining chart",
+   "t_gercek": 808
+  },
+  {
+   "t": 810,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Capitol lawn, exec steps in",
+   "t_gercek": 812
+  },
+  {
+   "t": 814,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "podium, National Moratorium on Data Centers",
+   "t_gercek": 816
+  },
+  {
+   "t": 818,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "aydinlik",
+   "ne": "Capitol, podium, data-center building",
+   "t_gercek": 820
+  },
+  {
+   "t": 822,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bubble with green bars, pipe",
+   "t_gercek": 824
+  },
+  {
+   "t": 826,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "bubble, pipe, valve gauge, THURSDAY",
+   "t_gercek": 828
+  },
+  {
+   "t": 830,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bubble, pipe feeding cloud mascots with wheelbarrows",
+   "t_gercek": 832
+  },
+  {
+   "t": 834,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "karanlik",
+   "ne": "expected spending $1 TRILLION banner, clouds",
+   "t_gercek": 836
+  },
+  {
+   "t": 838,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 840
+  },
+  {
+   "t": 842,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Microsoft spending plan, empty chart, cloud mascot",
+   "t_gercek": 844
+  },
+  {
+   "t": 846,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "sayi",
+   "isik": "aydinlik",
+   "ne": "Microsoft spending plan, two blue bars",
+   "t_gercek": 848
+  },
+  {
+   "t": 850,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "brake and gas pedals, speed dial",
+   "t_gercek": 852
+  },
+  {
+   "t": 854,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "woman with ballot, 3 NOV calendar, vote box",
+   "t_gercek": 856
+  },
+  {
+   "t": 858,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "bubble with green bars",
+   "t_gercek": 860
+  },
+  {
+   "t": 862,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 864
+  },
+  {
+   "t": 866,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "bubble, hands Voters/Washington/Beijing",
+   "t_gercek": 868
+  },
+  {
+   "t": 870,
+   "tur": "grafik",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "Nvidia share price hill, flag, climber",
+   "t_gercek": 872
+  },
+  {
+   "t": 874,
+   "tur": "belge",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "NEXT REPORT envelopes, calendar",
+   "t_gercek": 876
+  },
+  {
+   "t": 878,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "aydinlik",
+   "ne": "green blob and stopwatch 5:55",
+   "t_gercek": 880
+  },
+  {
+   "t": 882,
+   "tur": "karakter_set",
+   "uc_boyut": false,
+   "yazi": "none",
+   "isik": "karanlik",
+   "ne": "woman in night kitchen, data center window",
+   "t_gercek": 884
+  },
+  {
+   "t": 886,
+   "tur": "siyah_yazi",
+   "uc_boyut": false,
+   "yazi": "cumle",
+   "isik": "karanlik",
+   "ne": "black card typed text",
+   "t_gercek": 888
+  },
+  {
+   "t": 890,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "chip on cliff night, clock tag",
+   "t_gercek": 892
+  },
+  {
+   "t": 894,
+   "tur": "nesne_metafor",
+   "uc_boyut": false,
+   "yazi": "etiket",
+   "isik": "karanlik",
+   "ne": "same, clock, onlookers on cliff",
+   "t_gercek": 896
+  }
+ ],
+ "t_duzeltme_sn": 2,
+ "not": "t = contact-sheet label; the frame shown is really at t_gercek = t + 2 s (fps filter rounding, fixed in kontak.py on 2026-12-04)"
+}

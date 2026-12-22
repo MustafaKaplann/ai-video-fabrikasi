@@ -1,0 +1,14 @@
+# Üretilen dosyalar depoya girmez; komutlar hepsini yeniden yazar.
+engine/node_modules/
+# render çıktıları: videolar, kontrol kareleri, kontak sayfaları
+stories/*/out/
+# ses işaretleri (render.mjs --cues) ve miks dosyaları (mix.py); hikâyenin müziği (audio/muzik.py) depoda kalır
+stories/*/audio/*.wav
+stories/*/audio/cues.json
+# videolar yalnızca ornek/ içinde
+*.mp4
+!ornek/*.mp4
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

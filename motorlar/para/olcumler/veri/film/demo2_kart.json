@@ -1,0 +1,53 @@
+{
+ "ad": "demo2",
+ "sure": 53.6,
+ "kart_sayisi": 3,
+ "kart_toplam_sn": 5.0,
+ "kart_pay_pct": 9.3,
+ "ilk50_kart": [
+  {
+   "bas": 6.4,
+   "bit": 7.9,
+   "sure": 1.5,
+   "yazma_sn": 1.3,
+   "tutma_sn": 0.2
+  },
+  {
+   "bas": 21.0,
+   "bit": 22.9,
+   "sure": 1.9,
+   "yazma_sn": 1.7,
+   "tutma_sn": 0.2
+  },
+  {
+   "bas": 35.3,
+   "bit": 36.9,
+   "sure": 1.6,
+   "yazma_sn": 1.3,
+   "tutma_sn": 0.3
+  }
+ ],
+ "kartlar": [
+  {
+   "bas": 6.4,
+   "bit": 7.9,
+   "sure": 1.5,
+   "yazma_sn": 1.3,
+   "tutma_sn": 0.2
+  },
+  {
+   "bas": 21.0,
+   "bit": 22.9,
+   "sure": 1.9,
+   "yazma_sn": 1.7,
+   "tutma_sn": 0.2
+  },
+  {
+   "bas": 35.3,
+   "bit": 36.9,
+   "sure": 1.6,
+   "yazma_sn": 1.3,
+   "tutma_sn": 0.3
+  }
+ ]
+}

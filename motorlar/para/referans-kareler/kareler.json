@@ -1,0 +1,110 @@
+[
+ {
+  "kare": "R01",
+  "dosya": "R01_p01_0-01.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 0.6,
+  "ne": "karakter + sıcak ışıklı set + masanın altında parlayan nesne",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R02",
+  "dosya": "R02_p01_0-07.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 7.0,
+  "ne": "yakın plan + alt köşede isim etiketi",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R03",
+  "dosya": "R03_p01_0-06.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 5.9,
+  "ne": "siyah ekranda el yazısıyla daktilo cümle",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R04",
+  "dosya": "R04_p01_0-28.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 28.4,
+  "ne": "karanlık plan, parlayan nesne, para sayacı",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R05",
+  "dosya": "R05_p01_0-38.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 38.3,
+  "ne": "3D sahne: toon gölgeli nesne + 2D çizim fon",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R06",
+  "dosya": "R06_p01_9-24.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 564.0,
+  "ne": "3D set içinde 2D karakterler (el feneri ışığı)",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R07",
+  "dosya": "R07_p02_0-24.jpg",
+  "video": "Vy1m4ZXNzpo",
+  "baslik": "Why Nvidia Would Fail Without Jensen Huang",
+  "saniye": 24.5,
+  "ne": "geniş set, çok karakterli skeç",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R08",
+  "dosya": "R08_p03_2-28.jpg",
+  "video": "zEUKLSrbRZk",
+  "baslik": "Why the Stock Market Just Crashed",
+  "saniye": 148.0,
+  "ne": "belge yakın planı, fosforlu kalemle vurgu",
+  "birebir_kopyalama": false
+ },
+ {
+  "kare": "R09",
+  "dosya": "R09_p01_9-02.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 542.0,
+  "ne": "grafik: defter kâğıdına çubuk grafik + damga",
+  "birebir_kopyalama": true
+ },
+ {
+  "kare": "R10",
+  "dosya": "R10_p03_0-16.jpg",
+  "video": "zEUKLSrbRZk",
+  "baslik": "Why the Stock Market Just Crashed",
+  "saniye": 16.0,
+  "ne": "grafik metaforu: endeks = şehir silüeti, kırmızı çizgi düşüyor",
+  "birebir_kopyalama": true
+ },
+ {
+  "kare": "R11",
+  "dosya": "R11_p01_0-03.jpg",
+  "video": "_MG4v3foET8",
+  "baslik": "How a Chinese Spy Got Inside Nvidia",
+  "saniye": 2.6,
+  "ne": "3D harita: karanlık dünya, ışık sütunları",
+  "birebir_kopyalama": true
+ },
+ {
+  "kare": "R12",
+  "dosya": "R12_p03_4-04.jpg",
+  "video": "zEUKLSrbRZk",
+  "baslik": "Why the Stock Market Just Crashed",
+  "saniye": 244.0,
+  "ne": "düz harita: raptiyeler, iplik, sayaç rozeti",
+  "birebir_kopyalama": true
+ }
+]

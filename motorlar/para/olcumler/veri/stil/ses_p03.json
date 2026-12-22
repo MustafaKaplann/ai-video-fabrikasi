@@ -1,0 +1,2883 @@
+{
+ "ad": "p03",
+ "sure": 899.82,
+ "ornekleme_hz": 48000,
+ "pencereler": {
+  "kanca": [
+   0.0,
+   50.0
+  ],
+  "film": [
+   50.0,
+   896.0
+  ]
+ },
+ "tanimlar": {
+  "konusma": "anlaticinin sesi: 300-4000 Hz bandinda orta kanal yan kanalin en az 10 dB ustunde, duzey yuksek ve yakininda altyazi kelimesi var (10 ms adim)",
+  "bosluk": "sesin 0,6 saniyeden uzun kesildigi yer; duzey olcerken basindan 0,10, sonundan 0,05 sn kirpildi",
+  "kisa_duraklama": "sesin 0,25-0,6 sn kesildigi yer (cumle ici nefes); sesin altindaki zemini dogrudan gosterir",
+  "lufs": "ITU-R BS.1770 K-agirlikli duzey; butunlesik / LRA / gercek tepe ffmpeg ebur128 ile, konusma / bosluk duzeyleri ayni agirlikla kapisiz",
+  "olay": "spektral aki egrisinin (log buyukluk, 10 ms adim) yerel tepesi; yerel ortancanin en az 4 saglam sigma ve en az 1 aki birimi ustunde, 50 ms icinde tek olay. Uc bantta ayri aranir (40-200, 200-2000, 2000-16000 Hz); ayni olay birden cok bantta gorunebilir, hepsi = birlesim. Esik 3 ve 6 duyarlilik icin verildi",
+  "nabiz": "konusmadan etkilenmeyen akis egrilerinin (22-64 Hz orta kanal, yan kanalin uc bandi) otokorelasyonu; 80-160 vurus/dk araliginda 1-2-3-4 vurusluk tarak ortalamasi. Esik: ayni pencerelerin 0,25 snlik bloklari karistirilinca cikan degerlerin %99u",
+  "ton": "spektral tepelerden perde sinifi histogrami (genlik agirlikli), Krumhansl-Kessler profilleriyle korelasyon",
+  "denge": "sub 20-60, bas 60-250, orta 250-4000, tiz 4000-10000, hava 10000-20000 Hz; yuzdeler guc payi"
+ },
+ "kanca": {
+  "bas": 0.0,
+  "son": 50.0,
+  "sure": 50.0,
+  "seviye": {
+   "butunlesik_lufs": -14.7,
+   "ses_araligi_lra_lu": 2.4,
+   "lra_alt_lufs": -16.0,
+   "lra_ust_lufs": -13.6,
+   "gercek_tepe_dbtp": -3.3,
+   "kisa_sureli_lufs": {
+    "en_az": -19.9,
+    "p10": -16.0,
+    "ortanca": -14.6,
+    "p90": -13.7,
+    "en_cok": -12.8
+   },
+   "anlik_lufs": {
+    "en_az": -27.8,
+    "p10": -19.1,
+    "ortanca": -14.9,
+    "p90": -12.6,
+    "en_cok": -10.7
+   }
+  },
+  "ses_ve_zemin": {
+   "konusma_lufs": -14.1,
+   "bosluk_lufs": -22.9,
+   "kisa_duraklama_lufs": -27.6,
+   "konusma_eksi_bosluk_db": 8.8,
+   "konusma_eksi_duraklama_db": 13.5,
+   "bosluk_eksi_duraklama_db": 4.8,
+   "duz_dbfs": {
+    "konusma": -17.2,
+    "bosluk": -23.6,
+    "kisa_duraklama": -29.5
+   },
+   "ses_bandi_300_4000_hz_dbfs": {
+    "konusma": -20.6,
+    "bosluk": -32.1,
+    "kisa_duraklama": -33.1,
+    "konusma_eksi_bosluk_db": 11.5
+   },
+   "kisma_tahmini": {
+    "sub_22_64_hz_konusmada_dbfs": -35.4,
+    "sub_22_64_hz_boslukta_dbfs": -30.0,
+    "sub_fark_db": 5.3,
+    "yan_kanal_konusmada_dbfs": -36.3,
+    "yan_kanal_boslukta_dbfs": -29.5,
+    "yan_fark_db": 6.8
+   },
+   "bosluk": {
+    "sayi": 1,
+    "pay_pct": 4.2,
+    "toplam_sn": 2.1,
+    "en_uzun_sn": 2.08,
+    "ortanca_sn": 2.08,
+    "dakikada": 1.2
+   },
+   "kisa_duraklama": {
+    "sayi": 17,
+    "pay_pct": 10.6
+   },
+   "konusma_pay_pct": 85.0,
+   "bosluk_profili": []
+  },
+  "spektrum": {
+   "bosluk": {
+    "oktav_db": {
+     "31.5": -8.5,
+     "63": -4.5,
+     "125": -5.2,
+     "250": -11.0,
+     "500": -9.9,
+     "1000": -20.2,
+     "2000": -21.6,
+     "4000": -29.4,
+     "8000": -31.7,
+     "16000": -38.3
+    },
+    "toplam_dbfs": -23.5,
+    "denge_pct": {
+     "sub": 25.4,
+     "bas": 58.89,
+     "orta": 15.57,
+     "tiz": 0.11,
+     "hava": 0.03
+    },
+    "denge_db": {
+     "sub": -6.0,
+     "bas": -2.3,
+     "orta": -8.1,
+     "tiz": -29.5,
+     "hava": -35.4
+    },
+    "merkez_hz": 171.0,
+    "merkez_ortanca_hz": 174.0,
+    "olculen_sn": 1.9
+   },
+   "konusma": {
+    "oktav_db": {
+     "31.5": -21.1,
+     "63": -17.7,
+     "125": -6.8,
+     "250": -5.4,
+     "500": -6.9,
+     "1000": -10.3,
+     "2000": -10.4,
+     "4000": -13.9,
+     "8000": -13.0,
+     "16000": -26.2
+    },
+    "toplam_dbfs": -17.2,
+    "denge_pct": {
+     "sub": 1.58,
+     "bas": 38.49,
+     "orta": 52.56,
+     "tiz": 6.85,
+     "hava": 0.51
+    },
+    "denge_db": {
+     "sub": -18.0,
+     "bas": -4.1,
+     "orta": -2.8,
+     "tiz": -11.6,
+     "hava": -22.9
+    },
+    "merkez_hz": 1030.0,
+    "merkez_ortanca_hz": 709.0,
+    "olculen_sn": 41.1
+   },
+   "tumu": {
+    "oktav_db": {
+     "31.5": -19.8,
+     "63": -16.7,
+     "125": -6.7,
+     "250": -5.4,
+     "500": -7.1,
+     "1000": -10.5,
+     "2000": -10.5,
+     "4000": -14.0,
+     "8000": -13.2,
+     "16000": -26.2
+    },
+    "toplam_dbfs": -17.8,
+    "denge_pct": {
+     "sub": 1.96,
+     "bas": 39.09,
+     "orta": 51.83,
+     "tiz": 6.62,
+     "hava": 0.5
+    },
+    "denge_db": {
+     "sub": -17.1,
+     "bas": -4.1,
+     "orta": -2.9,
+     "tiz": -11.8,
+     "hava": -23.0
+    },
+    "merkez_hz": 1007.0,
+    "merkez_ortanca_hz": 642.0,
+    "olculen_sn": 50.0
+   }
+  },
+  "muzik": {
+   "nabiz_butun_bolum": {
+    "bpm": 105.3,
+    "tarak": 0.416,
+    "karistirilmis_ortanca": 0.033,
+    "karistirilmis_p99": 0.052,
+    "p": 0.005
+   },
+   "nabiz": {
+    "pencere_sn": 12.0,
+    "adim_sn": 6.0,
+    "pencere": 7,
+    "esik_p99": 0.112,
+    "karistirilmis_ortanca": 0.072,
+    "tarak_ortanca": 0.371,
+    "tarak_en_yuksek": 0.615,
+    "nabizli_pencere_pct": 100.0,
+    "guclu_nabiz_pct": 100.0,
+    "tempo_kumeleri": [
+     {
+      "bpm": 105.3,
+      "pencere": 5,
+      "pay_pct": 71.4
+     },
+     {
+      "bpm": 139.9,
+      "pencere": 2,
+      "pay_pct": 28.6
+     }
+    ],
+    "bolumler": [
+     {
+      "bas": 0.0,
+      "son": 18.0,
+      "bpm": 105.3,
+      "tarak": 0.27
+     },
+     {
+      "bas": 18.0,
+      "son": 36.0,
+      "bpm": 105.3,
+      "tarak": 0.57
+     }
+    ],
+    "pencereler": [
+     [
+      0.0,
+      105.3,
+      0.291
+     ],
+     [
+      6.0,
+      105.3,
+      0.243
+     ],
+     [
+      12.0,
+      140.4,
+      0.43
+     ],
+     [
+      18.0,
+      105.3,
+      0.615
+     ],
+     [
+      24.0,
+      105.3,
+      0.519
+     ],
+     [
+      30.0,
+      139.5,
+      0.371
+     ],
+     [
+      36.0,
+      105.3,
+      0.251
+     ]
+    ]
+   },
+   "ton": {
+    "bosluklarda_60_2000_hz": {
+     "perde_sinifi_pct": {
+      "C": 7.2,
+      "C#": 11.8,
+      "D": 3.9,
+      "D#": 6.0,
+      "E": 18.8,
+      "F": 4.0,
+      "F#": 12.8,
+      "G": 4.4,
+      "G#": 8.9,
+      "A": 3.9,
+      "A#": 5.4,
+      "B": 12.9
+     },
+     "anahtar": {
+      "en_iyi": "E maj",
+      "r": 0.82,
+      "ikinci": "B maj",
+      "r2": 0.68,
+      "ucuncu": "C# min",
+      "r3": 0.65
+     },
+     "akorttan_sapma_cent": 20.3,
+     "tepe_sayisi": 381
+    },
+    "yan_kanal_tum_sure_60_2000_hz": {
+     "perde_sinifi_pct": {
+      "C": 1.3,
+      "C#": 18.1,
+      "D": 1.8,
+      "D#": 4.6,
+      "E": 13.2,
+      "F": 1.9,
+      "F#": 31.6,
+      "G": 1.2,
+      "G#": 4.8,
+      "A": 6.6,
+      "A#": 1.7,
+      "B": 13.4
+     },
+     "anahtar": {
+      "en_iyi": "F# min",
+      "r": 0.77,
+      "ikinci": "F# maj",
+      "r2": 0.76,
+      "ucuncu": "B maj",
+      "r3": 0.67
+     },
+     "akorttan_sapma_cent": 14.0,
+     "tepe_sayisi": 11430
+    },
+    "not": "rastgele perdelerde akorttan sapma 25 cent olur; 25e yakin deger = perdeli muzik az ya da olcum guvenilmez"
+   },
+   "ses_bolgesi": {
+    "bosluklarda_en_guclu_tepe_150_hz_ustu": {
+     "p10_hz": 183.0,
+     "ortanca_hz": 423.0,
+     "p90_hz": 660.0,
+     "p10_nota": "F#3",
+     "ortanca_nota": "G#4",
+     "p90_nota": "E5",
+     "n": 41
+    },
+    "bosluklarda_bas_tepe_30_130_hz": {
+     "p10_hz": 60.0,
+     "ortanca_hz": 80.0,
+     "p90_hz": 102.0,
+     "p10_nota": "B1",
+     "ortanca_nota": "E2",
+     "p90_nota": "G#2",
+     "n": 41
+    },
+    "yeni_seslerin_en_guclu_frekansi": {
+     "p10_hz": 55.0,
+     "ortanca_hz": 129.0,
+     "p90_hz": 435.0,
+     "p10_nota": "A1",
+     "ortanca_nota": "C3",
+     "p90_nota": "A4",
+     "n": 8
+    },
+    "yeni_seslerin_150_hz_ustu_en_guclu_frekansi": {
+     "p10_hz": 184.0,
+     "ortanca_hz": 310.0,
+     "p90_hz": 540.0,
+     "p10_nota": "F#3",
+     "ortanca_nota": "D#4",
+     "p90_nota": "C#5",
+     "n": 8
+    }
+   },
+   "nota_yogunlugu": {
+    "boslukta_olay_sn": 4.3,
+    "hassas_esik_3": 5.38,
+    "kati_esik_6": 3.76,
+    "olculen_bosluk_sn": 1.9
+   },
+   "atak": {
+    "olaylarin_yukselisi": {
+     "olculen_olay": 8,
+     "yukselis_ms": {
+      "p25": 10.8,
+      "ortanca": 21.0,
+      "p75": 35.8
+     },
+     "sert_15ms_alti_pct": 37.5,
+     "orta_15_60ms_pct": 37.5,
+     "yumusak_60ms_ustu_pct": 25.0,
+     "tanim": "her olayin kendi ekledigi frekanslarda zarfin %10dan %90a cikma suresi; olcum tabani ~10 ms (500 Hz alti olaylarda ~17 ms)"
+    },
+    "kabarmalar": null
+   }
+  },
+  "efektler": {
+   "boslukta_10_sn": {
+    "esik_4": {
+     "hepsi": 43.0,
+     "alcak_40_200": 10.8,
+     "orta_200_2000": 21.5,
+     "tiz_2000_ustu": 43.0
+    },
+    "esik_3": {
+     "hepsi": 53.8,
+     "alcak_40_200": 10.8,
+     "orta_200_2000": 32.3,
+     "tiz_2000_ustu": 48.4
+    },
+    "esik_6": {
+     "hepsi": 37.6,
+     "alcak_40_200": 10.8,
+     "orta_200_2000": 16.1,
+     "tiz_2000_ustu": 37.6
+    }
+   },
+   "bant_payi_pct": {
+    "alcak": 14.3,
+    "orta": 28.6,
+    "tiz": 57.1
+   },
+   "eklenen_enerji_ortalama_pay_pct": {
+    "alcak": 56.0,
+    "orta": 39.2,
+    "tiz": 4.8
+   },
+   "olay_sayisi": 8,
+   "sub_22_64_hz_10_sn": {
+    "konusma_altinda": 9.6,
+    "boslukta": 10.8,
+    "not": "konusmadan en az etkilenen bant (p ve b patlamalari az da olsa sizar)"
+   }
+  },
+  "stereo": {
+   "orta_yan_db": {
+    "tumu": 17.7,
+    "bosluk": 4.6,
+    "konusma": 19.0
+   },
+   "bosluk_bant_orta_yan_db": {
+    "sub": 9.5,
+    "bas": 4.1,
+    "orta": 1.0,
+    "tiz": 4.2,
+    "hava": 4.1
+   },
+   "bosluk_yan_pay_pct": 25.9,
+   "bosluk_sol_sag_korelasyon": 0.48
+  },
+  "anlatici": {
+   "ortanca_hz": 140.9,
+   "p10_hz": 96.1,
+   "p90_hz": 228.3,
+   "nota": "C#3",
+   "olculen_cerceve": 597,
+   "sesli_pay_pct": 91.4
+  },
+  "zaman_cizgisi": [
+   {
+    "t": 0,
+    "lufs": -14.3,
+    "konusma": 0.91,
+    "sub": -24.5,
+    "bas": -21.5,
+    "orta": -19.7,
+    "tiz": -31.5,
+    "hava": -41.3,
+    "yan": -29.8
+   },
+   {
+    "t": 1,
+    "lufs": -14.3,
+    "konusma": 0.66,
+    "sub": -61.1,
+    "bas": -19.4,
+    "orta": -20.4,
+    "tiz": -37.7,
+    "hava": -46.9,
+    "yan": -34.7
+   },
+   {
+    "t": 2,
+    "lufs": -14.4,
+    "konusma": 1.0,
+    "sub": -30.3,
+    "bas": -20.0,
+    "orta": -19.8,
+    "tiz": -33.5,
+    "hava": -45.4,
+    "yan": -29.0
+   },
+   {
+    "t": 3,
+    "lufs": -13.9,
+    "konusma": 0.74,
+    "sub": -40.1,
+    "bas": -19.0,
+    "orta": -19.8,
+    "tiz": -35.9,
+    "hava": -46.7,
+    "yan": -34.6
+   },
+   {
+    "t": 4,
+    "lufs": -14.3,
+    "konusma": 1.0,
+    "sub": -59.8,
+    "bas": -21.6,
+    "orta": -22.0,
+    "tiz": -24.9,
+    "hava": -40.1,
+    "yan": -41.8
+   },
+   {
+    "t": 5,
+    "lufs": -14.6,
+    "konusma": 0.75,
+    "sub": -58.2,
+    "bas": -19.6,
+    "orta": -21.0,
+    "tiz": -31.4,
+    "hava": -46.2,
+    "yan": -41.5
+   },
+   {
+    "t": 6,
+    "lufs": -14.1,
+    "konusma": 0.97,
+    "sub": -56.4,
+    "bas": -19.4,
+    "orta": -21.0,
+    "tiz": -36.8,
+    "hava": -43.9,
+    "yan": -42.1
+   },
+   {
+    "t": 7,
+    "lufs": -16.0,
+    "konusma": 0.69,
+    "sub": -40.4,
+    "bas": -21.6,
+    "orta": -21.1,
+    "tiz": -44.8,
+    "hava": -53.2,
+    "yan": -42.7
+   },
+   {
+    "t": 8,
+    "lufs": -17.0,
+    "konusma": 0.66,
+    "sub": -47.4,
+    "bas": -22.9,
+    "orta": -22.1,
+    "tiz": -43.1,
+    "hava": -50.9,
+    "yan": -40.5
+   },
+   {
+    "t": 9,
+    "lufs": -17.9,
+    "konusma": 0.74,
+    "sub": -33.8,
+    "bas": -25.0,
+    "orta": -23.6,
+    "tiz": -37.1,
+    "hava": -41.1,
+    "yan": -38.7
+   },
+   {
+    "t": 10,
+    "lufs": -14.2,
+    "konusma": 0.97,
+    "sub": -41.5,
+    "bas": -22.2,
+    "orta": -19.0,
+    "tiz": -29.8,
+    "hava": -42.8,
+    "yan": -40.0
+   },
+   {
+    "t": 11,
+    "lufs": -14.1,
+    "konusma": 1.0,
+    "sub": -39.0,
+    "bas": -19.0,
+    "orta": -20.9,
+    "tiz": -34.8,
+    "hava": -44.5,
+    "yan": -37.5
+   },
+   {
+    "t": 12,
+    "lufs": -16.4,
+    "konusma": 0.69,
+    "sub": -37.9,
+    "bas": -24.3,
+    "orta": -21.7,
+    "tiz": -36.1,
+    "hava": -38.1,
+    "yan": -34.5
+   },
+   {
+    "t": 13,
+    "lufs": -14.8,
+    "konusma": 1.0,
+    "sub": -58.6,
+    "bas": -20.1,
+    "orta": -22.2,
+    "tiz": -29.7,
+    "hava": -41.0,
+    "yan": -41.5
+   },
+   {
+    "t": 14,
+    "lufs": -12.9,
+    "konusma": 1.0,
+    "sub": -38.6,
+    "bas": -22.1,
+    "orta": -18.5,
+    "tiz": -24.6,
+    "hava": -40.7,
+    "yan": -39.4
+   },
+   {
+    "t": 15,
+    "lufs": -14.6,
+    "konusma": 1.0,
+    "sub": -33.2,
+    "bas": -19.8,
+    "orta": -23.0,
+    "tiz": -28.6,
+    "hava": -45.2,
+    "yan": -37.4
+   },
+   {
+    "t": 16,
+    "lufs": -13.4,
+    "konusma": 1.0,
+    "sub": -53.1,
+    "bas": -20.0,
+    "orta": -18.1,
+    "tiz": -32.7,
+    "hava": -44.2,
+    "yan": -41.2
+   },
+   {
+    "t": 17,
+    "lufs": -16.8,
+    "konusma": 0.77,
+    "sub": -50.0,
+    "bas": -21.1,
+    "orta": -24.1,
+    "tiz": -36.2,
+    "hava": -44.9,
+    "yan": -39.7
+   },
+   {
+    "t": 18,
+    "lufs": -14.9,
+    "konusma": 0.93,
+    "sub": -67.6,
+    "bas": -22.4,
+    "orta": -20.2,
+    "tiz": -32.9,
+    "hava": -45.6,
+    "yan": -39.8
+   },
+   {
+    "t": 19,
+    "lufs": -13.9,
+    "konusma": 1.0,
+    "sub": -68.1,
+    "bas": -23.6,
+    "orta": -23.3,
+    "tiz": -22.8,
+    "hava": -37.4,
+    "yan": -38.3
+   },
+   {
+    "t": 20,
+    "lufs": -13.8,
+    "konusma": 1.0,
+    "sub": -55.3,
+    "bas": -20.2,
+    "orta": -20.3,
+    "tiz": -28.4,
+    "hava": -38.1,
+    "yan": -41.1
+   },
+   {
+    "t": 21,
+    "lufs": -16.0,
+    "konusma": 1.0,
+    "sub": -61.4,
+    "bas": -23.0,
+    "orta": -21.1,
+    "tiz": -34.1,
+    "hava": -47.4,
+    "yan": -39.8
+   },
+   {
+    "t": 22,
+    "lufs": -16.2,
+    "konusma": 0.87,
+    "sub": -53.0,
+    "bas": -21.1,
+    "orta": -22.3,
+    "tiz": -42.0,
+    "hava": -53.8,
+    "yan": -38.3
+   },
+   {
+    "t": 23,
+    "lufs": -15.0,
+    "konusma": 0.55,
+    "sub": -63.8,
+    "bas": -23.5,
+    "orta": -20.5,
+    "tiz": -27.9,
+    "hava": -40.7,
+    "yan": -38.0
+   },
+   {
+    "t": 24,
+    "lufs": -14.3,
+    "konusma": 1.0,
+    "sub": -60.1,
+    "bas": -21.4,
+    "orta": -21.5,
+    "tiz": -26.6,
+    "hava": -40.9,
+    "yan": -38.6
+   },
+   {
+    "t": 25,
+    "lufs": -16.4,
+    "konusma": 1.0,
+    "sub": -60.6,
+    "bas": -31.0,
+    "orta": -22.6,
+    "tiz": -29.2,
+    "hava": -40.4,
+    "yan": -40.0
+   },
+   {
+    "t": 26,
+    "lufs": -14.9,
+    "konusma": 1.0,
+    "sub": -62.6,
+    "bas": -22.2,
+    "orta": -21.3,
+    "tiz": -27.6,
+    "hava": -38.3,
+    "yan": -40.1
+   },
+   {
+    "t": 27,
+    "lufs": -15.5,
+    "konusma": 1.0,
+    "sub": -53.0,
+    "bas": -24.2,
+    "orta": -19.6,
+    "tiz": -41.5,
+    "hava": -51.1,
+    "yan": -39.1
+   },
+   {
+    "t": 28,
+    "lufs": -19.4,
+    "konusma": 0.48,
+    "sub": -77.7,
+    "bas": -26.7,
+    "orta": -30.3,
+    "tiz": -30.5,
+    "hava": -34.0,
+    "yan": -37.6
+   },
+   {
+    "t": 29,
+    "lufs": -12.6,
+    "konusma": 0.82,
+    "sub": -51.9,
+    "bas": -32.2,
+    "orta": -16.9,
+    "tiz": -36.6,
+    "hava": -41.5,
+    "yan": -37.5
+   },
+   {
+    "t": 30,
+    "lufs": -13.6,
+    "konusma": 1.0,
+    "sub": -48.3,
+    "bas": -27.9,
+    "orta": -17.4,
+    "tiz": -36.0,
+    "hava": -44.0,
+    "yan": -36.8
+   },
+   {
+    "t": 31,
+    "lufs": -13.4,
+    "konusma": 1.0,
+    "sub": -42.4,
+    "bas": -32.9,
+    "orta": -18.3,
+    "tiz": -32.7,
+    "hava": -43.1,
+    "yan": -36.3
+   },
+   {
+    "t": 32,
+    "lufs": -14.0,
+    "konusma": 1.0,
+    "sub": -39.7,
+    "bas": -23.3,
+    "orta": -19.1,
+    "tiz": -29.4,
+    "hava": -38.6,
+    "yan": -36.1
+   },
+   {
+    "t": 33,
+    "lufs": -14.1,
+    "konusma": 1.0,
+    "sub": -41.0,
+    "bas": -20.4,
+    "orta": -21.0,
+    "tiz": -26.8,
+    "hava": -38.6,
+    "yan": -37.0
+   },
+   {
+    "t": 34,
+    "lufs": -13.1,
+    "konusma": 1.0,
+    "sub": -48.5,
+    "bas": -22.0,
+    "orta": -18.5,
+    "tiz": -27.4,
+    "hava": -39.5,
+    "yan": -38.8
+   },
+   {
+    "t": 35,
+    "lufs": -15.0,
+    "konusma": 0.7,
+    "sub": -42.8,
+    "bas": -22.6,
+    "orta": -21.3,
+    "tiz": -29.4,
+    "hava": -42.9,
+    "yan": -38.5
+   },
+   {
+    "t": 36,
+    "lufs": -13.9,
+    "konusma": 0.93,
+    "sub": -36.3,
+    "bas": -22.6,
+    "orta": -20.5,
+    "tiz": -25.5,
+    "hava": -37.1,
+    "yan": -36.5
+   },
+   {
+    "t": 37,
+    "lufs": -13.4,
+    "konusma": 1.0,
+    "sub": -31.6,
+    "bas": -21.9,
+    "orta": -21.3,
+    "tiz": -24.2,
+    "hava": -36.8,
+    "yan": -33.9
+   },
+   {
+    "t": 38,
+    "lufs": -15.5,
+    "konusma": 0.68,
+    "sub": -31.7,
+    "bas": -20.5,
+    "orta": -21.8,
+    "tiz": -35.0,
+    "hava": -45.2,
+    "yan": -35.4
+   },
+   {
+    "t": 39,
+    "lufs": -13.2,
+    "konusma": 1.0,
+    "sub": -31.2,
+    "bas": -21.9,
+    "orta": -18.2,
+    "tiz": -28.6,
+    "hava": -39.8,
+    "yan": -34.6
+   },
+   {
+    "t": 40,
+    "lufs": -14.8,
+    "konusma": 1.0,
+    "sub": -31.6,
+    "bas": -20.2,
+    "orta": -21.0,
+    "tiz": -40.8,
+    "hava": -50.8,
+    "yan": -36.7
+   },
+   {
+    "t": 41,
+    "lufs": -16.6,
+    "konusma": 1.0,
+    "sub": -30.9,
+    "bas": -22.4,
+    "orta": -22.5,
+    "tiz": -39.9,
+    "hava": -40.3,
+    "yan": -33.8
+   },
+   {
+    "t": 42,
+    "lufs": -14.6,
+    "konusma": 0.66,
+    "sub": -31.9,
+    "bas": -20.6,
+    "orta": -19.8,
+    "tiz": -42.3,
+    "hava": -50.5,
+    "yan": -33.4
+   },
+   {
+    "t": 43,
+    "lufs": -13.3,
+    "konusma": 1.0,
+    "sub": -31.7,
+    "bas": -20.2,
+    "orta": -20.6,
+    "tiz": -25.1,
+    "hava": -35.9,
+    "yan": -33.8
+   },
+   {
+    "t": 44,
+    "lufs": -17.0,
+    "konusma": 0.67,
+    "sub": -31.8,
+    "bas": -23.3,
+    "orta": -22.1,
+    "tiz": -40.6,
+    "hava": -44.8,
+    "yan": -32.6
+   },
+   {
+    "t": 45,
+    "lufs": -13.8,
+    "konusma": 1.0,
+    "sub": -32.0,
+    "bas": -22.4,
+    "orta": -20.3,
+    "tiz": -24.9,
+    "hava": -36.6,
+    "yan": -34.6
+   },
+   {
+    "t": 46,
+    "lufs": -15.2,
+    "konusma": 0.75,
+    "sub": -32.2,
+    "bas": -23.8,
+    "orta": -22.7,
+    "tiz": -25.9,
+    "hava": -37.7,
+    "yan": -33.7
+   },
+   {
+    "t": 47,
+    "lufs": -16.9,
+    "konusma": 0.92,
+    "sub": -33.0,
+    "bas": -24.8,
+    "orta": -21.5,
+    "tiz": -40.4,
+    "hava": -42.8,
+    "yan": -35.6
+   },
+   {
+    "t": 48,
+    "lufs": -22.2,
+    "konusma": 0.0,
+    "sub": -29.6,
+    "bas": -25.3,
+    "orta": -30.9,
+    "tiz": -54.8,
+    "hava": -59.3,
+    "yan": -29.4
+   },
+   {
+    "t": 49,
+    "lufs": -24.0,
+    "konusma": 0.0,
+    "sub": -29.9,
+    "bas": -27.3,
+    "orta": -32.6,
+    "tiz": -51.4,
+    "hava": -57.6,
+    "yan": -30.1
+   }
+  ],
+  "olaylar": [
+   {
+    "t": 48.02,
+    "bant": "tiz",
+    "guc": 39.0,
+    "tepe_hz": 491.0,
+    "tepe150_hz": 491.0,
+    "yukselis_ms": 3.0
+   },
+   {
+    "t": 48.09,
+    "bant": "tiz",
+    "guc": 23.2,
+    "tepe_hz": 372.0,
+    "tepe150_hz": 372.0,
+    "yukselis_ms": 79.0
+   },
+   {
+    "t": 48.53,
+    "bant": "tiz",
+    "guc": 13.8,
+    "tepe_hz": 81.0,
+    "tepe150_hz": 193.0,
+    "yukselis_ms": 23.0
+   },
+   {
+    "t": 48.93,
+    "bant": "tiz",
+    "guc": 23.0,
+    "tepe_hz": 70.0,
+    "tepe150_hz": 656.0,
+    "yukselis_ms": 7.0
+   },
+   {
+    "t": 49.16,
+    "bant": "tiz",
+    "guc": 59.0,
+    "tepe_hz": 59.0,
+    "tepe150_hz": 247.0,
+    "yukselis_ms": 24.0
+   },
+   {
+    "t": 49.48,
+    "bant": "tiz",
+    "guc": 64.6,
+    "tepe_hz": 176.0,
+    "tepe150_hz": 176.0,
+    "yukselis_ms": 71.0
+   },
+   {
+    "t": 49.59,
+    "bant": "tiz",
+    "guc": 4.2,
+    "tepe_hz": 411.0,
+    "tepe150_hz": 411.0,
+    "yukselis_ms": 12.0
+   },
+   {
+    "t": 49.74,
+    "bant": "tiz",
+    "guc": 125.6,
+    "tepe_hz": 47.0,
+    "tepe150_hz": 188.0,
+    "yukselis_ms": 19.0
+   }
+  ],
+  "sub_olaylar": [
+   0.06,
+   0.14,
+   0.47,
+   0.85,
+   2.04,
+   2.14,
+   2.21,
+   2.35,
+   2.63,
+   3.27,
+   4.16,
+   8.07,
+   9.16,
+   9.23,
+   9.55,
+   9.66,
+   9.83,
+   10.49,
+   10.61,
+   11.06,
+   11.67,
+   11.75,
+   14.71,
+   15.33,
+   15.44,
+   17.1,
+   20.63,
+   20.82,
+   21.61,
+   23.31,
+   24.8,
+   26.89,
+   27.37,
+   27.68,
+   29.18,
+   34.68,
+   35.22,
+   36.22,
+   36.3,
+   36.59,
+   40.62,
+   41.13,
+   45.75,
+   48.52,
+   49.8
+  ],
+  "kabarmalar": [
+   {
+    "t": 48.5,
+    "ms": 89.0,
+    "adim_db": 10.4,
+    "tepe_dbfs": -18.8
+   },
+   {
+    "t": 49.72,
+    "ms": 86.0,
+    "adim_db": 7.0,
+    "tepe_dbfs": -22.5
+   }
+  ],
+  "bosluklar": [
+   [
+    47.92,
+    50.0
+   ]
+  ]
+ },
+ "film": {
+  "bas": 50.0,
+  "son": 896.0,
+  "sure": 846.0,
+  "seviye": {
+   "butunlesik_lufs": -14.6,
+   "ses_araligi_lra_lu": 2.3,
+   "lra_alt_lufs": -15.8,
+   "lra_ust_lufs": -13.5,
+   "gercek_tepe_dbtp": -3.0,
+   "kisa_sureli_lufs": {
+    "en_az": -22.6,
+    "p10": -15.8,
+    "ortanca": -14.6,
+    "p90": -13.7,
+    "en_cok": -12.3
+   },
+   "anlik_lufs": {
+    "en_az": -38.5,
+    "p10": -19.5,
+    "ortanca": -14.9,
+    "p90": -12.3,
+    "en_cok": -8.9
+   }
+  },
+  "ses_ve_zemin": {
+   "konusma_lufs": -14.3,
+   "bosluk_lufs": -21.5,
+   "kisa_duraklama_lufs": -25.4,
+   "konusma_eksi_bosluk_db": 7.2,
+   "konusma_eksi_duraklama_db": 11.1,
+   "bosluk_eksi_duraklama_db": 3.9,
+   "duz_dbfs": {
+    "konusma": -17.3,
+    "bosluk": -23.9,
+    "kisa_duraklama": -27.8
+   },
+   "ses_bandi_300_4000_hz_dbfs": {
+    "konusma": -21.1,
+    "bosluk": -27.0,
+    "kisa_duraklama": -33.6,
+    "konusma_eksi_bosluk_db": 5.9
+   },
+   "kisma_tahmini": {
+    "sub_22_64_hz_konusmada_dbfs": -37.9,
+    "sub_22_64_hz_boslukta_dbfs": -36.4,
+    "sub_fark_db": 1.6,
+    "yan_kanal_konusmada_dbfs": -38.2,
+    "yan_kanal_boslukta_dbfs": -31.9,
+    "yan_fark_db": 6.3
+   },
+   "bosluk": {
+    "sayi": 10,
+    "pay_pct": 2.2,
+    "toplam_sn": 18.3,
+    "en_uzun_sn": 2.64,
+    "ortanca_sn": 2.28,
+    "dakikada": 0.7
+   },
+   "kisa_duraklama": {
+    "sayi": 192,
+    "pay_pct": 7.0
+   },
+   "konusma_pay_pct": 90.8,
+   "bosluk_profili": [
+    {
+     "ses_bittikten_sonra_sn": 0.2,
+     "lufs": -27.4,
+     "bosluk_sayisi": 10
+    },
+    {
+     "ses_bittikten_sonra_sn": 0.4,
+     "lufs": -19.9,
+     "bosluk_sayisi": 9
+    },
+    {
+     "ses_bittikten_sonra_sn": 0.6,
+     "lufs": -17.2,
+     "bosluk_sayisi": 8
+    },
+    {
+     "ses_bittikten_sonra_sn": 0.8,
+     "lufs": -16.6,
+     "bosluk_sayisi": 7
+    },
+    {
+     "ses_bittikten_sonra_sn": 1.0,
+     "lufs": -23.4,
+     "bosluk_sayisi": 6
+    },
+    {
+     "ses_bittikten_sonra_sn": 1.2,
+     "lufs": -25.5,
+     "bosluk_sayisi": 6
+    },
+    {
+     "ses_bittikten_sonra_sn": 1.4,
+     "lufs": -26.3,
+     "bosluk_sayisi": 6
+    }
+   ]
+  },
+  "spektrum": {
+   "bosluk": {
+    "oktav_db": {
+     "31.5": -19.5,
+     "63": -6.0,
+     "125": -6.5,
+     "250": -11.5,
+     "500": -12.1,
+     "1000": -5.6,
+     "2000": -10.9,
+     "4000": -17.8,
+     "8000": -23.5,
+     "16000": -40.4
+    },
+    "toplam_dbfs": -23.9,
+    "denge_pct": {
+     "sub": 7.38,
+     "bas": 43.42,
+     "orta": 47.94,
+     "tiz": 1.24,
+     "hava": 0.02
+    },
+    "denge_db": {
+     "sub": -11.3,
+     "bas": -3.6,
+     "orta": -3.2,
+     "tiz": -19.0,
+     "hava": -37.3
+    },
+    "merkez_hz": 640.0,
+    "merkez_ortanca_hz": 207.0,
+    "olculen_sn": 16.0
+   },
+   "konusma": {
+    "oktav_db": {
+     "31.5": -27.1,
+     "63": -17.6,
+     "125": -6.6,
+     "250": -4.9,
+     "500": -7.2,
+     "1000": -10.9,
+     "2000": -11.6,
+     "4000": -13.5,
+     "8000": -13.1,
+     "16000": -26.0
+    },
+    "toplam_dbfs": -17.3,
+    "denge_pct": {
+     "sub": 0.91,
+     "bas": 42.55,
+     "orta": 48.86,
+     "tiz": 7.15,
+     "hava": 0.53
+    },
+    "denge_db": {
+     "sub": -20.4,
+     "bas": -3.7,
+     "orta": -3.1,
+     "tiz": -11.5,
+     "hava": -22.7
+    },
+    "merkez_hz": 997.0,
+    "merkez_ortanca_hz": 682.0,
+    "olculen_sn": 752.0
+   },
+   "tumu": {
+    "oktav_db": {
+     "31.5": -26.6,
+     "63": -17.0,
+     "125": -6.5,
+     "250": -4.9,
+     "500": -7.3,
+     "1000": -10.9,
+     "2000": -11.5,
+     "4000": -13.5,
+     "8000": -13.2,
+     "16000": -26.0
+    },
+    "toplam_dbfs": -17.7,
+    "denge_pct": {
+     "sub": 1.03,
+     "bas": 42.7,
+     "orta": 48.7,
+     "tiz": 7.05,
+     "hava": 0.53
+    },
+    "denge_db": {
+     "sub": -19.9,
+     "bas": -3.7,
+     "orta": -3.1,
+     "tiz": -11.5,
+     "hava": -22.8
+    },
+    "merkez_hz": 988.0,
+    "merkez_ortanca_hz": 661.0,
+    "olculen_sn": 846.0
+   }
+  },
+  "muzik": {
+   "nabiz_butun_bolum": null,
+   "nabiz": {
+    "pencere_sn": 12.0,
+    "adim_sn": 6.0,
+    "pencere": 140,
+    "esik_p99": 0.122,
+    "karistirilmis_ortanca": 0.069,
+    "tarak_ortanca": 0.183,
+    "tarak_en_yuksek": 0.708,
+    "nabizli_pencere_pct": 77.9,
+    "guclu_nabiz_pct": 46.4,
+    "tempo_kumeleri": [
+     {
+      "bpm": 123.7,
+      "pencere": 27,
+      "pay_pct": 19.3
+     },
+     {
+      "bpm": 110.1,
+      "pencere": 23,
+      "pay_pct": 16.4
+     },
+     {
+      "bpm": 85.1,
+      "pencere": 19,
+      "pay_pct": 13.6
+     },
+     {
+      "bpm": 127.0,
+      "pencere": 15,
+      "pay_pct": 10.7
+     },
+     {
+      "bpm": 80.0,
+      "pencere": 9,
+      "pay_pct": 6.4
+     },
+     {
+      "bpm": 113.2,
+      "pencere": 9,
+      "pay_pct": 6.4
+     }
+    ],
+    "bolumler": [
+     {
+      "bas": 50.0,
+      "son": 122.0,
+      "bpm": 110.1,
+      "tarak": 0.58
+     },
+     {
+      "bas": 140.0,
+      "son": 158.0,
+      "bpm": 123.4,
+      "tarak": 0.18
+     },
+     {
+      "bas": 164.0,
+      "son": 242.0,
+      "bpm": 123.7,
+      "tarak": 0.21
+     },
+     {
+      "bas": 242.0,
+      "son": 302.0,
+      "bpm": 123.7,
+      "tarak": 0.24
+     },
+     {
+      "bas": 296.0,
+      "son": 338.0,
+      "bpm": 126.9,
+      "tarak": 0.23
+     },
+     {
+      "bas": 338.0,
+      "son": 368.0,
+      "bpm": 127.0,
+      "tarak": 0.2
+     },
+     {
+      "bas": 362.0,
+      "son": 404.0,
+      "bpm": 126.3,
+      "tarak": 0.17
+     },
+     {
+      "bas": 404.0,
+      "son": 458.0,
+      "bpm": 110.1,
+      "tarak": 0.28
+     },
+     {
+      "bas": 464.0,
+      "son": 494.0,
+      "bpm": 110.1,
+      "tarak": 0.26
+     },
+     {
+      "bas": 488.0,
+      "son": 584.0,
+      "bpm": 85.1,
+      "tarak": 0.37
+     },
+     {
+      "bas": 578.0,
+      "son": 608.0,
+      "bpm": 113.2,
+      "tarak": 0.17
+     },
+     {
+      "bas": 602.0,
+      "son": 632.0,
+      "bpm": 85.1,
+      "tarak": 0.31
+     },
+     {
+      "bas": 638.0,
+      "son": 662.0,
+      "bpm": 113.2,
+      "tarak": 0.47
+     },
+     {
+      "bas": 656.0,
+      "son": 680.0,
+      "bpm": 123.7,
+      "tarak": 0.21
+     },
+     {
+      "bas": 692.0,
+      "son": 722.0,
+      "bpm": 124.1,
+      "tarak": 0.16
+     },
+     {
+      "bas": 746.0,
+      "son": 770.0,
+      "bpm": 80.0,
+      "tarak": 0.19
+     },
+     {
+      "bas": 818.0,
+      "son": 848.0,
+      "bpm": 80.0,
+      "tarak": 0.15
+     }
+    ],
+    "pencereler": [
+     [
+      50.0,
+      110.1,
+      0.697
+     ],
+     [
+      56.0,
+      109.6,
+      0.327
+     ],
+     [
+      62.0,
+      110.1,
+      0.546
+     ],
+     [
+      68.0,
+      110.1,
+      0.542
+     ],
+     [
+      74.0,
+      110.1,
+      0.63
+     ],
+     [
+      80.0,
+      110.1,
+      0.708
+     ],
+     [
+      86.0,
+      110.1,
+      0.675
+     ],
+     [
+      92.0,
+      110.1,
+      0.521
+     ],
+     [
+      98.0,
+      110.1,
+      0.637
+     ],
+     [
+      104.0,
+      110.1,
+      0.652
+     ],
+     [
+      110.0,
+      110.1,
+      0.413
+     ],
+     [
+      116.0,
+      146.3,
+      0.168
+     ],
+     [
+      122.0,
+      92.8,
+      0.075
+     ],
+     [
+      128.0,
+      123.1,
+      0.091
+     ],
+     [
+      134.0,
+      83.0,
+      0.144
+     ],
+     [
+      140.0,
+      123.1,
+      0.187
+     ],
+     [
+      146.0,
+      123.7,
+      0.172
+     ],
+     [
+      152.0,
+      98.8,
+      0.135
+     ],
+     [
+      158.0,
+      81.4,
+      0.083
+     ],
+     [
+      164.0,
+      123.1,
+      0.124
+     ],
+     [
+      170.0,
+      124.1,
+      0.2
+     ],
+     [
+      176.0,
+      123.7,
+      0.294
+     ],
+     [
+      182.0,
+      123.1,
+      0.238
+     ],
+     [
+      188.0,
+      82.5,
+      0.09
+     ],
+     [
+      194.0,
+      123.7,
+      0.155
+     ],
+     [
+      200.0,
+      124.4,
+      0.157
+     ],
+     [
+      206.0,
+      123.3,
+      0.16
+     ],
+     [
+      212.0,
+      123.7,
+      0.103
+     ],
+     [
+      218.0,
+      124.4,
+      0.291
+     ],
+     [
+      224.0,
+      124.1,
+      0.272
+     ],
+     [
+      230.0,
+      123.7,
+      0.163
+     ],
+     [
+      236.0,
+      82.8,
+      0.184
+     ],
+     [
+      242.0,
+      123.7,
+      0.231
+     ],
+     [
+      248.0,
+      123.7,
+      0.182
+     ],
+     [
+      254.0,
+      123.7,
+      0.27
+     ],
+     [
+      260.0,
+      123.7,
+      0.336
+     ],
+     [
+      266.0,
+      123.7,
+      0.276
+     ],
+     [
+      272.0,
+      82.2,
+      0.121
+     ],
+     [
+      278.0,
+      124.1,
+      0.213
+     ],
+     [
+      284.0,
+      123.7,
+      0.258
+     ],
+     [
+      290.0,
+      123.7,
+      0.157
+     ],
+     [
+      296.0,
+      127.0,
+      0.18
+     ],
+     [
+      302.0,
+      127.7,
+      0.242
+     ],
+     [
+      308.0,
+      126.3,
+      0.232
+     ],
+     [
+      314.0,
+      126.8,
+      0.259
+     ],
+     [
+      320.0,
+      126.3,
+      0.277
+     ],
+     [
+      326.0,
+      127.0,
+      0.212
+     ],
+     [
+      332.0,
+      129.0,
+      0.15
+     ],
+     [
+      338.0,
+      127.0,
+      0.22
+     ],
+     [
+      344.0,
+      127.0,
+      0.255
+     ],
+     [
+      350.0,
+      127.0,
+      0.161
+     ],
+     [
+      356.0,
+      128.3,
+      0.162
+     ],
+     [
+      362.0,
+      126.3,
+      0.207
+     ],
+     [
+      368.0,
+      136.4,
+      0.117
+     ],
+     [
+      374.0,
+      126.7,
+      0.144
+     ],
+     [
+      380.0,
+      126.3,
+      0.148
+     ],
+     [
+      386.0,
+      126.3,
+      0.153
+     ],
+     [
+      392.0,
+      125.9,
+      0.185
+     ],
+     [
+      398.0,
+      146.3,
+      0.162
+     ],
+     [
+      404.0,
+      110.1,
+      0.182
+     ],
+     [
+      410.0,
+      110.1,
+      0.264
+     ],
+     [
+      416.0,
+      110.1,
+      0.228
+     ],
+     [
+      422.0,
+      110.1,
+      0.374
+     ],
+     [
+      428.0,
+      110.1,
+      0.332
+     ],
+     [
+      434.0,
+      110.1,
+      0.256
+     ],
+     [
+      440.0,
+      110.1,
+      0.319
+     ],
+     [
+      446.0,
+      110.1,
+      0.286
+     ],
+     [
+      452.0,
+      111.1,
+      0.075
+     ],
+     [
+      458.0,
+      110.1,
+      0.097
+     ],
+     [
+      464.0,
+      110.1,
+      0.228
+     ],
+     [
+      470.0,
+      110.1,
+      0.265
+     ],
+     [
+      476.0,
+      110.1,
+      0.312
+     ],
+     [
+      482.0,
+      110.1,
+      0.233
+     ],
+     [
+      488.0,
+      84.9,
+      0.358
+     ],
+     [
+      494.0,
+      85.1,
+      0.352
+     ],
+     [
+      500.0,
+      85.1,
+      0.411
+     ],
+     [
+      506.0,
+      85.1,
+      0.371
+     ],
+     [
+      512.0,
+      85.1,
+      0.255
+     ],
+     [
+      518.0,
+      85.1,
+      0.153
+     ],
+     [
+      524.0,
+      84.9,
+      0.107
+     ],
+     [
+      530.0,
+      85.1,
+      0.16
+     ],
+     [
+      536.0,
+      85.1,
+      0.587
+     ],
+     [
+      542.0,
+      85.1,
+      0.551
+     ],
+     [
+      548.0,
+      84.9,
+      0.404
+     ],
+     [
+      554.0,
+      85.1,
+      0.389
+     ],
+     [
+      560.0,
+      85.1,
+      0.428
+     ],
+     [
+      566.0,
+      85.1,
+      0.418
+     ],
+     [
+      572.0,
+      85.1,
+      0.362
+     ],
+     [
+      578.0,
+      113.2,
+      0.215
+     ],
+     [
+      584.0,
+      113.2,
+      0.171
+     ],
+     [
+      590.0,
+      113.7,
+      0.135
+     ],
+     [
+      596.0,
+      113.2,
+      0.151
+     ],
+     [
+      602.0,
+      85.1,
+      0.142
+     ],
+     [
+      608.0,
+      85.1,
+      0.453
+     ],
+     [
+      614.0,
+      85.1,
+      0.366
+     ],
+     [
+      620.0,
+      84.9,
+      0.295
+     ],
+     [
+      626.0,
+      113.2,
+      0.334
+     ],
+     [
+      632.0,
+      85.1,
+      0.559
+     ],
+     [
+      638.0,
+      113.2,
+      0.373
+     ],
+     [
+      644.0,
+      113.2,
+      0.521
+     ],
+     [
+      650.0,
+      113.2,
+      0.522
+     ],
+     [
+      656.0,
+      123.7,
+      0.148
+     ],
+     [
+      662.0,
+      123.7,
+      0.267
+     ],
+     [
+      668.0,
+      123.3,
+      0.228
+     ],
+     [
+      674.0,
+      123.1,
+      0.071
+     ],
+     [
+      680.0,
+      113.2,
+      0.126
+     ],
+     [
+      686.0,
+      113.2,
+      0.087
+     ],
+     [
+      692.0,
+      124.4,
+      0.124
+     ],
+     [
+      698.0,
+      82.5,
+      0.079
+     ],
+     [
+      704.0,
+      124.1,
+      0.156
+     ],
+     [
+      710.0,
+      124.1,
+      0.189
+     ],
+     [
+      716.0,
+      92.3,
+      0.095
+     ],
+     [
+      722.0,
+      80.0,
+      0.143
+     ],
+     [
+      728.0,
+      80.0,
+      0.104
+     ],
+     [
+      734.0,
+      80.0,
+      0.11
+     ],
+     [
+      740.0,
+      80.0,
+      0.117
+     ],
+     [
+      746.0,
+      80.0,
+      0.162
+     ],
+     [
+      752.0,
+      80.0,
+      0.199
+     ],
+     [
+      758.0,
+      80.0,
+      0.203
+     ],
+     [
+      764.0,
+      146.3,
+      0.135
+     ],
+     [
+      770.0,
+      146.3,
+      0.096
+     ],
+     [
+      776.0,
+      145.5,
+      0.105
+     ],
+     [
+      782.0,
+      144.0,
+      0.09
+     ],
+     [
+      788.0,
+      89.9,
+      0.053
+     ],
+     [
+      794.0,
+      83.6,
+      0.073
+     ],
+     [
+      800.0,
+      146.3,
+      0.067
+     ],
+     [
+      806.0,
+      145.2,
+      0.086
+     ],
+     [
+      812.0,
+      80.0,
+      0.108
+     ],
+     [
+      818.0,
+      80.0,
+      0.144
+     ],
+     [
+      824.0,
+      118.8,
+      0.08
+     ],
+     [
+      830.0,
+      80.0,
+      0.148
+     ],
+     [
+      836.0,
+      80.0,
+      0.158
+     ],
+     [
+      842.0,
+      110.1,
+      0.101
+     ],
+     [
+      848.0,
+      121.6,
+      0.097
+     ],
+     [
+      854.0,
+      80.0,
+      0.105
+     ],
+     [
+      860.0,
+      80.0,
+      0.122
+     ],
+     [
+      866.0,
+      80.0,
+      0.103
+     ],
+     [
+      872.0,
+      81.4,
+      0.104
+     ],
+     [
+      878.0,
+      80.0,
+      0.135
+     ],
+     [
+      884.0,
+      107.1,
+      0.147
+     ]
+    ]
+   },
+   "ton": {
+    "bosluklarda_60_2000_hz": {
+     "perde_sinifi_pct": {
+      "C": 10.6,
+      "C#": 10.4,
+      "D": 5.0,
+      "D#": 6.1,
+      "E": 10.3,
+      "F": 9.1,
+      "F#": 9.4,
+      "G": 10.1,
+      "G#": 7.4,
+      "A": 5.7,
+      "A#": 9.8,
+      "B": 6.0
+     },
+     "anahtar": {
+      "en_iyi": "A# min",
+      "r": 0.43,
+      "ikinci": "F min",
+      "r2": 0.37,
+      "ucuncu": "C maj",
+      "r3": 0.35
+     },
+     "akorttan_sapma_cent": 22.7,
+     "tepe_sayisi": 3162
+    },
+    "yan_kanal_tum_sure_60_2000_hz": {
+     "perde_sinifi_pct": {
+      "C": 15.4,
+      "C#": 4.3,
+      "D": 9.0,
+      "D#": 9.8,
+      "E": 4.1,
+      "F": 10.5,
+      "F#": 3.2,
+      "G": 13.7,
+      "G#": 8.8,
+      "A": 4.3,
+      "A#": 12.8,
+      "B": 3.9
+     },
+     "anahtar": {
+      "en_iyi": "C min",
+      "r": 0.8,
+      "ikinci": "D# maj",
+      "r2": 0.68,
+      "ucuncu": "G min",
+      "r3": 0.66
+     },
+     "akorttan_sapma_cent": 13.3,
+     "tepe_sayisi": 186534
+    },
+    "not": "rastgele perdelerde akorttan sapma 25 cent olur; 25e yakin deger = perdeli muzik az ya da olcum guvenilmez"
+   },
+   "ses_bolgesi": {
+    "bosluklarda_en_guclu_tepe_150_hz_ustu": {
+     "p10_hz": 180.0,
+     "ortanca_hz": 220.0,
+     "p90_hz": 558.0,
+     "p10_nota": "F#3",
+     "ortanca_nota": "A3",
+     "p90_nota": "C#5",
+     "n": 350
+    },
+    "bosluklarda_bas_tepe_30_130_hz": {
+     "p10_hz": 59.0,
+     "ortanca_hz": 82.0,
+     "p90_hz": 111.0,
+     "p10_nota": "A#1",
+     "ortanca_nota": "E2",
+     "p90_nota": "A2",
+     "n": 325
+    },
+    "yeni_seslerin_en_guclu_frekansi": {
+     "p10_hz": 70.0,
+     "ortanca_hz": 117.0,
+     "p90_hz": 789.0,
+     "p10_nota": "C#2",
+     "ortanca_nota": "A#2",
+     "p90_nota": "G5",
+     "n": 70
+    },
+    "yeni_seslerin_150_hz_ustu_en_guclu_frekansi": {
+     "p10_hz": 178.0,
+     "ortanca_hz": 292.0,
+     "p90_hz": 873.0,
+     "p10_nota": "F3",
+     "ortanca_nota": "D4",
+     "p90_nota": "A5",
+     "n": 70
+    }
+   },
+   "nota_yogunlugu": {
+    "boslukta_olay_sn": 4.47,
+    "hassas_esik_3": 5.28,
+    "kati_esik_6": 3.41,
+    "olculen_bosluk_sn": 16.1
+   },
+   "atak": {
+    "olaylarin_yukselisi": {
+     "olculen_olay": 69,
+     "yukselis_ms": {
+      "p25": 10.0,
+      "ortanca": 24.0,
+      "p75": 45.0
+     },
+     "sert_15ms_alti_pct": 39.1,
+     "orta_15_60ms_pct": 43.5,
+     "yumusak_60ms_ustu_pct": 17.4,
+     "tanim": "her olayin kendi ekledigi frekanslarda zarfin %10dan %90a cikma suresi; olcum tabani ~10 ms (500 Hz alti olaylarda ~17 ms)"
+    },
+    "kabarmalar": {
+     "sayi": 19,
+     "boslukta_10_sn": 11.8,
+     "yukselis_ms": {
+      "p25": 51.5,
+      "ortanca": 68.0,
+      "p75": 100.5
+     },
+     "yavas_100ms_ustu_pct": 26.3,
+     "adim_db_ortanca": 13.6,
+     "tanim": "bosluk icinde butun karisimin 50 ms RMS duzeyinin en az 6 dB yukseldigi her an; taban ~40 ms"
+    }
+   }
+  },
+  "efektler": {
+   "boslukta_10_sn": {
+    "esik_4": {
+     "hepsi": 44.7,
+     "alcak_40_200": 9.3,
+     "orta_200_2000": 32.3,
+     "tiz_2000_ustu": 37.9
+    },
+    "esik_3": {
+     "hepsi": 52.8,
+     "alcak_40_200": 11.2,
+     "orta_200_2000": 42.2,
+     "tiz_2000_ustu": 39.1
+    },
+    "esik_6": {
+     "hepsi": 34.1,
+     "alcak_40_200": 6.2,
+     "orta_200_2000": 25.5,
+     "tiz_2000_ustu": 29.8
+    }
+   },
+   "bant_payi_pct": {
+    "alcak": 11.7,
+    "orta": 40.6,
+    "tiz": 47.7
+   },
+   "eklenen_enerji_ortalama_pay_pct": {
+    "alcak": 47.1,
+    "orta": 46.1,
+    "tiz": 6.8
+   },
+   "olay_sayisi": 72,
+   "sub_22_64_hz_10_sn": {
+    "konusma_altinda": 13.3,
+    "boslukta": 21.1,
+    "not": "konusmadan en az etkilenen bant (p ve b patlamalari az da olsa sizar)"
+   }
+  },
+  "stereo": {
+   "orta_yan_db": {
+    "tumu": 20.0,
+    "bosluk": 7.3,
+    "konusma": 20.8
+   },
+   "bosluk_bant_orta_yan_db": {
+    "sub": 5.1,
+    "bas": 4.3,
+    "orta": 13.2,
+    "tiz": 17.3,
+    "hava": 4.9
+   },
+   "bosluk_yan_pay_pct": 15.8,
+   "bosluk_sol_sag_korelasyon": 0.68
+  },
+  "anlatici": {
+   "ortanca_hz": 135.6,
+   "p10_hz": 92.6,
+   "p90_hz": 205.5,
+   "nota": "C#3",
+   "olculen_cerceve": 9456,
+   "sesli_pay_pct": 89.5
+  }
+ },
+ "kanca_sonu": {
+  "an": 50.0,
+  "onceki_5sn_lufs": -16.9,
+  "sonraki_5sn_lufs": -16.4,
+  "adim_db": 0.4,
+  "zemin_onceki_10sn_lufs": -23.2,
+  "zemin_sonraki_10sn_lufs": -31.1,
+  "zemin_adim_db": -7.8,
+  "sub_22_64_adim_db": -7.3,
+  "yan_kanal_adim_db": -13.9,
+  "en_sessiz_an": {
+   "t": 50.3,
+   "anlik_lufs": -33.8
+  },
+  "en_yuksek_an": {
+   "t": 51.9,
+   "anlik_lufs": -11.5
+  },
+  "bosluklar": [
+   [
+    47.92,
+    50.67
+   ]
+  ],
+  "en_guclu_olaylar": [
+   {
+    "t": 50.26,
+    "guc": 168.8,
+    "bant": "tiz",
+    "tepe_hz": 161.0
+   },
+   {
+    "t": 49.74,
+    "guc": 125.6,
+    "bant": "tiz",
+    "tepe_hz": 47.0
+   },
+   {
+    "t": 50.02,
+    "guc": 71.3,
+    "bant": "tiz",
+    "tepe_hz": 375.0
+   },
+   {
+    "t": 49.48,
+    "guc": 64.6,
+    "bant": "tiz",
+    "tepe_hz": 176.0
+   }
+  ],
+  "alcak_tepe": {
+   "t": 51.83,
+   "kat": 16.4,
+   "not": "250 Hz alti gucun en yuksek ani (T-2..T+2), onceki 60 sn ortancasinin kati"
+  },
+  "anlik_lufs_egrisi": [
+   [
+    40.1,
+    -13.7
+   ],
+   [
+    40.3,
+    -14.6
+   ],
+   [
+    40.5,
+    -14.6
+   ],
+   [
+    40.7,
+    -15.4
+   ],
+   [
+    40.9,
+    -14.5
+   ],
+   [
+    41.1,
+    -15.0
+   ],
+   [
+    41.3,
+    -16.9
+   ],
+   [
+    41.5,
+    -17.6
+   ],
+   [
+    41.7,
+    -15.6
+   ],
+   [
+    41.9,
+    -15.4
+   ],
+   [
+    42.1,
+    -16.9
+   ],
+   [
+    42.3,
+    -17.5
+   ],
+   [
+    42.5,
+    -20.0
+   ],
+   [
+    42.7,
+    -18.5
+   ],
+   [
+    42.9,
+    -13.2
+   ],
+   [
+    43.1,
+    -11.8
+   ],
+   [
+    43.3,
+    -13.1
+   ],
+   [
+    43.5,
+    -13.1
+   ],
+   [
+    43.7,
+    -13.3
+   ],
+   [
+    43.9,
+    -13.5
+   ],
+   [
+    44.1,
+    -12.8
+   ],
+   [
+    44.3,
+    -14.6
+   ],
+   [
+    44.5,
+    -15.2
+   ],
+   [
+    44.7,
+    -15.9
+   ],
+   [
+    44.9,
+    -21.7
+   ],
+   [
+    45.1,
+    -18.2
+   ],
+   [
+    45.3,
+    -13.7
+   ],
+   [
+    45.5,
+    -13.3
+   ],
+   [
+    45.7,
+    -13.6
+   ],
+   [
+    45.9,
+    -14.1
+   ],
+   [
+    46.1,
+    -15.6
+   ],
+   [
+    46.3,
+    -16.0
+   ],
+   [
+    46.5,
+    -18.1
+   ],
+   [
+    46.7,
+    -14.6
+   ],
+   [
+    46.9,
+    -13.2
+   ],
+   [
+    47.1,
+    -15.5
+   ],
+   [
+    47.3,
+    -14.8
+   ],
+   [
+    47.5,
+    -15.2
+   ],
+   [
+    47.7,
+    -18.6
+   ],
+   [
+    47.9,
+    -17.4
+   ],
+   [
+    48.1,
+    -18.0
+   ],
+   [
+    48.3,
+    -23.3
+   ],
+   [
+    48.5,
+    -27.8
+   ],
+   [
+    48.7,
+    -22.2
+   ],
+   [
+    48.9,
+    -20.0
+   ],
+   [
+    49.1,
+    -21.0
+   ],
+   [
+    49.3,
+    -22.0
+   ],
+   [
+    49.5,
+    -22.8
+   ],
+   [
+    49.7,
+    -24.3
+   ],
+   [
+    49.9,
+    -24.9
+   ],
+   [
+    50.1,
+    -27.1
+   ],
+   [
+    50.3,
+    -33.8
+   ],
+   [
+    50.5,
+    -30.6
+   ],
+   [
+    50.7,
+    -28.6
+   ],
+   [
+    50.9,
+    -19.4
+   ],
+   [
+    51.1,
+    -15.2
+   ],
+   [
+    51.3,
+    -15.2
+   ],
+   [
+    51.5,
+    -19.4
+   ],
+   [
+    51.7,
+    -15.2
+   ],
+   [
+    51.9,
+    -11.5
+   ],
+   [
+    52.1,
+    -12.9
+   ],
+   [
+    52.3,
+    -14.7
+   ],
+   [
+    52.5,
+    -14.5
+   ],
+   [
+    52.7,
+    -17.2
+   ],
+   [
+    52.9,
+    -17.0
+   ],
+   [
+    53.1,
+    -14.6
+   ],
+   [
+    53.3,
+    -16.1
+   ],
+   [
+    53.5,
+    -17.5
+   ],
+   [
+    53.7,
+    -15.1
+   ],
+   [
+    53.9,
+    -15.5
+   ],
+   [
+    54.1,
+    -19.0
+   ],
+   [
+    54.3,
+    -19.4
+   ],
+   [
+    54.5,
+    -15.6
+   ],
+   [
+    54.7,
+    -16.3
+   ],
+   [
+    54.9,
+    -20.8
+   ],
+   [
+    55.1,
+    -19.3
+   ],
+   [
+    55.3,
+    -15.2
+   ],
+   [
+    55.5,
+    -14.2
+   ],
+   [
+    55.7,
+    -11.7
+   ],
+   [
+    55.9,
+    -12.2
+   ],
+   [
+    56.1,
+    -15.3
+   ],
+   [
+    56.3,
+    -13.6
+   ],
+   [
+    56.5,
+    -12.3
+   ],
+   [
+    56.7,
+    -13.1
+   ],
+   [
+    56.9,
+    -17.0
+   ],
+   [
+    57.1,
+    -16.6
+   ],
+   [
+    57.3,
+    -15.4
+   ],
+   [
+    57.5,
+    -15.0
+   ],
+   [
+    57.7,
+    -16.0
+   ],
+   [
+    57.9,
+    -15.8
+   ],
+   [
+    58.1,
+    -14.3
+   ],
+   [
+    58.3,
+    -13.1
+   ],
+   [
+    58.5,
+    -11.7
+   ],
+   [
+    58.7,
+    -12.6
+   ],
+   [
+    58.9,
+    -15.2
+   ],
+   [
+    59.1,
+    -17.1
+   ],
+   [
+    59.3,
+    -19.7
+   ],
+   [
+    59.5,
+    -17.8
+   ],
+   [
+    59.7,
+    -14.7
+   ],
+   [
+    59.9,
+    -15.0
+   ]
+  ]
+ },
+ "patlama_kontrolu": {
+  "p_b_ile_baslayan_kelime": 210,
+  "yakininda_sub_olayi_pct": 40.5,
+  "diger_kelime": 2026,
+  "diger_yakininda_sub_olayi_pct": 27.6,
+  "not": "kelimenin basindan 0,10 sn once ile 0,15 sn sonra arasinda 22-64 Hz olayi olan kelimelerin payi; fark = anlaticinin bu banda sizmasi"
+ },
+ "bant_genisligi": {
+  "ucte_bir_oktav_db": {
+   "25": -28.6,
+   "31": -24.5,
+   "39": -17.9,
+   "50": -15.1,
+   "62": -13.2,
+   "79": -10.8,
+   "99": -4.7,
+   "125": -2.3,
+   "157": -0.7,
+   "198": 0.0,
+   "250": -0.6,
+   "315": -1.5,
+   "397": -1.4,
+   "500": -3.6,
+   "630": -4.7,
+   "794": -5.9,
+   "1000": -6.5,
+   "1260": -7.6,
+   "1587": -6.8,
+   "2000": -7.8,
+   "2520": -7.1,
+   "3175": -9.7,
+   "4000": -10.3,
+   "5040": -8.0,
+   "6350": -6.4,
+   "8000": -9.6,
+   "10079": -13.7,
+   "12699": -17.3,
+   "16000": -29.0,
+   "20159": -92.6
+  },
+  "not": "tum surenin ortalama spektrumu, en guclu banda gore"
+ },
+ "olculemeyenler": [
+  "Konusmanin altindaki orta ve tiz efektler anlaticinin hecelerinden ayrilamadi; konusma altinda yalnizca 22-64 Hz bandindaki olaylar sayildi.",
+  "Muzik ve efektler ayri kanallarda degil: olay sayilari ikisinin toplami, hangisinin nota hangisinin efekt oldugu ayrilamadi.",
+  "Kaynak ses AAC 128 kb/sn: 16 kHz ustu codec tarafindan kesilmis, hava bandi gercekte daha yuksek olabilir.",
+  "Codec, anlatici konusurken yan kanali bastiriyor; yan kanaldan yapilan kisma (ducking) tahmini bu yuzden ust sinirdir.",
+  "Tempoda vurus duzeyi 80-160 vurus/dk varsayildi; yari ya da cift tempo ve 3:2 iliskili tempo ayirt edilemez.",
+  "Ton ve mod icin bosluklar kisa; major ile ilgili minor (ayni notalar) guvenle ayrilamadi.",
+  "Calgi turu, tini, yanki suresi ve konusma hizi olculmedi."
+ ]
+}

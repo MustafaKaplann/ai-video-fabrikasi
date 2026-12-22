@@ -1,0 +1,25 @@
+# Bu bilgisayara özel: Gemini API anahtarı
+.env
+# Üretim çıktıları ve ara dosyalar
+ciktilar/
+ses-kutusu/*
+!ses-kutusu/BENI_OKU.md
+node_modules/
+__pycache__/
+*.pyc
+motorlar/*/stories/*/out/
+motorlar/cop-adam/projects/*/out-raw.mp4
+motorlar/cop-adam/projects/*/final.mp4
+taslaklar/
+# Kullanıcının kendi hikâyeleri ve projeleri yereldir; depoda yalnız motorların örnekleri var
+motorlar/*/stories/*/
+!motorlar/yumurta/stories/is-odasi/
+!motorlar/kurzgesagt/stories/durmuyorsun/
+!motorlar/kurzgesagt/stories/_deneme/
+!motorlar/para/stories/laleden-yapay-zekaya/
+!motorlar/para/stories/_sablon/
+!motorlar/siluet/stories/uykusuz/
+!motorlar/siluet/stories/yansima/
+motorlar/*/stories/*/voice/kaynak/
+motorlar/siluet/stories/yansima/voice/gemini_tum*.wav
+motorlar/cop-adam/referans/
