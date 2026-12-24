@@ -7,7 +7,7 @@ for _a in (sys.stdout, sys.stderr):
 #   Satır satır: python gemini_ses.py --satirlar <satirlar.json> <klasor/> --ses tr-erkek [--kim anlatici=tr-erkek,sen=tr-kadin]
 # --ses: ortak/sesler.json'daki ayar adı (tr-erkek, tr-kadin, en-kadin, en-erkek) ya da doğrudan Gemini ses kimliği.
 # --uslup metne eklenmez, ayrı bir alanda gider (eski uçta model yönergeyi sesli okuyordu).
-# Anahtar ortak/anahtar.py ile bulunur (ortam, Windows kullanıcı ortamı ya da fabrika .env); hiçbir zaman yazdırılmaz.
+# Anahtarlar ortak/anahtar.py ile bulunur (fabrika .env ya da ortam); hiçbir zaman yazdırılmaz. Biri biterse sıradakine geçilir.
 import sys, os, json, base64, wave, time, argparse, urllib.request, urllib.error
 from pathlib import Path
 
@@ -15,9 +15,7 @@ KOK = Path(__file__).resolve().parent
 AYAR = json.load(open(KOK / 'sesler.json', encoding='utf-8'))
 MODEL = 'gemini-3.8-flash-tts'
 
-def anahtar():
-    sys.path.insert(0, str(Path(__file__).resolve().parent)); import anahtar as A
-    return A.gerekli()
+sys.path.insert(0, str(KOK)); import anahtar as A
 
 def ses_kimligi(ad):
     return AYAR[ad]['ses'] if ad in AYAR and not ad.startswith('_') else ad
@@ -26,21 +24,27 @@ def istek(url, govde, k):
     req = urllib.request.Request(url, json.dumps(govde).encode(), {'Content-Type': 'application/json', 'x-goog-api-key': k})
     return json.load(urllib.request.urlopen(req, timeout=240))
 
+def anahtarla_iste(url, govde):
+    # Anahtarları sırayla dener; hepsi dakikalık sınırdaysa bekleyip baştan başlar.
+    for tur in range(4):
+        for no, k in A.kalanlar():
+            try: return istek(url, govde, k)
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors='replace'); t = A.hata_turu(e.code, msg)
+                if t == 'istek': sys.exit(f'HTTP {e.code}: {msg[:600]}')
+                print(f'Gemini anahtarı {no}: {A.NEDEN[t]} (HTTP {e.code}).', flush=True)
+                if t != 'bekle': A.ele(k)
+        if not A.kalanlar(): sys.exit('Kullanılabilir Gemini anahtarı kalmadı (kota doldu ya da anahtar geçersiz). Kota yenilenince tekrar dene ya da ücretli plana geç.')
+        if tur < 3: time.sleep(20 * (tur + 1))
+    sys.exit('Gemini şu an cevap vermiyor (dakikalık sınır ya da sunucu yoğunluğu). Bir süre sonra tekrar dene.')
+
 def seslendir(metin, cikti, ses, uslup=None, model=MODEL):
-    k = anahtar(); vid = ses_kimligi(ses)
+    vid = ses_kimligi(ses)
     parca = {'type': 'text', 'text': metin.strip()}
     if uslup: parca['annotations'] = [{'type': 'speech_metadata', 'style': uslup}]
     govde = {'model': model, 'input': [{'type': 'user_input', 'content': [parca]}],
              'response_format': {'type': 'audio'}, 'generation_config': {'speech_config': [{'voice': vid}]}}
-    for deneme in range(4):
-        try:
-            r = istek('https://generativelanguage.googleapis.com/v1beta/interactions', govde, k); break
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode(errors='replace')
-            if e.code == 429 and deneme < 3 and 'PerDay' not in msg and 'per day' not in msg.lower():
-                time.sleep(20 * (deneme + 1)); continue
-            if e.code == 429: sys.exit('Gemini kotası doldu (429). Bir süre sonra tekrar dene ya da ücretli plana geç.')
-            sys.exit(f'HTTP {e.code}: {msg[:600]}')
+    r = anahtarla_iste('https://generativelanguage.googleapis.com/v1beta/interactions', govde)
     ses_parca = None
     if isinstance(r.get('output_audio'), dict): ses_parca = r['output_audio']
     for st in r.get('steps', []):

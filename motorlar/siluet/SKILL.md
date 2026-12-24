@@ -39,7 +39,7 @@ node render.mjs <story> --name=<story>_v1                   # 1920x1080, 24 fps,
 - Camera: still 23–45 % of the time, slow pushes 29–54 %, pulls 15–25 %; a push is ~1.2 %/s.
 - A cut or a transition every 2–3 s in the hook (12–20 in 40–50 s).
 - Voice: ~2 words per second and a third of the hook without words (music, sound, picture).
-- Voice source: only the AI Fabrika voice system. This engine makes no voice. From the factory root `py fabrika.py ses siluet <story>`: one audio file in `ses-kutusu/` is split into the lines (never sped up), an empty box means Gemini voices each line.
+- Voice source: only the AI Fabrika voice system. This engine makes no voice. From the factory root `py fabrika.py ses siluet <story>`: one audio file (or one video, only its audio is used) in `ses-kutusu/` is split into the lines (never sped up), an empty box means Gemini voices each line.
 
 ## Rules learned the hard way
 - **Transparent cards draw by `renderOrder` first, depth second.** A character with the default order 0 is painted BEFORE the wall and disappears behind it. Give every card an order and give characters one above the furniture they stand in front of.

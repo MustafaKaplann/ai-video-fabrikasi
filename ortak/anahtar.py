@@ -1,6 +1,7 @@
-# anahtar.py — Gemini API anahtarını bulur, dener ve kaydeder. Anahtar hiçbir zaman ekrana yazdırılmaz.
+# anahtar.py — Gemini API anahtarlarını bulur, dener ve kaydeder. Anahtar hiçbir zaman ekrana yazdırılmaz.
+# Birden fazla anahtar olabilir (.env: GEMINI_API_KEY, GEMINI_API_KEY_2, ...). Biri biterse ya da hata verirse sıradaki kullanılır.
 # Arama sırası: fabrika kökündeki .env dosyası -> GEMINI_API_KEY ortam değişkeni -> (Windows) kullanıcı ortamı.
-import json, os, sys, urllib.error, urllib.request
+import json, os, re, sys, urllib.error, urllib.request
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[1]
@@ -8,23 +9,57 @@ ENV = KOK / '.env'
 ALMA = 'https://aistudio.google.com/apikey'
 
 
+SATIR = re.compile(r'\s*GEMINI_API_KEY(?:_(\d+))?\s*=(.*)')
+
+
 def _env_dosyasi():
-    if not ENV.exists(): return None
+    # .env'deki anahtarlar, numara sırasıyla ve tekrarsız
+    if not ENV.exists(): return []
+    bulunan = []
     for satir in ENV.read_text(encoding='utf-8').splitlines():
-        if satir.strip().startswith('GEMINI_API_KEY='):
-            return satir.split('=', 1)[1].strip().strip('"').strip("'") or None
-    return None
+        e = SATIR.fullmatch(satir)
+        if e and (k := e[2].strip().strip('"').strip("'")): bulunan.append((int(e[1] or 1), k))
+    return list(dict.fromkeys(k for _, k in sorted(bulunan, key=lambda x: x[0])))
 
 
-def oku():
-    # Fabrikaya kaydedilen anahtar (.env) önce gelir: kullanıcı onu bilerek girdi.
-    k = _env_dosyasi() or os.environ.get('GEMINI_API_KEY')
+def hepsi():
+    # Fabrikaya kaydedilen anahtarlar (.env) önce gelir: kullanıcı onları bilerek girdi. Ortamdaki anahtar yalnız .env boşsa kullanılır.
+    k = _env_dosyasi()
+    if k: return k
+    k = os.environ.get('GEMINI_API_KEY')
     if not k and os.name == 'nt':
         try:
             import winreg
             with winreg.OpenKey(winreg.HKEY_CURRENT_USER, 'Environment') as h: k = winreg.QueryValueEx(h, 'GEMINI_API_KEY')[0]
         except OSError: k = None
-    return k
+    return [k] if k else []
+
+
+def oku():
+    return next(iter(hepsi()), None)
+
+
+_elenen = set()   # bu çalıştırmada biten ya da geçersiz çıkan anahtarlar
+
+
+def kalanlar():
+    # (numara, anahtar) listesi: hâlâ denenebilecek anahtarlar, sırayla
+    gerekli()
+    return [(no, k) for no, k in enumerate(hepsi(), 1) if k not in _elenen]
+
+
+def ele(k):
+    _elenen.add(k)
+
+
+def hata_turu(kod, govde):
+    # 'bitti': günlük kota doldu · 'gecersiz': anahtar reddedildi · 'bekle': dakikalık sınır ya da sunucu hatası · 'istek': isteğin kendisi hatalı
+    if kod == 429: return 'bitti' if 'PerDay' in govde or 'per day' in govde.lower() else 'bekle'
+    if kod in (401, 403) or 'API_KEY_INVALID' in govde or 'API key expired' in govde: return 'gecersiz'
+    return 'bekle' if kod >= 500 else 'istek'
+
+
+NEDEN = {'bitti': 'günlük kotası doldu', 'gecersiz': 'geçersiz ya da yetkisiz', 'bekle': 'şu an sınırda ya da sunucu yoğun'}
 
 
 def gerekli():
@@ -48,8 +83,22 @@ def dene(k):
         return False, f'bağlantı kurulamadı: {e.__class__.__name__}'
 
 
-def kaydet(k):
-    satirlar = [s for s in (ENV.read_text(encoding='utf-8').splitlines() if ENV.exists() else []) if not s.strip().startswith('GEMINI_API_KEY=')]
-    ENV.write_text('\n'.join(satirlar + [f'GEMINI_API_KEY={k}']) + '\n', encoding='utf-8')
+def _yaz(anahtarlar):
+    satirlar = [s for s in (ENV.read_text(encoding='utf-8').splitlines() if ENV.exists() else []) if not SATIR.fullmatch(s)]
+    satirlar += [f'GEMINI_API_KEY{"" if i == 1 else f"_{i}"}={k}' for i, k in enumerate(anahtarlar, 1)]
+    ENV.write_text('\n'.join(satirlar) + '\n', encoding='utf-8')
     try: os.chmod(ENV, 0o600)
     except OSError: pass
+
+
+def kaydet(k):
+    # Listeye ekler (öncekilerin yerine geçmez); anahtarın numarasını döndürür.
+    l = _env_dosyasi()
+    if k not in l: l.append(k); _yaz(l)
+    return l.index(k) + 1
+
+
+def sil(no):
+    l = _env_dosyasi()
+    if not 1 <= no <= len(l): return False
+    del l[no - 1]; _yaz(l); return True

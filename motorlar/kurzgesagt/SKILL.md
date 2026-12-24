@@ -36,7 +36,7 @@ Diğer seçenekler: `--scale=0.5` (taslak), `--from=10 --to=16` (bir parça), `-
 ### İş sırası
 
 1. **Metin.** `analiz/script.md` sonundaki reçeteye göre yaz. Satırları `voice/satirlar.json` dosyasına koy. Her sayının dayanağını `SCRIPT.md` içine not et.
-2. **Ses: yalnız AI Fabrika ses sistemi.** Bu motor ses üretmez. Fabrika kökünde `py fabrika.py ses kurzgesagt <hikâye>`: `ses-kutusu/`'nda tek ses dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir. Sonuç `voice/satir/L01.wav` …; her dosyanın süresini ölç.
+2. **Ses: yalnız AI Fabrika ses sistemi.** Bu motor ses üretmez. Fabrika kökünde `py fabrika.py ses kurzgesagt <hikâye>`: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir. Sonuç `voice/satir/L01.wav` …; her dosyanın süresini ölç.
 3. **`story.js`.** `LINES` içine her satırın başladığı saniyeyi, `SHOTS` içine planları yaz. Zamanları kayıt sürelerinden hesapla: plan, satırından yaklaşık 0,4 sn önce başlar; ana sayı çıktıktan sonra yaklaşık 1,6 sn ekranda kalır.
 4. **Sahneler, birer birer.** Her sahne kendi dosyasında. Önce birini bitir; ötekiler için model o olsun.
 5. **Kareler.** `--stills` ile her vuruşun hemen sonrasına ve her planın ilk ve son karesine bak. Tam boy kareler `out/stills/` içinde; onlara bak, küçük kontak sayfasına değil.

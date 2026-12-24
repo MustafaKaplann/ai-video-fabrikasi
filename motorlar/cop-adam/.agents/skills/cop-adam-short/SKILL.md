@@ -62,7 +62,7 @@ Kullanıcı bir konu verdiğinde bu skill ile **45–65 saniyelik (veya istenen 
 
 ### 2. Ses → Altyazı (yalnız AI Fabrika ses sistemi)
 
-> **Kural:** Bu motor ses üretmez. Ses yalnız fabrikadan gelir: fabrika kökünde `py fabrika.py ses cop-adam <proje-slug>`. `ses-kutusu/` klasöründe tek ses dosyası varsa o kullanılır, boşsa ses Gemini ile üretilir (ayrıntı: fabrikanın `rehber/ses.md`). Ses hazır olmadan SFX/BGM, sahne kodu veya render adımına geçme.
+> **Kural:** Bu motor ses üretmez. Ses yalnız fabrikadan gelir: fabrika kökünde `py fabrika.py ses cop-adam <proje-slug>`. `ses-kutusu/` klasöründe tek ses ya da video dosyası varsa o kullanılır, boşsa ses Gemini ile üretilir (ayrıntı: fabrikanın `rehber/ses.md`). Ses hazır olmadan SFX/BGM, sahne kodu veya render adımına geçme.
 
 1. `script.txt` düz metindir: köşeli parantezli etiket, sahne notu ya da yönerge yazma; ne yazıyorsa o seslendirilir.
 2. Fabrika sesi `scripts/ses-hizala.mjs` ile projeye bağlar: ses temizlenir (`assets/voice.mp3`; sessizlik tıraşı ve hız değişimi YOK), kelime zamanları yerel `faster-whisper` ile ölçülüp senaryo kelimelerine hizalanır → `captions.json` + `captions.js`. "Hizalama: x/y" oranı %70 altındaysa ses metinden farklıdır: kullanıcıya söyle.

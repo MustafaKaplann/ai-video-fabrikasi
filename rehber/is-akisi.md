@@ -1,11 +1,14 @@
 # İş akışı: istekten teslime
 
 ## 0. İsteği netleştir
-Konu, stil, süre, dil, hesap. Ses: `ses-kutusu/`'nda tek ses dosyası varsa o, yoksa Gemini (sorma). Kadraj: para,
+Konu, stil, süre, dil, hesap. Ses: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o, yoksa Gemini (sorma). Kadraj: para,
 kurzgesagt ya da siluet seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
 mesajda sor. Konu serbest bırakıldıysa kendin seç ve nedenini bir cümleyle söyle.
 
+**Konu yok ama kutuda kayıt var:** konu sorma, [kayittan-video.md](kayittan-video.md)'yi izle.
+
 ## 1. Metin
+- **Kutudaki kaydın sesi kullanılacaksa metin kayıttan gelir:** yeni metin yazma, kaydı yazıya dök ([ses.md](ses.md) → "Kaynak seçimi").
 - Motorun `SKILL.md` ve `STIL_KITABI.md`'sindeki metin kurallarını uygula (kelime sayısı, cümle uzunluğu, kanca).
 - Türkçe anlatım yaklaşık 2,3–2,6 kelime/sn. 30 sn için ~70 kelime.
 - Bilgi videosunda her olguyu kaynaktan doğrula. Kaynaklar çelişiyorsa metne kesin sayı koyma ya da "araştırmacılara göre"

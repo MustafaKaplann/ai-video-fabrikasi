@@ -4,8 +4,15 @@
 `py fabrika.py ses <stil> <ad> --ses <ayar>` önce `ses-kutusu/` klasörüne bakar:
 - **Tek ses dosyası var** (wav, mp3, m4a, aac, ogg, flac, opus): video o sesle yapılır. Dosya hikâyenin `voice/kaynak/`
   klasörüne taşınır, kutu boşalır. Hızı ve boşlukları değiştirilmez. Dil İngilizceyse `--dil en`.
+- **Tek video dosyası var** (mp4, mov, mkv, webm, avi…): videonun sesi ayrılır (`voice/kaynak/<ad>_ses.wav`) ve aynı kurallarla
+  kullanılır; görüntüsü kullanılmaz. Videoda ses yoksa araç durur, kullanıcıya söyle. Videodaki müzik ve efektler konuşmayla
+  birlikte gelir, ayrılmaz; duyuluyorsa kullanıcıya söyle. `--dosya video.mp4` de aynı şekilde çalışır.
+- **Kayıtta ne söylendiği bilinmiyorsa** önce yazıya dök; metin sesle kelimesi kelimesine aynı olmalı (kayıt Google'a gider):
+  `py fabrika.py izle "ses-kutusu/<ad>" --soru "Konuşmayı kelimesi kelimesine yaz. Özetleme, düzeltme, yorum ekleme; yalnız söylenen metni ver."`
+  Çıkan metni motorun metin dosyasına (aşağıdaki tabloda "Girdi") yaz, özel adları ve sayıları kullanıcıya kontrol ettir,
+  sonra `py fabrika.py ses` çalıştır. Anahtar yoksa metni kullanıcıdan iste.
 - **Kutu boş:** ses Gemini ile üretilir (`--ses` ayarıyla).
-- **Birden fazla ses dosyası:** araç durur; kullanıcıya hangisini kullanacağını sor, sonra `--dosya "ses-kutusu/<ad>"`.
+- **Birden fazla ses/video dosyası:** araç durur; kullanıcıya hangisini kullanacağını sor, sonra `--dosya "ses-kutusu/<ad>"`.
 - Kutuda dosya olsa da Gemini istenirse: `--gemini`. Kutu dışındaki bir dosya için: `--dosya yol.wav`.
 - Satır motorlarında (para, kurzgesagt, siluet) tek ses dosyası `voice/satirlar.json`'daki satırlara Whisper kelime
   saatleriyle otomatik bölünür (`voice/satir/<id>.wav`). Bunun için önce satirlar.json, sesle **aynı metinle** yazılmalı;
@@ -67,8 +74,8 @@ sabit özellikler üsluba değil ses seçimine aittir.
 ## Bilinen sorunlar
 - **Fazladan konuşma:** Araç, süre kelime sayısına göre uzunsa `UYARI` basar. Yumurtada ilk kelimenin süresine bak
   (`kelime_saat.py` 1,5 sn'den uzun kelimeyi uyarır). Şüphede `py fabrika.py izle` ile dinlet.
-- **Kota (429):** Ücretsiz katmanda istekleri **aynı anda gönderme**; 30 paralel istekte 27'si reddedildi. Araç dakikalık
-  sınırda bekleyip tekrar dener, günlük sınırda durur. Kota dolduysa kullanıcıya söyle, ses üretmeyi bekletebilir ya da
+- **Kota (429):** Ücretsiz katmanda istekleri **aynı anda gönderme**; 30 paralel istekte 27'si reddedildi. Araç sınıra
+  takılan anahtardan sıradaki anahtara geçer; hepsi dakikalık sınırdaysa bekleyip tekrar dener, hepsinin günlük kotası dolduysa durur. Kota dolduysa kullanıcıya söyle, ses üretmeyi bekletebilir ya da
   ücretli plana geçebilir.
 - **Denendi (2026-12-22), kullanıcının kaptan sesinin ilk 25,6 sn'siyle (ElevenLabs, hız değiştirilmeden kısaltıldı):**
   yumurta (62/62 kelime hizalandı, süre aynı), cop-adam (62/62 hizalama, uçtan uca taslak video, -14,1 LUFS; Gemini izledi:

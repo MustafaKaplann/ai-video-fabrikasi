@@ -42,7 +42,7 @@ Remotion, React, Blender ya da yapay zekâ video üreticisi yok. Sadece Claude (
 
 ## Hızlı kullanım
 
-1. Ses. Bu motor ses üretmez; ses yalnız AI Fabrika'nın ses sisteminden gelir. Fabrika kökünde `py fabrika.py ses yumurta <ad>`: `ses-kutusu/`'nda tek ses dosyası varsa o kullanılır (hızı değişmez), boşsa ses Gemini ile üretilir. Komut `voice/voice.wav`, `voice/words.json` ve `voice/env.json` dosyalarını yazar. Örnek hikâyenin bu dosyaları hazır; örneği denemek için 2. adıma geçebilirsiniz.
+1. Ses. Bu motor ses üretmez; ses yalnız AI Fabrika'nın ses sisteminden gelir. Fabrika kökünde `py fabrika.py ses yumurta <ad>`: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o kullanılır (hızı değişmez), boşsa ses Gemini ile üretilir. Komut `voice/voice.wav`, `voice/words.json` ve `voice/env.json` dosyalarını yazar. Örnek hikâyenin bu dosyaları hazır; örneği denemek için 2. adıma geçebilirsiniz.
 2. Karakterlere ve ifadelerine tek sayfada bakın, sonra seçilen saniyelerden bir kontrol kolajı alın (yarım çözünürlük):
    ```bash
    cd engine && node faces.mjs is-odasi --zoom

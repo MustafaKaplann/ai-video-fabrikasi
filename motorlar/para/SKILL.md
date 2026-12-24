@@ -74,7 +74,7 @@ başlamadan önce onu baştan sona oku.
    - ışık tek ve sıcak mı?
    Sonra `STIL_KITABI.md` sonundaki listeyi uygula.
 8. **Ses: yalnız AI Fabrika ses sistemi.** Bu motor ses üretmez. Fabrika kökünde `py fabrika.py ses para <hikâye>`:
-   `ses-kutusu/`'nda tek ses dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir. Her satır `voice/satir/<id>.wav` dosyası olur.
+   `ses-kutusu/`'nda tek ses ya da video dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir. Her satır `voice/satir/<id>.wav` dosyası olur.
    - `story.js` içinde `LINES` dizisine her satırın başladığı saniyeyi yaz: `[['L01a', 0.30], ['L01b', 2.45], …]`.
    - Planların süresini gerçek sese göre kaydır.
    - Klonlanmış ya da başkasına ait bir ses kullanma.

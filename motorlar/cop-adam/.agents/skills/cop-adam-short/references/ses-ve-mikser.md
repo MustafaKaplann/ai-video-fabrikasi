@@ -1,7 +1,7 @@
 # Ses Bağlama, SFX/BGM ve -14 LUFS Mastering
 
 ## 1–2. Ses (yalnız AI Fabrika ses sistemi)
-Bu motor ses üretmez. Ses fabrikadan gelir: `py fabrika.py ses cop-adam <slug>` (`ses-kutusu/`'nda tek ses dosyası varsa o, yoksa Gemini). Fabrika sesi şu betikle projeye bağlar:
+Bu motor ses üretmez. Ses fabrikadan gelir: `py fabrika.py ses cop-adam <slug>` (`ses-kutusu/`'nda tek ses ya da video dosyası varsa o, yoksa Gemini). Fabrika sesi şu betikle projeye bağlar:
 ```bash
 node .agents/skills/cop-adam-short/scripts/ses-hizala.mjs \
   --project projects/<slug> \

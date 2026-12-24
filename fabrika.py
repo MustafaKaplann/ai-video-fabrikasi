@@ -5,10 +5,11 @@
 #   py fabrika.py yeni   <stil> <ad> [--tarz roblox] [--sure 60]
 #   py fabrika.py ses    <stil> <ad> --ses tr-erkek [--uslup "..."] [--kim anlatici=tr-erkek,sen=tr-kadin]
 #   py fabrika.py ses    <stil> <ad> --dosya kendi_sesim.wav      (Gemini yerine hazır ses; hızı değiştirilmez)
-#     --dosya verilmezse ses-kutusu/'na bakılır: tek ses dosyası varsa o kullanılır, boşsa Gemini.
+#     --dosya verilmezse ses-kutusu/'na bakılır: tek ses dosyası varsa o, tek video varsa videonun sesi kullanılır; boşsa Gemini.
 #   py fabrika.py render <stil> <ad> [--taslak] [--hesap deneme]   taslak -> taslaklar/<hesap>/, final -> ciktilar/<hesap>/
 #   py fabrika.py kur                              ilk kurulum: motor paketleri (npm) ve Python paketleri
-#   py fabrika.py anahtar [--yapistir]             Gemini API anahtarını kaydeder (gizli sorar; --yapistir: standart girdiden)
+#   py fabrika.py anahtar [--yapistir]             Gemini API anahtarı ekler (gizli sorar; --yapistir: standart girdiden)
+#     Birden fazla anahtar eklenebilir; biri biterse ya da hata verirse sıradakine geçilir. --liste: durumları, --sil N: N. anahtarı siler
 #   py fabrika.py kontrol                          araçları, paketleri ve Gemini anahtarını denetler
 #   py fabrika.py olc    <video.mp4>               ses yüksekliğini yerelde ölçer (ffmpeg, CPU)
 #   py fabrika.py izle   <video.mp4> [--soru "..."]  taslağı Gemini API'ye izletir (video Google'a gider)
@@ -39,6 +40,7 @@ STILLER = {
 COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih']
 SES_KUTUSU = KOK / 'ses-kutusu'
 SES_UZANTI = {'.wav', '.mp3', '.m4a', '.aac', '.ogg', '.flac', '.opus'}
+VIDEO_UZANTI = {'.mp4', '.mov', '.mkv', '.webm', '.avi', '.m4v', '.wmv', '.flv', '.mpg', '.mpeg', '.3gp', '.ts', '.mts'}   # yalnız sesi ayrılıp kullanılır
 sys.path.insert(0, str(ORTAK)); import anahtar as ANAHTAR
 from etiket import temizle as etiketsiz, kelimeler as etiketsiz_kelimeler
 
@@ -107,6 +109,21 @@ def k_yeni(a):
     print(f'Oluşturuldu: {d}\nSıradaki: {m / "SKILL.md"} kurallarına göre metni ve story.js dosyasını yaz.')
 
 
+def ses_var_mi(f):
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a', '-show_entries', 'stream=index', '-of', 'csv=p=0', str(f)],
+                       capture_output=True, text=True)
+    return r.returncode == 0 and bool(r.stdout.strip())
+
+
+def videodan_ses(src, d):
+    # Videonun ses kanalını olduğu gibi (hız ve düzey değişmeden) wav'a ayırır; görüntü kullanılmaz.
+    if not ses_var_mi(src): sys.exit(f'Bu videoda ses yok (ya da dosya bozuk): {src}')
+    wav = d / 'voice' / 'kaynak' / f'{src.stem}_ses.wav'; wav.parent.mkdir(parents=True, exist_ok=True)
+    calistir(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:a:0', '-vn', wav], KOK)
+    print(f'Videonun sesi ayrıldı: {wav}')
+    return wav
+
+
 def k_ses(a):
     m, d = hikaye(a.stil, a.ad)
     if not d.exists(): sys.exit(f'Hikâye yok: {d}  (önce: py fabrika.py yeni {a.stil} {a.ad})')
@@ -114,14 +131,15 @@ def k_ses(a):
     ek = ['--ses', a.ses] + (['--uslup', a.uslup] if a.uslup else [])
     tur = STILLER[a.stil]['tur']
     if not a.dosya and not a.gemini:
-        kutu = sorted(f for f in SES_KUTUSU.glob('*') if f.is_file() and f.suffix.lower() in SES_UZANTI)
+        kutu = sorted(f for f in SES_KUTUSU.glob('*') if f.is_file() and f.suffix.lower() in SES_UZANTI | VIDEO_UZANTI)
         if len(kutu) > 1:
-            sys.exit('ses-kutusu\'nda birden fazla ses dosyası var: ' + ', '.join(f.name for f in kutu) +
+            sys.exit('ses-kutusu\'nda birden fazla ses/video dosyası var: ' + ', '.join(f.name for f in kutu) +
                      '\nKullanıcıya hangisini kullanacağını sor, sonra: --dosya "ses-kutusu/<ad>"')
         if kutu:
+            if not ses_var_mi(kutu[0]): sys.exit(f'ses-kutusu\'ndaki dosyada ses yok (ya da dosya bozuk): {kutu[0].name}\nKullanıcıya söyle; dosya kutuda bırakıldı. Gemini istenirse: --gemini')
             hedef = d / 'voice' / 'kaynak'; hedef.mkdir(parents=True, exist_ok=True)
             yeni = hedef / kutu[0].name; shutil.move(str(kutu[0]), yeni)
-            print(f'ses-kutusu\'ndaki ses kullanılıyor: {kutu[0].name} (taşındı: {yeni})')
+            print(f'ses-kutusu\'ndaki dosya kullanılıyor: {kutu[0].name} (taşındı: {yeni})')
             a.dosya = str(yeni)
         else:
             print('ses-kutusu boş: ses Gemini ile üretilecek.')
@@ -154,6 +172,7 @@ def temiz_metin(d):
 def hazir_ses(a, m, d, tur):
     src = Path(a.dosya).resolve()
     if not src.exists(): sys.exit(f'Ses dosyası yok: {src}')
+    if src.suffix.lower() in VIDEO_UZANTI: src = videodan_ses(src, d)
     dil = {'tr': 'turkish', 'en': 'english'}[a.dil]
     if tur == 'kelime':
         v = d / 'voice'; v.mkdir(exist_ok=True)
@@ -207,7 +226,7 @@ def k_kontrol(a):
     krom = [os.environ.get('CHROME_PATH', ''), 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
     yaz(any(c and Path(c).exists() for c in krom), 'Google Chrome', 'yumurta, para, kurzgesagt, siluet render için' if any(c and Path(c).exists() for c in krom) else 'kur ya da yolunu CHROME_PATH ile ver')
     yaz(shutil.which('uvx') is not None, 'uv (uvx)', 'yalnız cop-adam altyazı hizalaması için' if shutil.which('uvx') else 'yalnız cop-adam için: https://docs.astral.sh/uv/')
-    yaz(bool(ANAHTAR.oku()), 'Gemini API anahtarı', 'var (değer yazdırılmaz)' if ANAHTAR.oku() else f'yok: {ANAHTAR.ALMA} adresinden al, sonra: py fabrika.py anahtar')
+    yaz(bool(ANAHTAR.oku()), 'Gemini API anahtarı', f'{len(ANAHTAR.hepsi())} adet (değer yazdırılmaz)' if ANAHTAR.oku() else f'yok: {ANAHTAR.ALMA} adresinden al, sonra: py fabrika.py anahtar')
     print('Hazır.' if not sorun else f'{sorun} eksik var.')
 
 
@@ -233,18 +252,33 @@ def k_kare(a):
         calistir(['ffmpeg', '-v', 'error', '-y', '-ss', f'{max(t, 0):.3f}', '-i', v, '-frames:v', '1', f], KOK); print(f)
 
 
+def anahtar_ekle(k):
+    ok, neden = ANAHTAR.dene(k)
+    if not ok: print(f'Anahtar denenemedi: {neden}. Kaydedilmedi.'); return False
+    once = len(ANAHTAR._env_dosyasi()); no = ANAHTAR.kaydet(k); toplam = len(ANAHTAR._env_dosyasi())
+    print(f'Bu anahtar zaten kayıtlı ({no}. anahtar).' if toplam == once else
+          f'Anahtar çalışıyor ve {no}. sıraya kaydedildi: {ANAHTAR.ENV} (yalnız bu bilgisayarda; .gitignore dışarıda tutar).')
+    return True
+
+
 def k_anahtar(a):
     import getpass
+    if a.liste:
+        l = ANAHTAR.hepsi()
+        for no, k in enumerate(l, 1):
+            ok, neden = ANAHTAR.dene(k); print(f'{no}. anahtar: ' + ('geçerli' if ok else neden))
+        return print('Kayıtlı anahtar yok.' if not l else 'Sıra bu; biri biterse ya da hata verirse sıradaki kullanılır. (Kalan kota buradan görülmez.)')
+    if a.sil is not None:
+        if not ANAHTAR.sil(a.sil): sys.exit(f'.env dosyasında {a.sil}. anahtar yok.')
+        return print(f'{a.sil}. anahtar silindi; kalanlar yeniden numaralandı.')
     if a.yapistir or not sys.stdin.isatty():
         k = sys.stdin.readline().strip()
-    else:
-        print(f'Gemini API anahtarı yoksa ücretsiz al: {ANAHTAR.ALMA}')
-        k = getpass.getpass('Anahtarı yapıştır (ekranda görünmez) ve Enter: ').strip()
-    if not k: sys.exit('Anahtar girilmedi.')
-    ok, neden = ANAHTAR.dene(k)
-    if not ok: sys.exit(f'Anahtar denenemedi: {neden}. Kaydedilmedi.')
-    ANAHTAR.kaydet(k)
-    print(f'Anahtar çalışıyor ve kaydedildi: {ANAHTAR.ENV} (yalnız bu bilgisayarda; .gitignore dışarıda tutar).')
+        if not k: sys.exit('Anahtar girilmedi.')
+        if not anahtar_ekle(k): sys.exit(1)
+        return
+    print(f'Gemini API anahtarı yoksa ücretsiz al: {ANAHTAR.ALMA}')
+    print(f'Kayıtlı anahtar: {len(ANAHTAR._env_dosyasi())}. Yeni anahtar listeye eklenir, eskisini silmez.')
+    while k := getpass.getpass('Anahtarı yapıştır (ekranda görünmez) ve Enter; bitirmek için boş Enter: ').strip(): anahtar_ekle(k)
 
 
 def k_kur(a):
@@ -352,7 +386,7 @@ def main():
     s.set_defaults(f=k_ses)
     alt.add_parser('kontrol').set_defaults(f=k_kontrol)
     alt.add_parser('kur').set_defaults(f=k_kur)
-    an = alt.add_parser('anahtar'); an.add_argument('--yapistir', action='store_true', help='anahtarı standart girdiden oku (ajan için)'); an.set_defaults(f=k_anahtar)
+    an = alt.add_parser('anahtar'); an.add_argument('--yapistir', action='store_true', help='anahtarı standart girdiden oku (ajan için)'); an.add_argument('--liste', action='store_true', help='kayıtlı anahtarların sırası ve durumu (değer gösterilmez)'); an.add_argument('--sil', type=int, metavar='N', help='N. anahtarı sil'); an.set_defaults(f=k_anahtar)
     o = alt.add_parser('olc'); o.add_argument('video'); o.set_defaults(f=k_olc)
     i = alt.add_parser('izle'); i.add_argument('video'); i.add_argument('--soru'); i.set_defaults(f=k_izle)
     kr = alt.add_parser('kare'); kr.add_argument('video'); kr.add_argument('an', type=float); kr.add_argument('--cevre', type=float, default=0); kr.set_defaults(f=k_kare)

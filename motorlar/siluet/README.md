@@ -58,7 +58,7 @@ node render.mjs uykusuz --name=uykusuz_v1
 
 Taslak için `--scale=0.5` kullanın. Bir parçayı render etmek için `--from=10 --to=20` ekleyin.
 
-Kendi hikâyeniz için `stories/uykusuz/` klasörünü kopyalayın. Ses AI Fabrika'dan gelir: fabrika kökünde `py fabrika.py ses siluet <hikâye>` satırları `voice/satir/L01.wav …` olarak yazar (`ses-kutusu/`'nda tek ses dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir). Sonra kimin konuştuğunu `voice/satirlar.json` dosyasına, satırların başlama saniyelerini `story.js` içindeki `LINES` dizisine yazın.
+Kendi hikâyeniz için `stories/uykusuz/` klasörünü kopyalayın. Ses AI Fabrika'dan gelir: fabrika kökünde `py fabrika.py ses siluet <hikâye>` satırları `voice/satir/L01.wav …` olarak yazar (`ses-kutusu/`'nda tek ses ya da video dosyası varsa o satırlara bölünür (hızı değişmez), boşsa her satır Gemini ile üretilir). Sonra kimin konuştuğunu `voice/satirlar.json` dosyasına, satırların başlama saniyelerini `story.js` içindeki `LINES` dizisine yazın.
 
 ## Ölçülmüş stil
 

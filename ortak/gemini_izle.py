@@ -22,15 +22,22 @@ VARSAYILAN = ('Bu kısa bir sosyal medya videosunun taslağı. Videoyu izle ve s
 class Yogun(Exception): pass
 
 
+class AnahtarSorunu(Exception): pass   # bu anahtarla olmuyor, sıradakine geç
+
+
+def hata(e):
+    govde = e.read().decode('utf-8', 'replace'); t = A.hata_turu(e.code, govde)
+    if t == 'istek': sys.exit(f'Gemini hatası HTTP {e.code}: {govde[:300]}')
+    return AnahtarSorunu(f'{A.NEDEN[t]} (HTTP {e.code})')
+
+
 def istek(url, veri=None, baslik=None, yontem='POST'):
     r = urllib.request.Request(url, data=veri, headers=baslik or {}, method=yontem)
     try:
         return json.load(urllib.request.urlopen(r, timeout=600))
     except urllib.error.HTTPError as e:
-        govde = e.read().decode('utf-8', 'replace')[:300]
         if e.code in (500, 503): raise Yogun(str(e.code))
-        if e.code == 429: sys.exit('Gemini kotası doldu (429). Bir süre sonra tekrar dene.')
-        sys.exit(f'Gemini hatası HTTP {e.code}: {govde}')
+        raise hata(e)
 
 
 def yukle(k, yol, mime):
@@ -40,7 +47,7 @@ def yukle(k, yol, mime):
         headers={'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start', 'X-Goog-Upload-Header-Content-Length': str(boyut),
                  'X-Goog-Upload-Header-Content-Type': mime, 'Content-Type': 'application/json'})
     try: url = urllib.request.urlopen(bas, timeout=120).headers['X-Goog-Upload-URL']
-    except urllib.error.HTTPError as e: sys.exit(f'Yükleme başlatılamadı: HTTP {e.code}')
+    except urllib.error.HTTPError as e: raise hata(e)
     y = urllib.request.urlopen(urllib.request.Request(url, data=yol.read_bytes(), method='POST',
         headers={'X-Goog-Upload-Command': 'upload, finalize', 'X-Goog-Upload-Offset': '0', 'Content-Length': str(boyut)}), timeout=600)
     f = json.load(y)['file']
@@ -50,26 +57,33 @@ def yukle(k, yol, mime):
     return {'file_data': {'mime_type': mime, 'file_uri': f['uri']}}
 
 
+def sor(k, yol, mime, soru, modeller):
+    # Yüklenen dosya yalnız yükleyen anahtarın projesinde görünür; bu yüzden her anahtar videoyu kendisi gönderir.
+    parca = ({'inline_data': {'mime_type': mime, 'data': base64.b64encode(yol.read_bytes()).decode()}}
+             if yol.stat().st_size < 18 * 1024 * 1024 else yukle(k, yol, mime))
+    govde = {'contents': [{'role': 'user', 'parts': [parca, {'text': soru}]}]}
+    for model in modeller:
+        for deneme in range(2):
+            print(f'{yol.name} Gemini\'ye gönderiliyor ({model})...', flush=True)
+            try:
+                return istek(f'{API}/v1beta/models/{model}:generateContent?key={k}', json.dumps(govde).encode(), {'Content-Type': 'application/json'})
+            except Yogun as e:
+                print(f'  {model} yoğun (HTTP {e}); ' + ('10 sn sonra tekrar.' if deneme == 0 else 'sıradaki model.'), flush=True)
+                if deneme == 0: time.sleep(10)
+    raise AnahtarSorunu('modeller şu an yoğun')
+
+
 def main():
     p = argparse.ArgumentParser(); p.add_argument('video'); p.add_argument('--soru'); p.add_argument('--model', help='verilmezse sırayla: ' + ', '.join(MODELLER))
     a = p.parse_args()
     yol = Path(a.video).resolve()
     if not yol.exists(): sys.exit(f'Video yok: {yol}')
-    k = A.gerekli(); mime = mimetypes.guess_type(yol.name)[0] or 'video/mp4'
-    parca = ({'inline_data': {'mime_type': mime, 'data': base64.b64encode(yol.read_bytes()).decode()}}
-             if yol.stat().st_size < 18 * 1024 * 1024 else yukle(k, yol, mime))
-    govde = {'contents': [{'role': 'user', 'parts': [parca, {'text': a.soru or VARSAYILAN}]}]}
+    mime = mimetypes.guess_type(yol.name)[0] or 'video/mp4'
     cevap = None
-    for model in ([a.model] if a.model else MODELLER):
-        for deneme in range(2):
-            print(f'{yol.name} Gemini\'ye gönderiliyor ({model})...', flush=True)
-            try:
-                cevap = istek(f'{API}/v1beta/models/{model}:generateContent?key={k}', json.dumps(govde).encode(), {'Content-Type': 'application/json'}); break
-            except Yogun as e:
-                print(f'  {model} yoğun (HTTP {e}); ' + ('10 sn sonra tekrar.' if deneme == 0 else 'sıradaki model.'), flush=True)
-                if deneme == 0: time.sleep(10)
-        if cevap: break
-    if not cevap: sys.exit('Gemini modelleri şu an yoğun; birkaç dakika sonra tekrar dene.')
+    for no, k in A.kalanlar():
+        try: cevap = sor(k, yol, mime, a.soru or VARSAYILAN, [a.model] if a.model else MODELLER); break
+        except AnahtarSorunu as e: print(f'Gemini anahtarı {no}: {e}.', flush=True)
+    if not cevap: sys.exit('Hiçbir Gemini anahtarıyla cevap alınamadı (nedenler yukarıda). Bir süre sonra tekrar dene.')
     metin = ''.join(pp.get('text', '') for c in cevap.get('candidates', []) for pp in c.get('content', {}).get('parts', []))
     if not metin: sys.exit('Gemini boş cevap döndü: ' + json.dumps(cevap)[:300])
     print(metin.strip())

@@ -13,6 +13,7 @@ py fabrika.py kare <video.mp4> 3.2 --cevre 0.15      # bulguyu doğrula: o an ve
 Videoyu kare kare ayırarak inceleme; Gemini'ye izlet. Video kullanıcının Gemini API anahtarıyla Google'a gönderilir;
 bunu kullanıcıya ilk kullanımda söyle. Araç `gemini-flash-latest` ile başlar, yoğunsa (HTTP 503) bekleyip
 `gemini-3.8-flash`, sonra `gemini-2.5-flash` dener; yoğun saatlerde birkaç dakika sürebilir.
+Birden fazla anahtar kayıtlıysa hata veren anahtardan sıradakine kendisi geçer; video o anahtarla yeniden gönderilir.
 
 **Bulgu iddiadır.** Gemini "0:12'de yazı kesik" dediyse kullanıcıya hemen aktarma: `kare` ile o kareye kendin bak.
 Doğrulayamadığını "model böyle dedi, karede göremedim" diye ayrı yaz.

@@ -30,7 +30,7 @@ Ajan otomatik olarak:
 5. Kareleri kontrol edip `1080×1920 @ 30fps`, `-14.0 LUFS` final MP4'ü çıkarır.
 
 ### 2. Ses
-Bu motor ses üretmez. Ses AI Fabrika'nın ses sisteminden gelir: fabrikanın `ses-kutusu/` klasöründe tek ses dosyası varsa o kullanılır, boşsa ses Gemini ile üretilir. Fabrika kökünde:
+Bu motor ses üretmez. Ses AI Fabrika'nın ses sisteminden gelir: fabrikanın `ses-kutusu/` klasöründe tek ses ya da video dosyası varsa o kullanılır, boşsa ses Gemini ile üretilir. Fabrika kökünde:
 ```bash
 py fabrika.py ses cop-adam benim-videom
 ```

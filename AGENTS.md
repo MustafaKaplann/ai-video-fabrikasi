@@ -7,7 +7,7 @@ Burası kısa sosyal medya videosu (Reels, Shorts, TikTok, YouTube) üreten bir 
 ## Gerekenler
 
 - **Gemini API anahtarı (zorunlu, ücretsiz):** sesler Gemini ile üretilir, taslaklar Gemini'ye izletilir. Anahtar
-  https://aistudio.google.com/apikey adresinden alınır. Kendi ses dosyasını `ses-kutusu/`'na koyan biri anahtarsız da
+  https://aistudio.google.com/apikey adresinden alınır. Kendi ses ya da video dosyasını `ses-kutusu/`'na koyan biri anahtarsız da
   video yapabilir, ama taslak izletme yine anahtar ister.
 - Node.js 18+, Python 3.10+, ffmpeg, Google Chrome; yalnız çöp adam için `uv` (https://docs.astral.sh/uv/).
 - İlk kurulum: `py fabrika.py kur` (motor paketleri ve Python paketleri). macOS/Linux'ta `py` yerine `python3`.
@@ -21,7 +21,26 @@ Burası kısa sosyal medya videosu (Reels, Shorts, TikTok, YouTube) üreten bir 
    bu sohbetin kaydında kaldı; istersen AI Studio'dan yenisini alıp eskisini silebilirsin."
    Kaydetmek için anahtarı komut satırına argüman olarak yazma; standart girdiden ver:
    `py fabrika.py anahtar --yapistir` komutunu çalıştır ve anahtarı girdisine gönder (örn. `echo <anahtar> | py fabrika.py anahtar --yapistir`).
+
+**Birden fazla anahtar:** Aynı komut her çalıştığında anahtarı listeye ekler. Araç sırayla kullanır: günlük kotası dolan,
+geçersiz olan ya da hata veren anahtardan sıradakine kendisi geçer ve bunu yazar. `py fabrika.py anahtar --liste` sırayı ve
+durumu gösterir, `--sil N` birini siler. Kota anahtara değil **Google projesine** bağlıdır: aynı projenin iki anahtarı aynı
+kotayı paylaşır. Google'ın API koşulları kota sınırını dolanmayı yasaklar; ek kota için ücretli planı öner.
+
 Anahtarı hiçbir zaman ekrana yazdırma, başka dosyaya kopyalama, kullanıcıya geri okuma.
+
+## Kullanıcı sorarsa (kısa cevaplar)
+
+- **"Kendi sesimi kullanabilir miyim?"** Evet. Ses dosyasını ya da içinde konuşma olan bir videoyu `ses-kutusu/` klasörüne
+  koyması yeter. Videonun yalnız sesi alınır, görüntüsü kullanılmaz; ses hızlandırılmaz. Videodaki müzik ve efektler
+  konuşmadan ayrılmaz, birlikte gelir.
+- **"Viral bir videodan video yapabilir misin?"** Evet, konu vermesine gerek yok; dosyayı `ses-kutusu/`'na koyması yeter. İki yol:
+  sesini aynen kullanıp animasyonla canlandırmak ya da videoyu inceleyip benzer, özgün, komik bir senaryo yazmak.
+- **"Kutuda dosya varken Gemini sesi olur mu?"** Olur: `py fabrika.py ses ... --gemini` kutuyu yok sayar.
+- **"Birden fazla Gemini anahtarı koyabilir miyim?"** Evet. `Anahtar Gir.cmd` (ya da `py fabrika.py anahtar`) her girilen
+  anahtarı listeye ekler. Biri biterse ya da hata verirse araç sıradakine kendisi geçer.
+- **"İkinci anahtar kotamı artırır mı?"** Aynı Google projesindense hayır, kota projeye bağlıdır.
+- **"Anahtarlarım nerede duruyor?"** Yalnız bu bilgisayardaki `.env` dosyasında; depoya girmez.
 
 ## Fabrikayı güncelle
 Kullanıcı **"fabrikayı güncelle"** (ya da "fabrika güncel mi", "yeni sürüm var mı") derse: `py fabrika.py guncelle`
@@ -53,7 +72,7 @@ Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çeli�
 py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih --sure 55
 #   para, kurzgesagt, siluet: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
 #   -> metni ve hikâye/sahne kodunu motorun SKILL.md'sine göre yaz (olguları kaynaktan doğrula)
-py fabrika.py ses    <stil> <ad> --ses tr-erkek  # ses-kutusu/'nda tek ses dosyası varsa o kullanılır, boşsa Gemini
+py fabrika.py ses    <stil> <ad> --ses tr-erkek  # ses-kutusu/'nda tek ses ya da video dosyası varsa o kullanılır, boşsa Gemini
 py fabrika.py render <stil> <ad> --taslak        # yarım boy, hızlı -> taslaklar/<hesap>/<stil>-<ad>.mp4
 py fabrika.py izle   taslaklar/deneme/<stil>-<ad>.mp4   # Gemini taslağı izler
 py fabrika.py olc    taslaklar/deneme/<stil>-<ad>.mp4   # ses yüksekliği, yerelde
@@ -63,6 +82,7 @@ py fabrika.py render <stil> <ad> --hesap <hesap>  # final -> ciktilar/<hesap>/<s
 
 Ayrıntı: [rehber/is-akisi.md](rehber/is-akisi.md) · Ses: [rehber/ses.md](rehber/ses.md) ·
 Kontrol: [rehber/kontrol.md](rehber/kontrol.md) · Tuzaklar: [rehber/tuzaklar.md](rehber/tuzaklar.md) ·
+Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-video.md) ·
 Çöp adama yeni tarz: [rehber/yeni-tarz.md](rehber/yeni-tarz.md)
 
 ## Fabrikanın kuralları (değiştirme, esnetme)
@@ -74,10 +94,14 @@ Kontrol: [rehber/kontrol.md](rehber/kontrol.md) · Tuzaklar: [rehber/tuzaklar.md
   **Her videonun tek kopyası olur:** `render` videoyu motor klasöründen taşır, motorun `out/` klasöründe ya da çöp
   adamın `projects/` klasöründe video bırakma, elle kopyalama. Aynı videodan iki dosya olmaz (yer kaplar). Aynı hesap için ikinci klasör
   açma. Hesap belli değilse `deneme` kullan. Motorların `stories/`, `projects/` klasörleri yalnız üretim alanıdır.
-- **Ses Gemini ile üretilir, ses-kutusu istisnası.** `ses-kutusu/` klasöründe **tek** ses dosyası varsa video o sesle yapılır
+- **Ses Gemini ile üretilir, ses-kutusu istisnası.** `ses-kutusu/` klasöründe **tek** ses ya da video dosyası varsa (videonun yalnız sesi ayrılır) video o sesle yapılır
   (`fabrika.py ses` onu kendisi alır, hikâyenin `voice/kaynak/`'ına taşır). Kutu boşsa ses Gemini ile üretilir. Birden fazla
-  ses dosyası varsa hangisi olduğunu kullanıcıya sor. Kullanıcının sesi hızlandırılmaz, yavaşlatılmaz; video sesin gerçek
+  dosya varsa hangisi olduğunu kullanıcıya sor. Metni olmayan kayıtta önce konuşmayı yazıya dök: [rehber/ses.md](rehber/ses.md).
+  Kullanıcının sesi hızlandırılmaz, yavaşlatılmaz; video sesin gerçek
   süresine göre kurulur.
+- **Konu verilmediyse kayda bak.** Kutuda ses ya da (viral) video varsa konu sorma: kaydı incele, konuyu ondan çıkar. Ya sesi
+  aynen canlandırırsın ya da videodan esinlenip benzer, özgün, komik bir senaryo yazarsın:
+  [rehber/kayittan-video.md](rehber/kayittan-video.md).
 - **Ses canlı olur: mimik etiketleri ve üslup zorunlu.** Gemini'ye seslendirme metni verirken metnin içine ses etiketleri
   koy (`<short pause>`, `<breath>`, `<sigh>`, `<whispering>`, `<gasp>`, `<laugh>`…) ve kısa bir `--uslup` (ya da satır
   başına `"uslup"`) ver. Etiketsiz, üslupsuz düz okuma kabul edilmez. Ayrıntı ve etiket listesi: [rehber/ses.md](rehber/ses.md).

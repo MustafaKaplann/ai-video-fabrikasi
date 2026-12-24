@@ -27,7 +27,7 @@ py fabrika.py kontrol    # her şey "tamam" mı?
 
 🔑 **Gemini API anahtarı zorunlu ve ücretsiz:** [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
 Sesler Gemini ile üretilir, taslaklar Gemini'ye izletilir. Windows'ta `Anahtar Gir.cmd` dosyasına çift tıklamak da olur.
-Anahtar yalnız senin bilgisayarındaki `.env` dosyasında durur, depoya girmez. Ücretsiz kota dolunca araç 429 hatasıyla durur.
+Anahtar yalnız senin bilgisayarındaki `.env` dosyasında durur, depoya girmez. Birden fazla anahtar ekleyebilirsin (komutu tekrar çalıştır); biri biterse ya da hata verirse araç sıradakine geçer. Kota Google projesine bağlıdır, aynı projenin anahtarları aynı kotayı paylaşır. Bütün anahtarlar bitince araç durur.
 
 ## 💬 Kullanım
 
@@ -37,9 +37,12 @@ Klasörü ajanında aç (Antigravity, Claude Code, Codex…) ve ne istediğini s
 >
 > *"Yumurta stiliyle Pisa Kulesi hakkında 30 saniyelik bir Shorts yap."*
 
+> *"Kutuya viral bir video koydum, sesini çöp adamlarla canlandır."* ya da *"...buna benzer komik bir senaryo yaz."*
+
 Ajan [`AGENTS.md`](AGENTS.md)'deki rehberi izler: senaryo → ses → taslak → Gemini incelemesi → düzeltme → final.
 
-- 🎙️ **Kendi sesin:** ses dosyanı `ses-kutusu/` klasörüne koy; video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
+- 🎙️ **Kendi sesin:** ses dosyanı ya da bir videoyu `ses-kutusu/` klasörüne koy (videonun yalnız sesi alınır); video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
+- 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu `ses-kutusu/`'na koy; ajan inceler, sesini canlandırır ya da benzer, özgün bir senaryo yazar.
 - 📁 **Taslaklar** `taslaklar/<hesap>/`, **final videolar** `ciktilar/<hesap>/` klasörüne gider; her videonun tek kopyası olur.
 
 <details>
