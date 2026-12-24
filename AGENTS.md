@@ -35,7 +35,7 @@ Anahtarı hiçbir zaman ekrana yazdırma, başka dosyaya kopyalama, kullanıcıy
   klasörüne koyması ve konuyu söylemesi yeter. Videonun yalnız sesi alınır, görüntüsü kullanılmaz; ses hızlandırılmaz. Videodaki müzik ve efektler
   konuşmadan ayrılmaz, birlikte gelir.
 - **"Viral bir videodan video yapabilir misin?"** Evet, konu vermesine gerek yok; dosyayı `ses-kutusu/viral/`
-  klasörüne koyması yeter. Sesini aynen kullanıp canlandırırsın; "benzerini yap" derse videoyu inceleyip özgün, komik bir senaryo yazarsın.
+  klasörüne koyması yeter. Klipte ne oluyorsa onu, kendi sesiyle canlandırırsın (küfür varsa ses kalır, yalnız altyazı yıldızlanır); hikâyeyi değiştirmezsin. "Benzerini yap" derse videoyu inceleyip özgün, komik bir senaryo yazarsın.
 - **"Sesi hangi klasöre koyayım?"** Kendi seslendirmesi `kendi-sesim/` (konu sorulur), viral kayıt `viral/` (konu sorulmaz).
 - **"Kutuda dosya varken Gemini sesi olur mu?"** Olur: `py fabrika.py ses ... --gemini` kutuyu yok sayar.
 - **"Birden fazla Gemini anahtarı koyabilir miyim?"** Evet. `Anahtar Gir.cmd` (ya da `py fabrika.py anahtar`) her girilen
@@ -103,8 +103,9 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
   süresine göre kurulur.
 - **Kaydın klasörü işi belirler.** İşe başlarken `py fabrika.py kutu` çalıştır:
   - `ses-kutusu/kendi-sesim/`: kullanıcının kendi sesi. Söylemediyse **konuyu sor**, sonra videoyu o sesle yap.
-  - `ses-kutusu/viral/`: viral video ya da sesi. **Konu sorma**: kaydı incele, konuyu ondan çıkar, sesini canlandır; "benzerini yap"
-    denirse özgün, komik bir senaryo yaz: [rehber/kayittan-video.md](rehber/kayittan-video.md).
+  - `ses-kutusu/viral/`: viral video ya da sesi. **Konu sorma**: kaydı incele, konuyu ondan çıkar, sesini canlandır.
+    **Senaryoyu değiştirme:** olaylar, sıra ve son klipteki gibi kalır; kendi hikâyeni, tabelanı, ters köşeni ekleme. Sesi kesme,
+    küfrü bipleme; küfrü yalnız altyazıda yıldızla (`O*****`). Yalnız "benzerini yap" denirse özgün, komik bir senaryo yaz: [rehber/kayittan-video.md](rehber/kayittan-video.md).
 - **Ses canlı olur: mimik etiketleri ve üslup zorunlu.** Gemini'ye seslendirme metni verirken metnin içine ses etiketleri
   koy (`<short pause>`, `<breath>`, `<sigh>`, `<whispering>`, `<gasp>`, `<laugh>`…) ve kısa bir `--uslup` (ya da satır
   başına `"uslup"`) ver. Etiketsiz, üslupsuz düz okuma kabul edilmez. Ayrıntı ve etiket listesi: [rehber/ses.md](rehber/ses.md).
@@ -120,6 +121,8 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
 
 ## Yasaklar (her motor için)
 
+- **İzinsiz indirme yok.** `kur` ile kurulanı ve bilgisayarda hazır olanı kullan. Yeni model, araç ya da paket gerekiyorsa önce
+  adını, boyutunu ve nedenini kullanıcıya söyle, izin al. Alt ajan çalıştırırsan ona da bunu yaz.
 - Gerçek bir kişinin sesini klonlama; gerçek kişilerin yüzünü, kulüp/marka logolarını kullanma.
 - Belli bir oyunun, kanalın ya da filmin görünümünü birebir kopyalama; türden esinlenen özgün görünüm kur.
 - Uydurma olgu yazma. Bilgi videolarında her olguyu güvenilir kaynaktan doğrula, kaynakları hikâyenin `SCRIPT.md`'sine yaz.

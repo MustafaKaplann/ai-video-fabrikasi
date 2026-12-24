@@ -5,7 +5,7 @@ Dosyayı hangi klasöre koyduğun, videonun nasıl yapılacağını belirler:
 | Klasör | Ne koyulur | Ajan ne yapar |
 |---|---|---|
 | `kendi-sesim/` | Kendi seslendirmen | **Konuyu sorar**, videoyu o sesle yapar |
-| `viral/` | Viral bir video ya da sesi | **Konu sormaz**; kaydı inceler, konuyu ondan çıkarır ve sesini canlandırır ("benzerini yap" dersen yeni, komik bir senaryo yazar) |
+| `viral/` | Viral bir video ya da sesi | **Konu sormaz**; kaydı inceler, klipte ne oluyorsa onu kendi sesiyle canlandırır, hikâyeyi değiştirmez ("benzerini yap" dersen yeni, komik bir senaryo yazar) |
 
 - **İki klasör de boşsa** ses Gemini ile üretilir.
 - **Birden fazla dosya varsa** ajan hangisini kullanacağını sorar.

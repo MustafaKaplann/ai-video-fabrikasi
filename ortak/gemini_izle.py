@@ -34,10 +34,12 @@ def hata(e):
 def istek(url, veri=None, baslik=None, yontem='POST'):
     r = urllib.request.Request(url, data=veri, headers=baslik or {}, method=yontem)
     try:
-        return json.load(urllib.request.urlopen(r, timeout=600))
+        return json.load(urllib.request.urlopen(r, timeout=300))
     except urllib.error.HTTPError as e:
-        if e.code in (500, 503): raise Yogun(str(e.code))
+        if e.code in (500, 503): raise Yogun(f'yoğun (HTTP {e.code})')
         raise hata(e)
+    except OSError as e:   # zaman aşımı, kopan bağlantı: aynı modeli bekletme, sıradakine geç
+        raise Yogun('5 dakikada cevap vermedi' if 'timed out' in str(e) else f'bağlantı koptu ({e})')
 
 
 def yukle(k, yol, mime):
@@ -68,9 +70,11 @@ def sor(k, yol, mime, soru, modeller):
             try:
                 return istek(f'{API}/v1beta/models/{model}:generateContent?key={k}', json.dumps(govde).encode(), {'Content-Type': 'application/json'})
             except Yogun as e:
-                print(f'  {model} yoğun (HTTP {e}); ' + ('10 sn sonra tekrar.' if deneme == 0 else 'sıradaki model.'), flush=True)
-                if deneme == 0: time.sleep(10)
-    raise AnahtarSorunu('modeller şu an yoğun')
+                tekrar = deneme == 0 and 'HTTP' in str(e)
+                print(f'  {model} {e}; ' + ('10 sn sonra tekrar.' if tekrar else 'sıradaki model.'), flush=True)
+                if not tekrar: break
+                time.sleep(10)
+    raise AnahtarSorunu('modeller şu an cevap vermiyor')
 
 
 def main():

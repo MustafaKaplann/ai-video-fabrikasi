@@ -42,7 +42,7 @@ Klasörü ajanında aç (Antigravity, Claude Code, Codex…) ve ne istediğini s
 Ajan [`AGENTS.md`](AGENTS.md)'deki rehberi izler: senaryo → ses → taslak → Gemini incelemesi → düzeltme → final.
 
 - 🎙️ **Kendi sesin:** ses dosyanı ya da bir videoyu `ses-kutusu/kendi-sesim/` klasörüne koy (videonun yalnız sesi alınır); ajan konuyu sorar, video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
-- 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu ya da sesini `ses-kutusu/viral/` klasörüne koy; ajan inceler, konuyu kendisi çıkarıp sesini canlandırır. İstersen benzer, özgün bir senaryo yazar.
+- 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu ya da sesini `ses-kutusu/viral/` klasörüne koy; ajan inceler, klipte ne oluyorsa onu kendi sesiyle canlandırır; hikâyeyi değiştirmez; küfür varsa ses kalır, yalnız altyazı yıldızlanır. İstersen benzer, özgün bir senaryo yazar.
 - 📁 **Taslaklar** `taslaklar/<hesap>/`, **final videolar** `ciktilar/<hesap>/` klasörüne gider; her videonun tek kopyası olur.
 
 <details>

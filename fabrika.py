@@ -42,7 +42,7 @@ COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih']
 SES_KUTUSU = KOK / 'ses-kutusu'
 KUTULAR = {   # dosyanın durduğu klasör işin türünü belirler
     'kendi-sesim': 'Kullanıcının kendi sesi: KONUYU SOR, sonra videoyu bu sesle yap (rehber/ses.md).',
-    'viral': 'Viral kayıt: KONU SORMA; kaydı incele, konuyu ondan çıkar, sesini canlandır (rehber/kayittan-video.md).',
+    'viral': 'Viral kayıt: KONU SORMA; kaydı incele, klipte ne oluyorsa onu canlandır, senaryoyu değiştirme; küfür seste kalır, altyazıda yıldızlanır (rehber/kayittan-video.md).',
 }
 SES_UZANTI = {'.wav', '.mp3', '.m4a', '.aac', '.ogg', '.flac', '.opus'}
 VIDEO_UZANTI = {'.mp4', '.mov', '.mkv', '.webm', '.avi', '.m4v', '.wmv', '.flv', '.mpg', '.mpeg', '.3gp', '.ts', '.mts'}   # yalnız sesi ayrılıp kullanılır

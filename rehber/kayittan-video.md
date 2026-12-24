@@ -23,8 +23,13 @@ anlaşıldıysa baştan düzelir.
 ## A. Sesi canlandır
 1. Konuşmayı kelimesi kelimesine yazıya dök ([ses.md](ses.md) → "Kaynak seçimi") ve motorun metin dosyasına yaz. Söz ekleme, çıkarma.
 2. `py fabrika.py ses <stil> <ad>`: kayıt kutudan alınır, hızı değişmez.
-3. Sahneyi sese göre kur: her konuşana ayrı karakter, espri anına en güçlü görüntü, duraklamalara tepki (bakış, donma).
-   Ses ne diyorsa birebir çizmek zorunda değilsin; sözle zıt düşen görüntü çoğu zaman daha komiktir.
+3. **Senaryoyu değiştirme:** klipte kim, nerede, sırayla ne yapıyorsa onu canlandır; başı ve sonu da aynı kalsın. Yeni olay,
+   mekân, karakter, ters köşe ya da tabela ekleme. Yalnız ses varsa sahneyi sözlerin anlattığı olaydan kur.
+   Mizah çizgi karakterlerin mimiğinden ve oyunculuğundan gelsin.
+4. **Sesi olduğu gibi bırak:** kesme, bip koyma. **Küfür seste duyulur, yalnız yazıda sansürlenir:** altyazıda ilk harf kalır, gerisi yıldız (`O*****`).
+   Net duyulmayan sözü uydurma, altyazısız bırak.
+5. Karakterler isimsiz çizgi karakter olsun: gerçek kişinin yüzünü, kurum armasını ve adını çizme.
+- Hizalama "DUSUK" derse altyazı saatleri yanlıştır: kelime saatlerini ölçüp altyazı dosyasını elle düzelt.
 - Araç sesi kelimelere göre hizalar: içinde anlaşılır **konuşma** olmalı. Yalnız müzik, gülme ya da efekt varsa A olmaz;
   kullanıcıya söyle ve B ile devam et.
 
