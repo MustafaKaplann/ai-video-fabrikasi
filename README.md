@@ -37,12 +37,12 @@ Klasörü ajanında aç (Antigravity, Claude Code, Codex…) ve ne istediğini s
 >
 > *"Yumurta stiliyle Pisa Kulesi hakkında 30 saniyelik bir Shorts yap."*
 
-> *"Kutuya viral bir video koydum, sesini çöp adamlarla canlandır."* ya da *"...buna benzer komik bir senaryo yaz."*
+> *"Viral klasörüne bir video koydum, sesini çöp adamlarla canlandır."* ya da *"...buna benzer komik bir senaryo yaz."*
 
 Ajan [`AGENTS.md`](AGENTS.md)'deki rehberi izler: senaryo → ses → taslak → Gemini incelemesi → düzeltme → final.
 
-- 🎙️ **Kendi sesin:** ses dosyanı ya da bir videoyu `ses-kutusu/` klasörüne koy (videonun yalnız sesi alınır); video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
-- 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu `ses-kutusu/`'na koy; ajan inceler, sesini canlandırır ya da benzer, özgün bir senaryo yazar.
+- 🎙️ **Kendi sesin:** ses dosyanı ya da bir videoyu `ses-kutusu/kendi-sesim/` klasörüne koy (videonun yalnız sesi alınır); ajan konuyu sorar, video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
+- 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu ya da sesini `ses-kutusu/viral/` klasörüne koy; ajan inceler, konuyu kendisi çıkarıp sesini canlandırır. İstersen benzer, özgün bir senaryo yazar.
 - 📁 **Taslaklar** `taslaklar/<hesap>/`, **final videolar** `ciktilar/<hesap>/` klasörüne gider; her videonun tek kopyası olur.
 
 <details>
@@ -50,6 +50,7 @@ Ajan [`AGENTS.md`](AGENTS.md)'deki rehberi izler: senaryo → ses → taslak →
 
 ```bash
 py fabrika.py stiller                                   # motorlar ve tarzlar
+py fabrika.py kutu                                      # ses kutusunda ne var
 py fabrika.py sesler                                    # hazır sesler
 py fabrika.py yeni   kurzgesagt kara-delik --kadraj dikey
 py fabrika.py ses    kurzgesagt kara-delik --ses tr-kadin --uslup "merakli, akici"

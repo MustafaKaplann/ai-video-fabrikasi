@@ -1,19 +1,17 @@
 # Ses kutusu
 
-Bir videoyu kendi sesinle (ElevenLabs, kayıt vb.) yaptırmak istiyorsan ses dosyasını buraya koy.
-Video da koyabilirsin: yalnız sesi ayrılıp kullanılır, görüntüsü kullanılmaz.
+Dosyayı hangi klasöre koyduğun, videonun nasıl yapılacağını belirler:
 
-Konu yazmana gerek yok: ajan kaydı inceleyip konuyu kendisi çıkarır. Viral bir video koyduysan sesini canlandırmasını ya da
-benzer, komik bir senaryo yazmasını isteyebilirsin.
+| Klasör | Ne koyulur | Ajan ne yapar |
+|---|---|---|
+| `kendi-sesim/` | Kendi seslendirmen | **Konuyu sorar**, videoyu o sesle yapar |
+| `viral/` | Viral bir video ya da sesi | **Konu sormaz**; kaydı inceler, konuyu ondan çıkarır ve sesini canlandırır ("benzerini yap" dersen yeni, komik bir senaryo yazar) |
 
-- **Burada tek bir ses ya da video dosyası varsa** ajan videoyu o sesle üretir. Ses hızlandırılmaz, yavaşlatılmaz.
-- **Klasör boşsa** ses Gemini ile üretilir.
+- **İki klasör de boşsa** ses Gemini ile üretilir.
 - **Birden fazla dosya varsa** ajan hangisini kullanacağını sorar.
-
-Kullanılan dosya, hikâyenin `voice/kaynak/` klasörüne taşınır; kutu yeniden boşalır.
-- **Videoda ses yoksa** araç durur ve söyler.
-
-Videoda müzik ya da efekt varsa konuşmayla birlikte gelir; araç konuşmayı müzikten ayırmaz.
+- Videonun yalnız sesi alınır, görüntüsü kullanılmaz. Ses hızlandırılmaz, yavaşlatılmaz. Videoda ses yoksa araç durur ve söyler.
+- Videoda müzik ya da efekt varsa konuşmayla birlikte gelir; araç konuşmayı müzikten ayırmaz.
+- Kullanılan dosya, hikâyenin `voice/kaynak/` klasörüne taşınır; klasör yeniden boşalır.
 
 Ses biçimleri: wav, mp3, m4a, aac, ogg, flac, opus.
 Video biçimleri: mp4, mov, mkv, webm, avi, m4v, wmv, flv, mpg, mpeg, 3gp, ts, mts.

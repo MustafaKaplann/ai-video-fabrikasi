@@ -5,7 +5,8 @@
 #   py fabrika.py yeni   <stil> <ad> [--tarz roblox] [--sure 60]
 #   py fabrika.py ses    <stil> <ad> --ses tr-erkek [--uslup "..."] [--kim anlatici=tr-erkek,sen=tr-kadin]
 #   py fabrika.py ses    <stil> <ad> --dosya kendi_sesim.wav      (Gemini yerine hazır ses; hızı değiştirilmez)
-#     --dosya verilmezse ses-kutusu/'na bakılır: tek ses dosyası varsa o, tek video varsa videonun sesi kullanılır; boşsa Gemini.
+#     --dosya verilmezse ses-kutusu/kendi-sesim/ ve ses-kutusu/viral/ klasörlerine bakılır: tek ses ya da video varsa onun sesi kullanılır; boşsa Gemini.
+#   py fabrika.py kutu                             ses kutusunda ne var, ona göre ne yapılmalı (konu sorulur mu)
 #   py fabrika.py render <stil> <ad> [--taslak] [--hesap deneme]   taslak -> taslaklar/<hesap>/, final -> ciktilar/<hesap>/
 #   py fabrika.py kur                              ilk kurulum: motor paketleri (npm) ve Python paketleri
 #   py fabrika.py anahtar [--yapistir]             Gemini API anahtarı ekler (gizli sorar; --yapistir: standart girdiden)
@@ -39,6 +40,10 @@ STILLER = {
 }
 COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih']
 SES_KUTUSU = KOK / 'ses-kutusu'
+KUTULAR = {   # dosyanın durduğu klasör işin türünü belirler
+    'kendi-sesim': 'Kullanıcının kendi sesi: KONUYU SOR, sonra videoyu bu sesle yap (rehber/ses.md).',
+    'viral': 'Viral kayıt: KONU SORMA; kaydı incele, konuyu ondan çıkar, sesini canlandır (rehber/kayittan-video.md).',
+}
 SES_UZANTI = {'.wav', '.mp3', '.m4a', '.aac', '.ogg', '.flac', '.opus'}
 VIDEO_UZANTI = {'.mp4', '.mov', '.mkv', '.webm', '.avi', '.m4v', '.wmv', '.flv', '.mpg', '.mpeg', '.3gp', '.ts', '.mts'}   # yalnız sesi ayrılıp kullanılır
 sys.path.insert(0, str(ORTAK)); import anahtar as ANAHTAR
@@ -124,6 +129,19 @@ def videodan_ses(src, d):
     return wav
 
 
+def kutudakiler():
+    # (kutu adı, dosya) listesi. Klasöre konmayıp ses-kutusu/ köküne bırakılan dosya 'kendi-sesim' sayılır.
+    def tara(yer): return sorted(f for f in yer.glob('*') if f.is_file() and f.suffix.lower() in SES_UZANTI | VIDEO_UZANTI)
+    return [('kendi-sesim', f) for f in tara(SES_KUTUSU)] + [(ad, f) for ad in KUTULAR for f in tara(SES_KUTUSU / ad)]
+
+
+def k_kutu(a):
+    l = kutudakiler()
+    for ad, f in l: print(f'{f.relative_to(KOK).as_posix()}\n  -> {KUTULAR[ad]}' + ('' if ses_var_mi(f) else '\n  UYARI: dosyada ses yok ya da dosya bozuk.'))
+    if not l: print('Ses kutusu boş: konuyu kullanıcıdan al, ses Gemini ile üretilir.')
+    if len(l) > 1: print('Birden fazla dosya var: hangisinin kullanılacağını kullanıcıya sor, sonra ses komutuna --dosya "<yol>" ver.')
+
+
 def k_ses(a):
     m, d = hikaye(a.stil, a.ad)
     if not d.exists(): sys.exit(f'Hikâye yok: {d}  (önce: py fabrika.py yeni {a.stil} {a.ad})')
@@ -131,18 +149,19 @@ def k_ses(a):
     ek = ['--ses', a.ses] + (['--uslup', a.uslup] if a.uslup else [])
     tur = STILLER[a.stil]['tur']
     if not a.dosya and not a.gemini:
-        kutu = sorted(f for f in SES_KUTUSU.glob('*') if f.is_file() and f.suffix.lower() in SES_UZANTI | VIDEO_UZANTI)
+        kutu = kutudakiler()
         if len(kutu) > 1:
-            sys.exit('ses-kutusu\'nda birden fazla ses/video dosyası var: ' + ', '.join(f.name for f in kutu) +
-                     '\nKullanıcıya hangisini kullanacağını sor, sonra: --dosya "ses-kutusu/<ad>"')
-        if kutu:
-            if not ses_var_mi(kutu[0]): sys.exit(f'ses-kutusu\'ndaki dosyada ses yok (ya da dosya bozuk): {kutu[0].name}\nKullanıcıya söyle; dosya kutuda bırakıldı. Gemini istenirse: --gemini')
-            hedef = d / 'voice' / 'kaynak'; hedef.mkdir(parents=True, exist_ok=True)
-            yeni = hedef / kutu[0].name; shutil.move(str(kutu[0]), yeni)
-            print(f'ses-kutusu\'ndaki dosya kullanılıyor: {kutu[0].name} (taşındı: {yeni})')
-            a.dosya = str(yeni)
-        else:
-            print('ses-kutusu boş: ses Gemini ile üretilecek.')
+            sys.exit('ses-kutusu\'nda birden fazla ses/video dosyası var: ' + ', '.join(f.relative_to(KOK).as_posix() for _, f in kutu) +
+                     '\nKullanıcıya hangisini kullanacağını sor, sonra: --dosya "<yol>"')
+        if kutu: a.dosya = str(kutu[0][1])
+        else: print('ses-kutusu boş: ses Gemini ile üretilecek.')
+    if a.dosya and SES_KUTUSU in (src := Path(a.dosya).resolve()).parents and src.exists():
+        # Kutudan alınan dosya hikâyeye taşınır ki sonraki videoya karışmasın
+        if not ses_var_mi(src): sys.exit(f'ses-kutusu\'ndaki dosyada ses yok (ya da dosya bozuk): {src.name}\nKullanıcıya söyle; dosya kutuda bırakıldı. Gemini istenirse: --gemini')
+        hedef = d / 'voice' / 'kaynak'; hedef.mkdir(parents=True, exist_ok=True)
+        yeni = hedef / src.name; shutil.move(str(src), yeni)
+        print(f'ses-kutusu\'ndaki dosya kullanılıyor: {src.name} (taşındı: {yeni})')
+        a.dosya = str(yeni)
     if a.dosya: return hazir_ses(a, m, d, tur)
     if tur == 'satir':
         calistir(gs + [d / 'voice' / 'satirlar.json', d / 'voice' / 'satir', '--satirlar'] + ek + (['--kim', a.kim] if a.kim else []), KOK)
@@ -384,6 +403,7 @@ def main():
     s = alt.add_parser('ses'); s.add_argument('stil'); s.add_argument('ad'); s.add_argument('--ses', default='tr-erkek')
     s.add_argument('--uslup'); s.add_argument('--kim'); s.add_argument('--dosya'); s.add_argument('--gemini', action='store_true', help='ses-kutusu\'nu yok say'); s.add_argument('--dil', default='tr', choices=['tr', 'en'])
     s.set_defaults(f=k_ses)
+    alt.add_parser('kutu', help='ses kutusunda ne var, ne yapılmalı').set_defaults(f=k_kutu)
     alt.add_parser('kontrol').set_defaults(f=k_kontrol)
     alt.add_parser('kur').set_defaults(f=k_kur)
     an = alt.add_parser('anahtar'); an.add_argument('--yapistir', action='store_true', help='anahtarı standart girdiden oku (ajan için)'); an.add_argument('--liste', action='store_true', help='kayıtlı anahtarların sırası ve durumu (değer gösterilmez)'); an.add_argument('--sil', type=int, metavar='N', help='N. anahtarı sil'); an.set_defaults(f=k_anahtar)

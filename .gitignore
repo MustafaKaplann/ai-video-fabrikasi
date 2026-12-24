@@ -4,6 +4,10 @@
 ciktilar/
 ses-kutusu/*
 !ses-kutusu/BENI_OKU.md
+!ses-kutusu/kendi-sesim/
+!ses-kutusu/viral/
+ses-kutusu/*/*
+!ses-kutusu/*/BENI_OKU.md
 node_modules/
 __pycache__/
 *.pyc

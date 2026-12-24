@@ -1,18 +1,20 @@
 # Ses
 
 ## Kaynak seçimi
-`py fabrika.py ses <stil> <ad> --ses <ayar>` önce `ses-kutusu/` klasörüne bakar:
+`py fabrika.py ses <stil> <ad> --ses <ayar>` önce ses kutusunun iki klasörüne bakar: `ses-kutusu/kendi-sesim/`
+(kullanıcının kendi sesi; konu sorulur) ve `ses-kutusu/viral/` (viral kayıt; konu sorulmaz, [kayittan-video.md](kayittan-video.md)).
+Kutuda ne olduğunu `py fabrika.py kutu` gösterir. Ses iki klasörde de aynı kurallarla işlenir:
 - **Tek ses dosyası var** (wav, mp3, m4a, aac, ogg, flac, opus): video o sesle yapılır. Dosya hikâyenin `voice/kaynak/`
   klasörüne taşınır, kutu boşalır. Hızı ve boşlukları değiştirilmez. Dil İngilizceyse `--dil en`.
 - **Tek video dosyası var** (mp4, mov, mkv, webm, avi…): videonun sesi ayrılır (`voice/kaynak/<ad>_ses.wav`) ve aynı kurallarla
   kullanılır; görüntüsü kullanılmaz. Videoda ses yoksa araç durur, kullanıcıya söyle. Videodaki müzik ve efektler konuşmayla
   birlikte gelir, ayrılmaz; duyuluyorsa kullanıcıya söyle. `--dosya video.mp4` de aynı şekilde çalışır.
 - **Kayıtta ne söylendiği bilinmiyorsa** önce yazıya dök; metin sesle kelimesi kelimesine aynı olmalı (kayıt Google'a gider):
-  `py fabrika.py izle "ses-kutusu/<ad>" --soru "Konuşmayı kelimesi kelimesine yaz. Özetleme, düzeltme, yorum ekleme; yalnız söylenen metni ver."`
+  `py fabrika.py izle "ses-kutusu/<klasör>/<ad>" --soru "Konuşmayı kelimesi kelimesine yaz. Özetleme, düzeltme, yorum ekleme; yalnız söylenen metni ver."`
   Çıkan metni motorun metin dosyasına (aşağıdaki tabloda "Girdi") yaz, özel adları ve sayıları kullanıcıya kontrol ettir,
   sonra `py fabrika.py ses` çalıştır. Anahtar yoksa metni kullanıcıdan iste.
 - **Kutu boş:** ses Gemini ile üretilir (`--ses` ayarıyla).
-- **Birden fazla ses/video dosyası:** araç durur; kullanıcıya hangisini kullanacağını sor, sonra `--dosya "ses-kutusu/<ad>"`.
+- **Birden fazla ses/video dosyası:** araç durur; kullanıcıya hangisini kullanacağını sor, sonra `--dosya "ses-kutusu/<klasör>/<ad>"`.
 - Kutuda dosya olsa da Gemini istenirse: `--gemini`. Kutu dışındaki bir dosya için: `--dosya yol.wav`.
 - Satır motorlarında (para, kurzgesagt, siluet) tek ses dosyası `voice/satirlar.json`'daki satırlara Whisper kelime
   saatleriyle otomatik bölünür (`voice/satir/<id>.wav`). Bunun için önce satirlar.json, sesle **aynı metinle** yazılmalı;

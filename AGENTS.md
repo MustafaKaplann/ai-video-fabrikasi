@@ -31,11 +31,12 @@ Anahtarı hiçbir zaman ekrana yazdırma, başka dosyaya kopyalama, kullanıcıy
 
 ## Kullanıcı sorarsa (kısa cevaplar)
 
-- **"Kendi sesimi kullanabilir miyim?"** Evet. Ses dosyasını ya da içinde konuşma olan bir videoyu `ses-kutusu/` klasörüne
-  koyması yeter. Videonun yalnız sesi alınır, görüntüsü kullanılmaz; ses hızlandırılmaz. Videodaki müzik ve efektler
+- **"Kendi sesimi kullanabilir miyim?"** Evet. Ses dosyasını ya da içinde konuşma olan bir videoyu `ses-kutusu/kendi-sesim/`
+  klasörüne koyması ve konuyu söylemesi yeter. Videonun yalnız sesi alınır, görüntüsü kullanılmaz; ses hızlandırılmaz. Videodaki müzik ve efektler
   konuşmadan ayrılmaz, birlikte gelir.
-- **"Viral bir videodan video yapabilir misin?"** Evet, konu vermesine gerek yok; dosyayı `ses-kutusu/`'na koyması yeter. İki yol:
-  sesini aynen kullanıp animasyonla canlandırmak ya da videoyu inceleyip benzer, özgün, komik bir senaryo yazmak.
+- **"Viral bir videodan video yapabilir misin?"** Evet, konu vermesine gerek yok; dosyayı `ses-kutusu/viral/`
+  klasörüne koyması yeter. Sesini aynen kullanıp canlandırırsın; "benzerini yap" derse videoyu inceleyip özgün, komik bir senaryo yazarsın.
+- **"Sesi hangi klasöre koyayım?"** Kendi seslendirmesi `kendi-sesim/` (konu sorulur), viral kayıt `viral/` (konu sorulmaz).
 - **"Kutuda dosya varken Gemini sesi olur mu?"** Olur: `py fabrika.py ses ... --gemini` kutuyu yok sayar.
 - **"Birden fazla Gemini anahtarı koyabilir miyim?"** Evet. `Anahtar Gir.cmd` (ya da `py fabrika.py anahtar`) her girilen
   anahtarı listeye ekler. Biri biterse ya da hata verirse araç sıradakine kendisi geçer.
@@ -69,6 +70,7 @@ Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çeli�
 ## Bir video, baştan sona
 
 ```bash
+py fabrika.py kutu                               # ÖNCE: kutuda kayıt var mı, konu sorulacak mı
 py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih --sure 55
 #   para, kurzgesagt, siluet: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
 #   -> metni ve hikâye/sahne kodunu motorun SKILL.md'sine göre yaz (olguları kaynaktan doğrula)
@@ -99,9 +101,10 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
   dosya varsa hangisi olduğunu kullanıcıya sor. Metni olmayan kayıtta önce konuşmayı yazıya dök: [rehber/ses.md](rehber/ses.md).
   Kullanıcının sesi hızlandırılmaz, yavaşlatılmaz; video sesin gerçek
   süresine göre kurulur.
-- **Konu verilmediyse kayda bak.** Kutuda ses ya da (viral) video varsa konu sorma: kaydı incele, konuyu ondan çıkar. Ya sesi
-  aynen canlandırırsın ya da videodan esinlenip benzer, özgün, komik bir senaryo yazarsın:
-  [rehber/kayittan-video.md](rehber/kayittan-video.md).
+- **Kaydın klasörü işi belirler.** İşe başlarken `py fabrika.py kutu` çalıştır:
+  - `ses-kutusu/kendi-sesim/`: kullanıcının kendi sesi. Söylemediyse **konuyu sor**, sonra videoyu o sesle yap.
+  - `ses-kutusu/viral/`: viral video ya da sesi. **Konu sorma**: kaydı incele, konuyu ondan çıkar, sesini canlandır; "benzerini yap"
+    denirse özgün, komik bir senaryo yaz: [rehber/kayittan-video.md](rehber/kayittan-video.md).
 - **Ses canlı olur: mimik etiketleri ve üslup zorunlu.** Gemini'ye seslendirme metni verirken metnin içine ses etiketleri
   koy (`<short pause>`, `<breath>`, `<sigh>`, `<whispering>`, `<gasp>`, `<laugh>`…) ve kısa bir `--uslup` (ya da satır
   başına `"uslup"`) ver. Etiketsiz, üslupsuz düz okuma kabul edilmez. Ayrıntı ve etiket listesi: [rehber/ses.md](rehber/ses.md).

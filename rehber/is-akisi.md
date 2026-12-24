@@ -5,7 +5,10 @@ Konu, stil, süre, dil, hesap. Ses: `ses-kutusu/`'nda tek ses ya da video dosyas
 kurzgesagt ya da siluet seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
 mesajda sor. Konu serbest bırakıldıysa kendin seç ve nedenini bir cümleyle söyle.
 
-**Konu yok ama kutuda kayıt var:** konu sorma, [kayittan-video.md](kayittan-video.md)'yi izle.
+**Önce `py fabrika.py kutu`.** Kaydın klasörü ne yapılacağını söyler:
+- `ses-kutusu/kendi-sesim/`: konu söylenmediyse **sor**; ses bu kayıttır.
+- `ses-kutusu/viral/`: konu **sorma**, [kayittan-video.md](kayittan-video.md)'yi izle.
+- İkisi de boş: konu kullanıcıdan, ses Gemini'den.
 
 ## 1. Metin
 - **Kutudaki kaydın sesi kullanılacaksa metin kayıttan gelir:** yeni metin yazma, kaydı yazıya dök ([ses.md](ses.md) → "Kaynak seçimi").
