@@ -1,13 +1,13 @@
 ---
 name: cop-adam-short
 description: >-
-  Secilebilir tarzlarla (cop-adam / Rick's Clips, roblox, minecraft veya tarih / el cizimi tarihi hikaye) YouTube Shorts videolarini video ureten yapay zeka
+  Secilebilir tarzlarla (cop-adam / Rick's Clips, roblox, minecraft, tarih / el cizimi tarihi hikaye veya gizemli-kasaba / el kamerali gizem komedisi) YouTube Shorts videolarini video ureten yapay zeka
   kullanmadan, tamamen kodla (HyperFrames + Three.js 3B / 2.5B El Cizimi Motoru + prosedurel SFX/BGM; ses AI Fabrika ses sisteminden gelir)
   bastan sona uretir. Kullanici bir konu verdiginde, "cop adam short yap", "ricks clips tarzi video uret",
-  "roblox tarzi short yap", "minecraft tarzi short yap", "tarihi hikaye short yap" veya "yeni short bolumu hazirla" dediginde kullan.
+  "roblox tarzi short yap", "minecraft tarzi short yap", "tarihi hikaye short yap", "gizemli kasaba tarzi short yap" veya "yeni short bolumu hazirla" dediginde kullan.
 ---
 
-# Çok-Tarzlı Short Üretim Skilli (`cop-adam` | `roblox` | `minecraft` | `tarih`)
+# Çok-Tarzlı Short Üretim Skilli (`cop-adam` | `roblox` | `minecraft` | `tarih` | `gizemli-kasaba`)
 
 Kullanıcı bir konu verdiğinde bu skill ile **45–65 saniyelik (veya istenen sürede), 1080×1920 @ 30 fps** YouTube Shorts videosunu sıfır ücretli araçla, seçilen tarzın birebir görsel kalitesinde üretirsin.
 
@@ -19,6 +19,7 @@ Kullanıcı bir konu verdiğinde bu skill ile **45–65 saniyelik (veya istenen 
 | `roblox` | Roblox Hikâye Short: Kontursuz parlak plastik yuvarlatılmış blok karakter (`RobloxRig`), güneşli mavi bulutlu gökyüzü, pastel dükkan/sütunlu meydan, kafa üstü 3B sayaç/rozetler | Altın sarısı `#FFE81A`, `84px`, `Y=%67.2`, tek kelimelik vurucu tempo, deterministik pop-in yay, hızlı sert kesmeler (`fadeIn: 0`) | `roblox.js`, `roblox-props.js` |
 | `minecraft` | Minecraft Voxel Short: Sıfır bulanıklıklı 16×16 `NearestFilter` piksel blok dünyası, keskin 90° bloklar, 3B kabartmalı voksel karakterler (`MinecraftRig`, `VillagerRig`, `IronGolemRig`) ve 3B piksel eşyalar, sıcak güneşli shader-mod ışık + kare güneş | Beyaz `#FFFFFF`, `80px`, `Y=%69.0`, 1–2 vurucu kelime, deterministik pop-in yay, sert hızlı kesmeler (`fadeIn: 0`) | `minecraft.js`, `minecraft-textures.js`, `minecraft-props.js` |
 | `tarih` | El Çizimi 2.5B Tarihi Hikâye: Kalın koyu kahve mürekkep konturlu (`#1c1411`), 2 ton cel-shaded saf beyaz yuvarlak kafalı tombul tarihi karakterler (`drawTarihCharacter`), dönem kostümleri/başlıkları (kavuk, börk, taç, miğfer), 3/4 açılı masalar, konuşma balonları, üstten tarihi harita, 2.5B paralaks kamera | BÜYÜK HARF beyaz `#FFFFFF` (vurgularda kırmızı `#EE2D24`), `54px`, `Y=%68.5`, kademeli kelime-kelime açılan 2–4 kelimelik satırlar (`progressive: true`) | `tarih.js`, `tarih-props.js` |
+| `gizemli-kasaba` | El Kameralı 2B Gizem Komedisi: iri gözlü, ince koyu konturlu, düz renkli karakterler (Tuna, Pervin Hala; `yeniKisi` ile başkaları), sulu boya dokulu sisli orman, gece gölü, ahşap kulübe, REC çerçevesi | Krem `#FFF6DF` (vurguda `#F4C23C`), `62px`, `Y=%81.5`, kademeli 2–4 kelime; sert kesme ve bant paraziti, espride sessizlik. Hızlı kurgu kuralı (madde 4) bu tarzda geçmez | `gizemli-kasaba.js`, `gizemli-kasaba-props.js` |
 
 > **Kesin Kalite Kuralları (Zorunlu Kapılar):**
 > 1. **Video üreten yapay zeka veya ücretli API KULLANMA.** Tüm görseller `engine/` altındaki Three.js 3B motorlarıyla kodlanır.
@@ -41,6 +42,7 @@ Kullanıcı bir konu verdiğinde bu skill ile **45–65 saniyelik (veya istenen 
 | [references/roblox-motor-api.md](./references/roblox-motor-api.md) | `roblox` tarzında `RobloxRig`, kafa üstü sayaç/rozet, Roblox kasabası ve prop kodlarken |
 | [references/minecraft-motor-api.md](./references/minecraft-motor-api.md) | `minecraft` tarzında `MinecraftRig`, `VillagerRig`, `IronGolemRig`, 16×16 `VoxelWorld` ve 3B piksel eşya kodlarken |
 | [references/tarih-motor-api.md](./references/tarih-motor-api.md) | `tarih` tarzında el çizimi 2.5B cel-shaded karakterler, dönem mekânları, konuşma balonları ve üstten tarihi harita kodlarken |
+| [references/gizemli-kasaba-motor-api.md](./references/gizemli-kasaba-motor-api.md) | `gizemli-kasaba` tarzında el kameralı gizem komedisi: Tuna, Pervin Hala, orman, göl, kulübe, kuyu ve parazit geçişleri kodlarken |
 | [references/ses-ve-mikser.md](./references/ses-ve-mikser.md) | Hazır sesi projeye bağlama, SFX/BGM sentezleme ve -14 LUFS mastering için |
 
 ---

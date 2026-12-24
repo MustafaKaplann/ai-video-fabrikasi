@@ -10,7 +10,7 @@
 
 Çöp adamın iç tarzları (`py fabrika.py yeni cop-adam <ad> --tarz <tarz>`):
 `cop-adam` (varsayılan), `roblox` (bloklu plastik karakterler, tek kelimelik sarı altyazı), `minecraft` (voksel dünya),
-`tarih` (el çizimi 2B, kademeli açılan altyazı). Aynı hikâyeyi başka tarza taşımak: yeni proje aç, ses ve altyazı
+`tarih` (el çizimi 2B, kademeli açılan altyazı), `gizemli-kasaba` (el kameralı 2B gizem komedisi; Tuna ve Pervin Hala). Aynı hikâyeyi başka tarza taşımak: yeni proje aç, ses ve altyazı
 dosyalarını kopyala, `scene.js`'i hedef tarzın API'siyle yeniden yaz.
 
 ## Kadraj

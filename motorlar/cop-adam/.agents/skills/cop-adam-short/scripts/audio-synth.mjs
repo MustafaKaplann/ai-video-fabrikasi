@@ -911,7 +911,91 @@ const SFX_RECIPES = {
     }
     return spatializeStereo(out, { width: 0.36, hpCutoff: 150 });
   },
+
+  // --- GIZEMLI KASABA EFEKTLERI ---
+  // Bant paraziti: plan gecisi ve kapanis
+  parazit(dur = 0.4) {
+    const rng = mulberry32(211);
+    const out = new Float32Array(Math.floor(SR * dur));
+    let lp = 0;
+    for (let i = 0; i < out.length; i++) {
+      const n = rng() * 2 - 1;
+      lp += 0.55 * (n - lp);
+      const gate = Math.floor(i / 900) % 7 === 3 ? 0.45 : 1;
+      out[i] = lp * gate * Math.min(1, i / 160) * Math.min(1, (out.length - i) / 240) * 0.42;
+    }
+    return spatializeStereo(out, { width: 0.3, hpCutoff: 500 });
+  },
+  // Kisa gizem vurgusu: alcak iki notali gerilim akoru
+  gizem_vurgu(dur = 1.4) {
+    const out = new Float32Array(Math.floor(SR * dur));
+    for (let i = 0; i < out.length; i++) {
+      const t = i / SR;
+      let s = 0;
+      for (const [f, g] of [[146.8, 0.5], [207.7, 0.36], [293.7, 0.22], [440, 0.1]]) s += Math.sin(2 * Math.PI * f * t + Math.sin(2 * Math.PI * 5.2 * t) * 0.25) * g;
+      out[i] = Math.tanh(s * 1.3) * Math.min(1, t / 0.012) * Math.exp(-t * 2.6) * 0.7;
+    }
+    return spatializeStereo(out, { width: 0.4, hpCutoff: 70 });
+  },
+  damla(dur = 0.6) {
+    const out = new Float32Array(Math.floor(SR * dur));
+    for (let i = 0; i < out.length; i++) {
+      const t = i / SR;
+      let s = 0;
+      for (const [d0, g] of [[0, 1], [0.16, 0.4], [0.31, 0.2]]) { const q = t - d0; if (q > 0) s += Math.sin(2 * Math.PI * (620 + 900 * q) * q) * Math.exp(-q * 22) * g; }
+      out[i] = s * 0.6;
+    }
+    return spatializeStereo(out, { width: 0.45, hpCutoff: 200 });
+  },
+  // Gece/orman yatagi: ruzgar ve seyrek cirkir bocegi
+  amb_orman(dur = 8) {
+    const rng = mulberry32(223);
+    const out = new Float32Array(Math.floor(SR * dur));
+    let a = 0, b = 0;
+    for (let i = 0; i < out.length; i++) {
+      const t = i / SR;
+      a += 0.05 * (rng() * 2 - 1 - a); b += 0.02 * (a - b);
+      const cir = t % 1.9 < 0.42 ? Math.sin(2 * Math.PI * 4200 * t) * Math.max(0, Math.sin(2 * Math.PI * 17 * t)) * 0.03 : 0;
+      out[i] = (b * 2.2 * (0.7 + 0.3 * Math.sin(t * 0.8)) + cir) * Math.min(1, t / 0.4) * Math.min(1, (dur - t) / 0.4);
+    }
+    return spatializeStereo(out, { width: 0.6, hpCutoff: 90 });
+  },
 };
+
+/**
+ * Gizemli Kasaba muzigi: seyrek can sesi motif + alcak surekli ton. Ruh halleri:
+ * gizem (varsayilan), gerilim (alcak, sik nabiz), komik (pizzicato), sus (sessizlik: espri ani).
+ */
+function synthKasabaBgm(durationSec, sections) {
+  const n = Math.floor(SR * durationSec);
+  const left = new Float32Array(n), right = new Float32Array(n);
+  const moodAt = (t) => sections.find((s) => t >= s.start && t < s.end)?.mood || 'gizem';
+  const nota = (t0, f, u, g, pan, sonum, can) => {
+    const a = Math.floor(t0 * SR);
+    for (let i = 0; i < u * SR && a + i < n; i++) {
+      const t = i / SR;
+      const s = (Math.sin(2 * Math.PI * f * t) + (can ? 0.45 * Math.sin(2 * Math.PI * 2.76 * f * t) * Math.exp(-t * 5) : 0.35 * Math.sin(2 * Math.PI * 2 * f * t))) * Math.min(1, t / 0.004) * Math.exp(-t * sonum) * g;
+      left[a + i] += s * (1 - pan); right[a + i] += s * pan;
+    }
+  };
+  const motif = [293.7, 349.2, 880, 415.3, 349.2, 293.7, 277.2, 329.6], komik = [196, 246.9, 293.7, 246.9, 174.6, 220, 261.6, 220];
+  for (let k = 0; k * 0.42 < durationSec; k++) {
+    const t = k * 0.42, m = moodAt(t);
+    if (m === 'gizem') nota(t, motif[k % 8], 1.5, 0.2, k % 2 ? 0.6 : 0.4, 3.2, true);
+    if (m === 'komik') { nota(t, komik[k % 8], 0.3, 0.3, 0.5, 13, false); if (k % 2) nota(t + 0.21, komik[(k + 3) % 8] * 2, 0.2, 0.14, 0.6, 16, false); }
+    if (m === 'gerilim') { nota(t, 110, 0.4, 0.34, 0.5, 9, false); nota(t + 0.16, 110, 0.3, 0.2, 0.5, 11, false); if (k % 4 === 0) nota(t, 622.3, 1.6, 0.09, 0.62, 1.8, true); }
+  }
+  let g = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / SR, m = moodAt(t);
+    const f = Math.floor(t / 3.4) % 2 ? 103.8 : 110;
+    if (m !== 'komik') { const d = (Math.sin(2 * Math.PI * f * t) + 0.5 * Math.sin(2 * Math.PI * f * 1.5 * t)) * 0.085 * Math.min(1, (t % 3.4) / 0.4) * Math.min(1, (3.4 - (t % 3.4)) / 0.4); left[i] += d; right[i] += d; }
+    g += ((m === 'sus' ? 0 : 1) - g) * 0.0012; // ~20 ms: espride keskin susar
+    const son = Math.min(1, (durationSec - t) / 0.22);
+    left[i] *= g * son; right[i] *= g * son;
+  }
+  return { left: highpass(left, 52), right: highpass(right, 52) };
+}
 
 // --- COK RUH HALLI STEREO STORYTELLER BGM SENTEZLEYICI (v3) ---
 // Rick's Clips akustik imzasi:
@@ -920,6 +1004,7 @@ const SFX_RECIPES = {
 // 3) Firca shaker & rim-tick (4.5-15 kHz dogal tiz/air ritim sivamasi)
 // 4) Perde gecislerinde (mood degisiminde) otomatik nefes/swell vurusu!
 function synthBgm(durationSec, sections = [{ start: 0, end: 999, mood: 'curious' }], style = 'cop-adam') {
+  if (style === 'gizemli-kasaba') return synthKasabaBgm(durationSec, sections);
   const totalSamples = Math.floor(SR * durationSec);
   const left = new Float32Array(totalSamples);
   const right = new Float32Array(totalSamples);

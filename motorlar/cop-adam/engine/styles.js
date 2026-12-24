@@ -126,6 +126,14 @@ export const STYLE_PRESETS = {
       chunkMode: 'tarih-phrase',
     },
   },
+  'gizemli-kasaba': {
+    id: 'gizemli-kasaba',
+    label: 'Gizemli Kasaba (El Kameralı 2B Gizem Komedisi)',
+    renderer: 'canvas2d',
+    description: 'İri gözlü düz renkli karakterler, sulu boya dokulu sisli orman, el kamerası görünümü ve ciddi anlatımı bozan kuru mizah.',
+    director: { bloomStrength: 0, vignetteStrength: 0, saturation: 1, exposure: 1, defaultFadeIn: 0, defaultFadeMode: 'dissolve', defaultCutPunch: 0.02, enableVelBlur: false, backgroundColor: '#1d1216' },
+    captions: { topPercent: 81.5, fontSizePx: 62, strokePx: 13, color: '#FFF6DF', highlightColor: '#F4C23C', popIn: false, progressive: true, uppercase: false, multiLine: true, popDuration: 0.08, popOvershoot: 1.06, shadow: '0 5px 0 #1d1216', chunkMode: 'tarih-phrase' },
+  },
 };
 
 export function getStylePreset(styleName = DEFAULT_STYLE) {

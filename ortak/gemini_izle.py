@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import anahtar as A
 
 API = 'https://generativelanguage.googleapis.com'
-MODELLER = ['gemini-flash-latest', 'gemini-3.8-flash', 'gemini-2.5-flash']  # yoğunsa sıradakine geçer
+MODELLER = ['gemini-flash-latest', 'gemini-3.8-flash', 'gemini-3.5-flash-lite']  # yoğunsa sıradakine geçer
 VARSAYILAN = ('Bu kısa bir sosyal medya videosunun taslağı. Videoyu izle ve sesini dinle. Yalnız izleyiciyi koparacak, '
               'anlatımı bozan hataları listele: anlaşılmayan ya da kesik ses, tekrar eden söz, sesle uyuşmayan altyazı, '
               'okunmayan ana yazı, boş ya da donmuş kare, kadraj dışına taşan önemli öğe, nesnelerin iç içe geçmesi. '
@@ -37,6 +37,7 @@ def istek(url, veri=None, baslik=None, yontem='POST'):
         return json.load(urllib.request.urlopen(r, timeout=300))
     except urllib.error.HTTPError as e:
         if e.code in (500, 503): raise Yogun(f'yoğun (HTTP {e.code})')
+        if e.code == 404: raise Yogun('artık kullanılamıyor')   # model kapanmış: sıradakine geç
         raise hata(e)
     except OSError as e:   # zaman aşımı, kopan bağlantı: aynı modeli bekletme, sıradakine geç
         raise Yogun('5 dakikada cevap vermedi' if 'timed out' in str(e) else f'bağlantı koptu ({e})')

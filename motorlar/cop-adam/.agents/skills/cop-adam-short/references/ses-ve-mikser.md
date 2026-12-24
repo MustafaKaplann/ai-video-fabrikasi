@@ -18,9 +18,9 @@ node .agents/skills/cop-adam-short/scripts/ses-hizala.mjs \
   * **Genel & Karikatür:** `pop`, `pin_pop`, `pin_pop_hi`, `button`, `switch`, `cha_ching`, `ding`, `clock_tick`, `steam`, `boom`, `clang`, `splash`, `door`
   * **Kamera & Fiziksel Foley (`cop-adam`):** `whip_pan`, `swish_short`, `ratchet`, `armor_lock`, `desk_slam`, `glasses_tap`, `footsteps`, `chalk_write`, `flak_burst`, `plane_pass`, `plane_dive`, `whoosh`
   * **Ortam Yatakları (Ambience Beds):** `amb_hangar`, `amb_storm`, `amb_warroom`
-  * **Diğer Tarzlar:** `coin`, `level_up`, `error_buzz`, `gavel` (`roblox`); `block_place`, `block_break`, `pick_hit`, `xp_orb` (`minecraft`); `scroll_unroll`, `fuse_burn`, `cannon_boom`, `stone_crumble`, `hammer_anvil` (`tarih`)
+  * **Diğer Tarzlar:** `coin`, `level_up`, `error_buzz`, `gavel` (`roblox`); `block_place`, `block_break`, `pick_hit`, `xp_orb` (`minecraft`); `scroll_unroll`, `fuse_burn`, `cannon_boom`, `stone_crumble`, `hammer_anvil` (`tarih`); `parazit`, `gizem_vurgu`, `damla`, `amb_orman` (`gizemli-kasaba`)
 * **Hazır BGM ruh halleri (`--moods`):**
-  `curious` (meraklı hikâye), `happy` (rahat/zafer), `noir` (gerilim/karanlık), `action` (tempolu çatışma), `ottoman` / `epic` (`tarih`)
+  `curious` (meraklı hikâye), `happy` (rahat/zafer), `noir` (gerilim/karanlık), `action` (tempolu çatışma), `ottoman` / `epic` (`tarih`); `gizem`, `gerilim`, `komik`, `sus` (yalnız `gizemli-kasaba`)
 * **Otomatik Voiceover Sidechain & Spektral Oyma:** `assets/voice.mp3` üretildikten sonra `--bgm-duration` çalıştırıldığında BGM konuşma sırasında `750–3000 Hz` bandını otomatik oyar ve cümle aralarındaki nefeslerde müziği doğalca yukarı kaldırır.
 
 ```bash

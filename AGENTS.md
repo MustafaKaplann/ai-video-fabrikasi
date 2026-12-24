@@ -71,7 +71,7 @@ Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çeli�
 
 ```bash
 py fabrika.py kutu                               # ÖNCE: kutuda kayıt var mı, konu sorulacak mı
-py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih --sure 55
+py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih|gizemli-kasaba --sure 55
 #   para, kurzgesagt, siluet: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
 #   -> metni ve hikâye/sahne kodunu motorun SKILL.md'sine göre yaz (olguları kaynaktan doğrula)
 py fabrika.py ses    <stil> <ad> --ses tr-erkek  # ses-kutusu/'nda tek ses ya da video dosyası varsa o kullanılır, boşsa Gemini
@@ -89,7 +89,7 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
 
 ## Fabrikanın kuralları (değiştirme, esnetme)
 
-- **5 stil = 5 motor.** Minecraft, Roblox ve tarih tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
+- **5 stil = 5 motor.** Minecraft, Roblox, tarih ve gizemli-kasaba tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
   (örn. futbol) yalnız çöp adam motoruna eklenir, diğer motorlara dokunulmaz.
 - **Klasör düzeni.** Taslaklar yalnız `taslaklar/<hesap>/` altında (kare doğrulamaları `taslaklar/_kareler/`), final videolar
   yalnız `ciktilar/<hesap>/` altında; ikisi hiç karışmaz, her hesap ayrı klasörde.

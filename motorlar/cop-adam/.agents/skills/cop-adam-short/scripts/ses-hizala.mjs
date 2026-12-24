@@ -30,7 +30,7 @@ function parseArgs(argv) {
  * - roblox: tek kelimelik vurucu tempo (referans Roblox Shorts birebir!)
  */
 function chunkWordsToCaptions(words, style = 'cop-adam') {
-  if (style === 'tarih') {
+  if (style === 'tarih' || style === 'gizemli-kasaba') {
     // Referans tarihi hikaye short stili: 2-4 kelimelik (maks ~24 karakter) kademeli kelime acilimli bloklar
     const cues = [];
     let buf = [];
@@ -348,6 +348,21 @@ function alignScriptToHeard(cleanText, heard, duration) {
   return words.map((w) => ({ ...w, end: Math.max(w.end, w.start + 0.06) }));
 }
 
+/** Sesin yuksekliginden saniyede 12 agiz acikligi (0..1) cikarir: projects/<ad>/agiz.js (gizemli-kasaba dudak hareketi) */
+function writeMouthTrack(projectDir, audioPath) {
+  const pcm = execFileSync('ffmpeg', ['-v', 'error', '-i', audioPath, '-ac', '1', '-ar', '12000', '-f', 'f32le', '-'], { maxBuffer: 256 * 1024 * 1024 });
+  const x = new Float32Array(pcm.buffer.slice(pcm.byteOffset, pcm.byteOffset + (pcm.byteLength & ~3)));
+  const rms = [];
+  for (let i = 0; i < x.length; i += 1000) {
+    let e = 0; const end = Math.min(x.length, i + 1000);
+    for (let k = i; k < end; k++) e += x[k] * x[k];
+    rms.push(Math.sqrt(e / (end - i)));
+  }
+  const loud = rms.filter((v) => v > 0.02).sort((a, b) => a - b);
+  const ref = loud.length ? loud[Math.floor(loud.length * 0.9)] : 1;
+  fs.writeFileSync(path.join(projectDir, 'agiz.js'), `export const AGIZ = ${JSON.stringify(rms.map((v) => (v < 0.02 ? 0 : Number(Math.min(1, v / ref).toFixed(2)))))};\n`, 'utf8');
+}
+
 function runCustomAudio({ customAudio, text, outMp3, projectDir, style = 'cop-adam', whisperModel }) {
   if (!fs.existsSync(customAudio)) {
     throw new Error(`Ozel ses dosyasi bulunamadi: ${customAudio}`);
@@ -362,6 +377,7 @@ function runCustomAudio({ customAudio, text, outMp3, projectDir, style = 'cop-ad
     outMp3,
   ]);
   const duration = probeDuration(outMp3);
+  if (style === 'gizemli-kasaba') writeMouthTrack(projectDir, outMp3);
   const clean = stripAudioTags(text);
   if (clean) {
     let words;
@@ -404,7 +420,7 @@ async function main() {
     return;
   }
   if (!args['custom-audio']) {
-    console.error('Kullanim: node ses-hizala.mjs --project projects/<ad> --custom-audio ses.wav [--script script.txt] [--style cop-adam|roblox|minecraft|tarih] [--whisper-model small] | --rechunk-only\n' +
+    console.error('Kullanim: node ses-hizala.mjs --project projects/<ad> --custom-audio ses.wav [--script script.txt] [--style cop-adam|roblox|minecraft|tarih|gizemli-kasaba] [--whisper-model small] | --rechunk-only\n' +
       'Ses fabrikadan gelir: py fabrika.py ses cop-adam <ad>  (ses-kutusu\'nda tek dosya varsa o, yoksa Gemini).');
     process.exit(1);
   }

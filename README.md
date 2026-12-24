@@ -9,7 +9,7 @@ Konuyu sen verirsin; ajan senaryoyu yazar, sesi ürettirir, videoyu çizer, tasl
 | 💸 **para** | Kâğıt kukla kartlarla para ve ekonomi hikâyeleri | dikey / yatay |
 | 🔭 **kurzgesagt** | Düz vektör çizimlerle bilim anlatımı | dikey / yatay |
 | 🌑 **siluet** | Silüet karakterlerle "ya şöyle olsaydı?" ve gerilim | dikey / yatay |
-| ✏️ **cop-adam** | Çöp adam Shorts; içinde roblox, minecraft ve tarih tarzları | dikey |
+| ✏️ **cop-adam** | Çöp adam Shorts; içinde roblox, minecraft, tarih ve gizemli-kasaba tarzları | dikey |
 
 ## 🚀 Kurulum
 

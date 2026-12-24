@@ -36,9 +36,9 @@ STILLER = {
     'para':       {'tur': 'satir',  'ad': 'Para hikâyesi, kâğıt kukla kartlar (yatay)'},
     'kurzgesagt': {'tur': 'satir',  'ad': 'Düz vektör, parıltılı bilim anlatımı (yatay)'},
     'siluet':     {'tur': 'satir',  'ad': 'Silüet çöp adamlar, katmanlı 3B dünya, "What If" (yatay)'},
-    'cop-adam':   {'tur': 'cop',    'ad': 'Çöp adam Shorts; iç tarzlar: cop-adam, roblox, minecraft, tarih'},
+    'cop-adam':   {'tur': 'cop',    'ad': 'Çöp adam Shorts; iç tarzlar: cop-adam, roblox, minecraft, tarih, gizemli-kasaba'},
 }
-COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih']
+COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih', 'gizemli-kasaba']
 SES_KUTUSU = KOK / 'ses-kutusu'
 KUTULAR = {   # dosyanın durduğu klasör işin türünü belirler
     'kendi-sesim': 'Kullanıcının kendi sesi: KONUYU SOR, sonra videoyu bu sesle yap (rehber/ses.md).',

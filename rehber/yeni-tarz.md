@@ -4,7 +4,7 @@ Kural: yeni tarzlar **yalnız** `motorlar/cop-adam` içine eklenir; diğer dört
 olarak eklenmez.
 
 ## Bir tarz neden oluşur
-Var olan tarzlar (roblox, minecraft, tarih) her biri 2000–3000 satır: kodla çizilmiş karakterler, mekânlar ve eşyalar,
+Var olan tarzlar (roblox, minecraft, tarih, gizemli-kasaba) her biri yüzlerce, çoğu 2000–3000 satır: kodla çizilmiş karakterler, mekânlar ve eşyalar,
 üstüne altyazı ritmi, müzik temposu ve bir kullanım belgesi. Hazır 3B model ya da görsel yok; her şey kodla çiziliyor.
 Fotoğraf gerçekliği hedeflenmez.
 

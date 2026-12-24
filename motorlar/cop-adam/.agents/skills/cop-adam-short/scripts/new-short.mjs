@@ -26,9 +26,9 @@ for (let i = 0; i < rawArgs.length; i++) {
   }
 }
 
-const VALID_STYLES = new Set(['cop-adam', 'roblox', 'minecraft', 'tarih']);
+const VALID_STYLES = new Set(['cop-adam', 'roblox', 'minecraft', 'tarih', 'gizemli-kasaba']);
 if (!VALID_STYLES.has(style)) {
-  console.error(`Gecersiz tarz: "${style}". Desteklenen tarzlar: cop-adam, roblox, minecraft, tarih`);
+  console.error(`Gecersiz tarz: "${style}". Desteklenen tarzlar: cop-adam, roblox, minecraft, tarih, gizemli-kasaba`);
   process.exit(1);
 }
 
@@ -36,7 +36,7 @@ const slug = positional[0];
 const duration = Number(positional[1]) || 60;
 
 if (!slug) {
-  console.error('Kullanim: node new-short.mjs <proje-adi> [sure-saniye] [--style cop-adam|roblox|minecraft|tarih]');
+  console.error('Kullanim: node new-short.mjs <proje-adi> [sure-saniye] [--style cop-adam|roblox|minecraft|tarih|gizemli-kasaba]');
   process.exit(1);
 }
 
@@ -86,8 +86,8 @@ if (!fs.existsSync(styleMetaPath) || styleExplicit) {
 }
 
 // 5. Baslangic dosyalari (yoksa olustur — mevcut proje guncelleniyorsa uzerine yazmaz!)
-const bgHex = style === 'roblox' ? '#2a8fff' : style === 'minecraft' ? '#76b5ff' : style === 'tarih' ? '#1b1411' : '#11131a';
-const label = style === 'roblox' ? 'Roblox Short' : style === 'minecraft' ? 'Minecraft Short' : style === 'tarih' ? 'Tarihi Hikâye Short' : 'Cop Adam Short';
+const bgHex = style === 'roblox' ? '#2a8fff' : style === 'minecraft' ? '#76b5ff' : style === 'tarih' ? '#1b1411' : style === 'gizemli-kasaba' ? '#1d1216' : '#11131a';
+const label = style === 'roblox' ? 'Roblox Short' : style === 'minecraft' ? 'Minecraft Short' : style === 'tarih' ? 'Tarihi Hikâye Short' : style === 'gizemli-kasaba' ? 'Gizemli Kasaba Short' : 'Cop Adam Short';
 
 const indexPath = path.join(projectDir, 'index.html');
 if (!fs.existsSync(indexPath)) {
