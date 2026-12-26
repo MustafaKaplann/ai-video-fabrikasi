@@ -7,6 +7,7 @@
 | **kurzgesagt** | Düz vektör, parıltı ve gradyan, kontursuz | Yatay ya da dikey (sor) | 60 | `durmuyorsun` (40 sn) | Bilim anlatımı, ölçek ve sayı oyunları, uzay |
 | **siluet** | Silüet çöp adamlar, katmanlı 3B dünya, sinema bandı | Yatay ya da dikey (sor) | 24 | `uykusuz` (40 sn) | "Ya ... olsaydı?" (What If) açılışları, düşünce deneyi |
 | **cop-adam** | 3B cel-shaded çöp adam (ve iç tarzlar) | **Dikey 1080×1920** | 30 | `hicbir-sey-yapmayan-kaptan` (76 sn) | Komik hikâye, benzetmeyle anlatım, hızlı kurgu Shorts |
+| **belgesel** | Kızıl gökyüzü, dev nesneler, silüetler, sayaç, belge, bölüm kartı | Yatay ya da dikey (sor) | 30 | `ampul-karteli` (29,4 sn) | Şirket, icat ve skandal hikâyeleri. Dikey en çok 30 sn, yatay 10-15 dk |
 
 Çöp adamın iç tarzları (`py fabrika.py yeni cop-adam <ad> --tarz <tarz>`):
 `cop-adam` (varsayılan), `roblox` (bloklu plastik karakterler, tek kelimelik sarı altyazı), `minecraft` (voksel dünya),
@@ -16,7 +17,7 @@ dosyalarını kopyala, `scene.js`'i hedef tarzın API'siyle yeniden yaz.
 ## Kadraj
 
 - **yumurta, cop-adam:** yalnız dikey 1080×1920. Kadraj sorusu sorma.
-- **para, kurzgesagt, siluet:** yatay 1920×1080 ya da dikey 1080×1920. Kullanıcı söylemediyse **"Dikey mi yapalım, yatay
+- **para, kurzgesagt, siluet, belgesel:** yatay 1920×1080 ya da dikey 1080×1920. Kullanıcı söylemediyse **"Dikey mi yapalım, yatay
   mı?"** diye sor, sonra `py fabrika.py yeni <stil> <ad> --kadraj dikey|yatay`. Seçim hikâyenin `kadraj.txt` dosyasına
   yazılır, `render` onu okur (`render.mjs --kadraj=dikey`).
 - Dikey hikâyede yerleşimi dikeye göre kur: kurzgesagt'ta kit'in `W`, `H` değerleri (dikeyde 1080, 1920), para ve siluet'te
@@ -34,6 +35,7 @@ dosyalarını kopyala, `scene.js`'i hedef tarzın API'siyle yeniden yaz.
 | kurzgesagt | 40 sn, 60 fps | 107 sn (üç render aynı anda çalışırken) |
 | siluet | 40 sn, 24 fps | 33 sn (üç render aynı anda çalışırken) |
 | cop-adam | 76 sn | 92 sn (5 işçi, GPU) |
+| belgesel | 29,4 sn dikey | 44 sn (2026-12-26) |
 
 Final (tam boy) yaklaşık 2–4 katı sürer. Bu makinede üç render aynı anda sorunsuz çalıştı; Whisper ile render'ı aynı
 anda çalıştırma (bellek).
@@ -47,5 +49,6 @@ anda çalıştırma (bellek).
 | kurzgesagt | `motorlar/kurzgesagt/stories/<ad>/` | `story.js`, `voice/satirlar.json` (iskelet: `stories/_deneme`) |
 | siluet | `motorlar/siluet/stories/<ad>/` | `story.js`, `voice/satirlar.json` (örnek: `stories/uykusuz`) |
 | cop-adam | `motorlar/cop-adam/projects/<ad>/` | `script.txt`, `scene.js`, `index.html` |
+| belgesel | `motorlar/belgesel/stories/<ad>/` | `hikaye.json` (metin + planlar; şablon `sablon/`), `SCRIPT.md` |
 
 İlk hikâyende motorun örnek hikâyesini aç ve oradan kopyala: en hızlı öğrenme yolu bu.

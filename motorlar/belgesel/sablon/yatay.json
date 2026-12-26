@@ -1,0 +1,123 @@
+{
+ "baslik": "Başlık",
+ "dil": "tr",
+ "palet": "kizil",
+ "uslup": "tok, net, normal konuşma sesiyle; ciddi, merak uyandıran; akıcı orta tempo",
+ "planlar": [
+  {
+   "tip": "sayac",
+   "metin": "Bilinen şeyi ters çeviren sarsıcı iddia burada, içinde 1000 gibi bir sayı.",
+   "deger": 1000,
+   "alt": "birim",
+   "an": {
+    "deger": "1000"
+   }
+  },
+  {
+   "tip": "masa",
+   "metin": "<short pause> Çünkü bir yılda, bir şehirde, birileri masaya oturdu.",
+   "ust": "Yıl",
+   "yazi": "Şehir",
+   "an": {
+    "yazi": "şehirde"
+   }
+  },
+  {
+   "tip": "kukla",
+   "metin": "Önce birini aldılar. Sonra ötekini.",
+   "sozler": [
+    "Birinci",
+    "İkinci"
+   ],
+   "anlar": [
+    "birini",
+    "ötekini"
+   ]
+  },
+  {
+   "tip": "kalabalik",
+   "metin": "<short pause> Bedelini ise herkes ödedi.",
+   "nesne": "kure",
+   "yazi": "Herkes ödedi",
+   "an": {
+    "yazi": "herkes"
+   }
+  },
+  {
+   "tip": "yazi",
+   "metin": "Bunu anlamak için en başa dönmemiz gerekiyor.",
+   "satirlar": [
+    "En başa"
+   ],
+   "anlar": [
+    "başa"
+   ],
+   "muzik": "sakin"
+  },
+  {
+   "tip": "bolum",
+   "baslik": "Birinci bölümün adı",
+   "sure": 7
+  },
+  {
+   "tip": "gece",
+   "metin": "Her şey tek bir evde başladı, takvimler 1879 yılını gösteriyordu.",
+   "yil": [
+    1924,
+    1879
+   ],
+   "an": {
+    "isik": "evde",
+    "yil": "1879"
+   }
+  },
+  {
+   "tip": "belge",
+   "metin": "Bir belgede şu cümle yazıyordu.",
+   "ust": "Belgenin adı, yılı",
+   "baslik": "Belgenin başlığı",
+   "satirlar": [
+    "Belgedeki gerçek cümle."
+   ],
+   "vurgu": 1,
+   "an": {
+    "vurgu": "cümle"
+   }
+  },
+  {
+   "tip": "bolum",
+   "baslik": "İkinci bölümün adı",
+   "palet": "buz",
+   "sure": 7
+  },
+  {
+   "tip": "grafik",
+   "metin": "Rakamlar birkaç yılda tersine döndü.",
+   "baslik": "Grafiğin adı",
+   "veri": [
+    {
+     "ad": "1926",
+     "deger": 1800
+    },
+    {
+     "ad": "1934",
+     "deger": 1205
+    }
+   ],
+   "vurgu": 1,
+   "an": {
+    "veri": "Rakamlar",
+    "vurgu": "döndü"
+   }
+  },
+  {
+   "tip": "alinti",
+   "metin": "Bir tanık bunu tek cümleyle anlattı.",
+   "soz": "Gerçek ve kaynaklı alıntı.",
+   "kisi": "Söyleyen, yıl",
+   "an": {
+    "soz": "tek"
+   }
+  }
+ ]
+}

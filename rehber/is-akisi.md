@@ -2,7 +2,7 @@
 
 ## 0. İsteği netleştir
 Konu, stil, süre, dil, hesap. Ses: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o, yoksa Gemini (sorma). Kadraj: para,
-kurzgesagt ya da siluet seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
+kurzgesagt, siluet ya da belgesel seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
 mesajda sor. Konu serbest bırakıldıysa kendin seç ve nedenini bir cümleyle söyle.
 
 **Önce `py fabrika.py kutu`.** Kaydın klasörü ne yapılacağını söyler:
@@ -13,7 +13,7 @@ mesajda sor. Konu serbest bırakıldıysa kendin seç ve nedenini bir cümleyle 
 ## 1. Metin
 - **Kutudaki kaydın sesi kullanılacaksa metin kayıttan gelir:** yeni metin yazma, kaydı yazıya dök ([ses.md](ses.md) → "Kaynak seçimi").
 - Motorun `SKILL.md` ve `STIL_KITABI.md`'sindeki metin kurallarını uygula (kelime sayısı, cümle uzunluğu, kanca).
-- Türkçe anlatım yaklaşık 2,3–2,6 kelime/sn. 30 sn için ~70 kelime.
+- Türkçe anlatım yaklaşık 2,3–2,6 kelime/sn. 30 sn için ~70 kelime. Belgesel anlatımı daha ağırdır (~1,6-1,9): dikeyde ~45-50 kelime.
 - Bilgi videosunda her olguyu kaynaktan doğrula. Kaynaklar çelişiyorsa metne kesin sayı koyma ya da "araştırmacılara göre"
   de. Olguları ve kaynakları hikâyenin `SCRIPT.md`'sine yaz.
 - Metni yazınca kullanıcıya göster; büyük işte (uzun video, yeni tarz) onay al, kısa işte devam et.

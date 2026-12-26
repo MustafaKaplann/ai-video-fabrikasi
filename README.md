@@ -1,6 +1,6 @@
 # 🎬 AI Video Fabrikası
 
-**Yapay zekâ ajanına söyle, videoyu fabrika yapsın.** Beş animasyon stili, tek komut satırı, Gemini sesleri.
+**Yapay zekâ ajanına söyle, videoyu fabrika yapsın.** Altı animasyon stili, tek komut satırı, Gemini sesleri.
 Konuyu sen verirsin; ajan senaryoyu yazar, sesi ürettirir, videoyu çizer, taslağı Gemini'ye izletip düzeltir.
 
 | Stil | Ne yapar | Kadraj |
@@ -10,6 +10,7 @@ Konuyu sen verirsin; ajan senaryoyu yazar, sesi ürettirir, videoyu çizer, tasl
 | 🔭 **kurzgesagt** | Düz vektör çizimlerle bilim anlatımı | dikey / yatay |
 | 🌑 **siluet** | Silüet karakterlerle "ya şöyle olsaydı?" ve gerilim | dikey / yatay |
 | ✏️ **cop-adam** | Çöp adam Shorts; içinde roblox, minecraft, tarih ve gizemli-kasaba tarzları | dikey |
+| 🎞️ **belgesel** | Karanlık iş ve tarih belgeseli: 30 saniyelik Shorts ya da 10-15 dakikalık YouTube videosu | dikey / yatay |
 
 ## 🚀 Kurulum
 
@@ -34,6 +35,8 @@ Anahtar yalnız senin bilgisayarındaki `.env` dosyasında durur, depoya girmez.
 Klasörü ajanında aç (Antigravity, Claude Code, Codex…) ve ne istediğini söyle:
 
 > *"Siluet stiliyle 25 saniyelik, merak uyandıran dikey bir korku videosu yap."*
+>
+> *"Belgesel stiliyle elmasın neden pahalı olduğunu anlatan uzun bir YouTube videosu yap."*
 >
 > *"Yumurta stiliyle Pisa Kulesi hakkında 30 saniyelik bir Shorts yap."*
 
@@ -64,6 +67,7 @@ py fabrika.py olc    taslaklar/deneme/kurzgesagt-kara-delik.mp4   # ses yüksekl
 | yumurta | `motorlar/yumurta/stories/<ad>/voice/script.txt` |
 | para, kurzgesagt, siluet | `motorlar/<stil>/stories/<ad>/voice/satirlar.json` |
 | cop-adam | `motorlar/cop-adam/projects/<ad>/script.txt` |
+| belgesel | `motorlar/belgesel/stories/<ad>/hikaye.json` (metin ve sahneler birlikte) |
 
 Sesler: `tr-erkek`, `tr-kadin`, `en-kadin`, `en-erkek`; bütün Gemini sesleri [`gemini-sesleri.md`](gemini-sesleri.md).
 Metne `<sigh>`, `<whispering>`, `<short pause>` gibi ses etiketleri yazılabilir: [`rehber/ses.md`](rehber/ses.md).

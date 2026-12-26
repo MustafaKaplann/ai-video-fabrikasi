@@ -24,6 +24,11 @@ motorlar/*/stories/*/
 !motorlar/para/stories/_sablon/
 !motorlar/siluet/stories/uykusuz/
 !motorlar/siluet/stories/yansima/
+!motorlar/belgesel/stories/_vitrin/
+!motorlar/belgesel/stories/ampul-karteli/
+motorlar/belgesel/stories/*/audio/
 motorlar/*/stories/*/voice/kaynak/
 motorlar/siluet/stories/yansima/voice/gemini_tum*.wav
 motorlar/cop-adam/referans/
+# örnek hikâyenin sesi depoda yok: py fabrika.py ses belgesel ampul-karteli
+motorlar/belgesel/stories/ampul-karteli/voice/

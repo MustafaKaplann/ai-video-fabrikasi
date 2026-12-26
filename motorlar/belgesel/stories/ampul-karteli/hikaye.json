@@ -1,0 +1,94 @@
+{
+ "baslik": "Ampulünüz neden ölüyor?",
+ "dil": "tr",
+ "palet": "kizil",
+ "uslup": "tok, net, normal konuşma sesiyle; ciddi, merak uyandıran; akıcı orta tempo, vuruş cümlelerinde ağırlaşan",
+ "planlar": [
+  {
+   "tip": "gece",
+   "metin": "Kaliforniya'da bir ampul, 1901 yılından beri yanıyor.",
+   "yil": [
+    2026,
+    1901
+   ],
+   "an": {
+    "isik": "ampul",
+    "yil": "1901"
+   }
+  },
+  {
+   "tip": "sayac",
+   "metin": "<short pause> Peki seninki neden bin saatte ölüyor?",
+   "deger": 1000,
+   "alt": "saat",
+   "nesne": "ampul",
+   "sonme": true,
+   "an": {
+    "deger": "bin",
+    "sonme": "ölüyor"
+   }
+  },
+  {
+   "tip": "masa",
+   "metin": "<breath> Çünkü 1924 yılında, dünyanın en büyük ampul şirketleri Cenevre'de buluştu, ve bir kartel kurdu.",
+   "ust": "1924",
+   "yazi": "Cenevre",
+   "an": {
+    "ust": "1924",
+    "yazi": "Cenevre'de"
+   }
+  },
+  {
+   "tip": "kukla",
+   "metin": "Dünyayı paylaştılar. Fiyatları belirlediler.",
+   "sozler": [
+    "Dünya",
+    "Fiyatlar"
+   ],
+   "anlar": [
+    "Dünyayı",
+    "Fiyatları"
+   ]
+  },
+  {
+   "tip": "grafik",
+   "metin": "Ampullerin ömrünü, bilerek kısalttılar.",
+   "baslik": "Ampul ömrü (saat)",
+   "veri": [
+    {
+     "ad": "1926",
+     "deger": 1800
+    },
+    {
+     "ad": "1934",
+     "deger": 1205
+    }
+   ],
+   "vurgu": 1,
+   "an": {
+    "veri": "Ampullerin",
+    "vurgu": "kısalttılar"
+   }
+  },
+  {
+   "tip": "ova",
+   "metin": "Fazla uzun yanan her ampul için, ceza kesildi.",
+   "yazi": "Ceza",
+   "patlama": true,
+   "sonme": true,
+   "an": {
+    "yazi": "ceza",
+    "patlama": "ceza"
+   }
+  },
+  {
+   "tip": "kalabalik",
+   "metin": "<short pause> Bedelini ise... herkes ödedi.",
+   "nesne": "ampul",
+   "yazi": "Herkes ödedi",
+   "an": {
+    "yazi": "herkes"
+   }
+  }
+ ]
+}

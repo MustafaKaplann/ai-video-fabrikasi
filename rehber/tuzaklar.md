@@ -15,7 +15,8 @@
 - **cop-adam ağır sahneler:** 21+ plan ve 30+ ses etiketinde `hyperframes check/snapshot/render` zaman aşımına düşer;
   çözümü motorun SKILL.md'sinde (5. adım). Proje klasöründe ikinci bir `*.html` bırakma (`multiple_root_compositions`).
 - **para skeç sesleri:** karakter perdesi için ffmpeg'in `rubberband` filtresi gerekir (bu makinedeki full build'de var).
-- **Kadraj:** para, kurzgesagt ve siluet hem yatay hem dikey çıkar; söylenmediyse kullanıcıya sor, kendiliğinden seçme.
+- **Kadraj:** para, kurzgesagt, siluet ve belgesel hem yatay hem dikey çıkar; söylenmediyse kullanıcıya sor, kendiliğinden seçme.
+- **Belgesel "SÜRE AŞILDI" diyor:** dikey sınırı 30 saniye. Söylediği kadar kelime çıkar; sesi hızlandırma, sınırı değiştirme.
 - **Yumurta kadraj hataları** (Pisa videosunda düzeltilenler): açılışta karakterin önüne giren nesne, kadraj dışına taşan
   bina ya da tabela, direğin arkasında kalan karakter. Taslakta özellikle bunlara bak.
 - **Gemini (`izle`) 4 kare/sn izler:** kısa tek kelimelik altyazıları "atlanmış" sanar. Altyazı bulgusunu kelime saatinden doğrula ([kontrol.md](kontrol.md)).

@@ -1,0 +1,12 @@
+{
+  "name": "belgesel-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Karanlık belgesel motoru: three.js, kare kare çekim (puppeteer).",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1",
+    "three": "0.170.0"
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "baslik": "Plan vitrini",
+ "dil": "tr",
+ "planlar": [
+  {
+   "tip": "anit",
+   "nesne": "elmas",
+   "yazi": "İstanbul, 1888"
+  },
+  {
+   "tip": "sayac",
+   "deger": 1000,
+   "alt": "saat",
+   "nesne": "ampul"
+  },
+  {
+   "tip": "sayac",
+   "deger": 4.5,
+   "on": "$",
+   "son": " milyar",
+   "alt": "yıllık gelir",
+   "nesne": "sikke"
+  },
+  {
+   "tip": "masa",
+   "ust": "1924",
+   "yazi": "Cenevre"
+  },
+  {
+   "tip": "kukla",
+   "sozler": [
+    "Dünya",
+    "Fiyatlar",
+    "Her ampul"
+   ]
+  },
+  {
+   "tip": "ova",
+   "yazi": "Bedeli ağırdı"
+  },
+  {
+   "tip": "gece",
+   "yil": [
+    1924,
+    1879
+   ]
+  },
+  {
+   "tip": "bolum",
+   "baslik": "Menlo Park'ın büyücüsü",
+   "sure": 7
+  },
+  {
+   "tip": "alinti",
+   "soz": "Bir şeyi satmanın en iyi yolu, onu kısa ömürlü yapmaktır.",
+   "kisi": "Örnek alıntı"
+  },
+  {
+   "tip": "belge",
+   "ust": "Örnek belge",
+   "baslik": "Ampulün ömrü bin saati geçemez",
+   "satirlar": [
+    "Her üye ampullerini sınamaya gönderir.",
+    "Süreyi aşan üye ceza öder."
+   ],
+   "vurgu": 2,
+   "damga": "Gizli"
+  },
+  {
+   "tip": "grafik",
+   "baslik": "Ampul ömrü (saat)",
+   "veri": [
+    {
+     "ad": "1924",
+     "deger": 1800
+    },
+    {
+     "ad": "1928",
+     "deger": 1500
+    },
+    {
+     "ad": "1931",
+     "deger": 1200
+    },
+    {
+     "ad": "1934",
+     "deger": 1000
+    }
+   ],
+   "vurgu": 3
+  },
+  {
+   "tip": "grafik",
+   "tur": "cizgi",
+   "palet": "buz",
+   "baslik": "Satışlar",
+   "veri": [
+    {
+     "ad": "1920",
+     "deger": 2
+    },
+    {
+     "ad": "1921",
+     "deger": 3
+    },
+    {
+     "ad": "1922",
+     "deger": 3.4
+    },
+    {
+     "ad": "1923",
+     "deger": 6
+    },
+    {
+     "ad": "1924",
+     "deger": 5
+    },
+    {
+     "ad": "1925",
+     "deger": 9
+    }
+   ]
+  },
+  {
+   "tip": "cetvel",
+   "olaylar": [
+    {
+     "yil": 1879,
+     "ad": "İlk kalıcı ampul"
+    },
+    {
+     "yil": 1901,
+     "ad": "Livermore ampulü yanıyor"
+    },
+    {
+     "yil": 1924,
+     "ad": "Kartel kuruluyor"
+    }
+   ]
+  },
+  {
+   "tip": "karsi",
+   "palet": "altin",
+   "sol": "Edison",
+   "sag": "Tesla"
+  },
+  {
+   "tip": "yazi",
+   "satirlar": [
+    "Kimse",
+    "fark etmedi"
+   ]
+  },
+  {
+   "tip": "kalabalik",
+   "palet": "kizil",
+   "nesne": "tac",
+   "yazi": "Herkes ödedi"
+  }
+ ]
+}

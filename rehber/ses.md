@@ -38,6 +38,7 @@ Bütün sesler (2150 ses, 54 dil): `gemini-sesleri.md` / `.csv`. `--ses` doğrud
 |---|---|---|
 | yumurta | `voice/script.txt` | `ham.wav` → Whisper kelime saatleri → boşluk kısaltma → `voice.wav`, `words.json`, `env.json` (dudak) |
 | para, kurzgesagt, siluet | `voice/satirlar.json` (`id`, `kim`, `text`) | `voice/satir/<id>.wav`. Konuşmacıya göre ses: `--kim anlatici=tr-erkek,sen=tr-kadin` |
+| belgesel | `hikaye.json` planlarındaki `metin` | ~130 kelimelik parçalar `voice/parca/`, kelime saatleri `voice/zaman.json`. Kota biterse aynı komut kaldığı yerden sürer |
 | cop-adam | `script.txt` | `voice/voice.wav` → `assets/voice.mp3`, `captions.json`, `captions.js` |
 
 ## Mimik ve duygu: sesi canlandır (zorunlu adım)
@@ -58,10 +59,12 @@ Düz okunan ses videoyu öldürür. Her seslendirmede **iki araç birlikte** kul
 Örnek (korku): `Gece üçü on geçiyor. <short pause> Dişlerini fırçalıyorsun. <breath> Elini kaldırıyorsun... <long pause> <whispering> Yansıman bir saniye sonra kaldırıyor.`
 - Yalnız insan sesleri: alkış, kapı, gök gürültüsü gibi efektleri etiketle yapma, onlar motorun müziği/efektidir.
 - Her satıra bir iki etiket yeter; her kelimeye koyma. En güçlü anı (sürpriz, sırıtma, son soru) etiketle işaretle.
+- **Fısıltıyı az kullan:** `<whispering>` etiketten sonraki bütün sözü fısıldatabilir. Yalnız gereken tek sözde kullan ve cümlenin sonuna
+  koy. Üsluba "fısıltı" ya da "alçak sesli" yazmak metnin tamamını fısıldatır.
 - Etiketler altyazıya ve kelime sayımına **girmez**: araç onları ayıklar (`ortak/etiket.py`). satirlar.json'daki ve
   script.txt'deki metne etiketleri doğrudan yazabilirsin; ses-kutusu'ndaki hazır sesle aynı metin yine eşleşir.
 
-**2. Üslup (`--uslup` ya da satır başına `"uslup"`): duygu ve tempo.** Kısa ve yönlendirici yaz: `"fısıltıya yakın, gergin,
+**2. Üslup (`--uslup` ya da satır başına `"uslup"`): duygu ve tempo.** Kısa ve yönlendirici yaz: `"tok, gergin,
 orta tempo"`, `"neşeli, hızlı, şaşkın"`. Üslubu **asla metnin içine yazma** (model yönergeyi sesli okur). Yaş, cinsiyet gibi
 sabit özellikler üsluba değil ses seçimine aittir.
 - Satır motorlarında satırın havası değişiyorsa satirlar.json'a satır başına yaz: `{"id": "L07", "text": "<whispering> O indirmiyor.", "uslup": "donuk, ürkütücü, yavaş"}`.

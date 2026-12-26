@@ -13,6 +13,7 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent
 AYAR = json.load(open(KOK / 'sesler.json', encoding='utf-8'))
+if (KOK / 'yerel.json').exists(): AYAR.update(json.load(open(KOK / 'yerel.json', encoding='utf-8')).get('sesler', {}))   # bu bilgisayara özel ek sesler
 MODEL = 'gemini-3.8-flash-tts'
 
 sys.path.insert(0, str(KOK)); import anahtar as A

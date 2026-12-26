@@ -1,7 +1,7 @@
 # AI Fabrika: ajan rehberi
 
 Bu klasörde çalışan her yapay zekâ ajanı (Claude, Codex, Antigravity/Gemini, başka biri) önce bu dosyayı okur.
-Burası kısa sosyal medya videosu (Reels, Shorts, TikTok, YouTube) üreten bir fabrika: **5 stil = 5 motor**, hepsi
+Burası sosyal medya ve YouTube videosu (Reels, Shorts, TikTok, uzun YouTube) üreten bir fabrika: **6 stil = 6 motor**, hepsi
 `fabrika.py` ile aynı komutlarla çalışır. Kullanıcıyla Türkçe konuş.
 
 ## Gerekenler
@@ -63,6 +63,7 @@ Bir komutun başında `[fabrika] GitHub'da N yeni değişiklik var` satırı gö
 | kurzgesagt | `motorlar/kurzgesagt/SKILL.md`, `motorlar/kurzgesagt/STIL_KITABI.md` |
 | siluet | `motorlar/siluet/SKILL.md`, `motorlar/siluet/STIL_KITABI.md` |
 | cop-adam | `motorlar/cop-adam/.agents/skills/cop-adam-short/SKILL.md` ve tarzın `references/<tarz>-motor-api.md` dosyası |
+| belgesel | `motorlar/belgesel/SKILL.md`, `motorlar/belgesel/STIL_KITABI.md` |
 
 Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çelişirse kullanıcının kuralları
 (aşağıda) kazanır, sonra motorunki.
@@ -72,7 +73,7 @@ Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çeli�
 ```bash
 py fabrika.py kutu                               # ÖNCE: kutuda kayıt var mı, konu sorulacak mı
 py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih|gizemli-kasaba --sure 55
-#   para, kurzgesagt, siluet: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
+#   para, kurzgesagt, siluet, belgesel: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
 #   -> metni ve hikâye/sahne kodunu motorun SKILL.md'sine göre yaz (olguları kaynaktan doğrula)
 py fabrika.py ses    <stil> <ad> --ses tr-erkek  # ses-kutusu/'nda tek ses ya da video dosyası varsa o kullanılır, boşsa Gemini
 py fabrika.py render <stil> <ad> --taslak        # yarım boy, hızlı -> taslaklar/<hesap>/<stil>-<ad>.mp4
@@ -89,7 +90,7 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
 
 ## Fabrikanın kuralları (değiştirme, esnetme)
 
-- **5 stil = 5 motor.** Minecraft, Roblox, tarih ve gizemli-kasaba tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
+- **6 stil = 6 motor.** Minecraft, Roblox, tarih ve gizemli-kasaba tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
   (örn. futbol) yalnız çöp adam motoruna eklenir, diğer motorlara dokunulmaz.
 - **Klasör düzeni.** Taslaklar yalnız `taslaklar/<hesap>/` altında (kare doğrulamaları `taslaklar/_kareler/`), final videolar
   yalnız `ciktilar/<hesap>/` altında; ikisi hiç karışmaz, her hesap ayrı klasörde.
@@ -111,8 +112,10 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
   başına `"uslup"`) ver. Etiketsiz, üslupsuz düz okuma kabul edilmez. Ayrıntı ve etiket listesi: [rehber/ses.md](rehber/ses.md).
 - **Tek ses sistemi.** Motorların kendi ses araçları yok (Edge TTS, ElevenLabs, motor içi Gemini aracı kaldırıldı). Ses
   yalnız `fabrika.py ses` ile gelir; motor klasöründe ses üretmeye çalışma, yeni ses aracı ekleme.
-- **Kadraj.** yumurta ve cop-adam yalnız dikeydir: soru sorma, üret. para, kurzgesagt ve siluet hem yatay hem dikey çıkar:
+- **Kadraj.** yumurta ve cop-adam yalnız dikeydir: soru sorma, üret. para, kurzgesagt, siluet ve belgesel hem yatay hem dikey çıkar:
   bunlardan biri kullanılacaksa ve kullanıcı söylemediyse önce **"Dikey mi yapalım, yatay mı?"** diye sor.
+- **Belgesel süresi.** Dikey belgesel **30 saniyeyi geçmez** (araç aşanı yapmaz; metni kısalt, sesi hızlandırma). Yatay belgesel
+  uzun YouTube videosudur: 10-15 dakika. Uzun videoda metni kullanıcıya göster, onay almadan ses üretme.
 - **Kalite çıtası: "izleyeni ekranda tutuyor mu".** Yalnız anlatımı bozan hataları düzelt (okunmayan ana mesaj, kadraj dışı
   karakter, anlaşılmayan espri). Küçük kesik yazı ya da hafif çakışma için düzeltme turu açma.
 - **Video inceleme `fabrika.py izle` ile.** Taslağı kare kare ayırarak inceleme; Gemini'ye izletip dinlet. Video
