@@ -53,9 +53,13 @@ def kagit():
 def kalem():
     t=T(.8); return band(nz(.8),1200,5200)*np.minimum(1,t/.04)*np.minimum(1,(.8-t)/.1)*(.6+.4*np.sin(2*np.pi*11*t))*.30
 E_=dict(gok=gok,daktilo=daktilo,vin=vin,vurus=vurus,tik=tik,patla=patla,yan=yan,ip=ip,ates=ates,harfler=harfler,kagit=kagit,kalem=kalem,kart=lambda:vurus(1.1)); hazne={}
+EK=C.get('ek') or {}                                    # cpp-3d, papercraft, explainer, pixelcore: repoların müziği ve efektleri (ortak/repo_ses.py); belgeselde boş
+def ekdosya(ad): return np.load(S/'audio/ek'/f'{ad}.npy')
+def ekefekt(ad):
+    x=ekdosya(f"e_{ad.replace(':','_')}_{len(hazne.get(ad,[]))}").mean(0); q=np.abs(x)>1e-3*np.abs(x).max(); x=x[:len(q)-int(q[::-1].argmax())]; return x/max(np.abs(x).max(),1e-6)*(.35 if len(x)<.12*SR else .6)
 def efekt(ad):   # her efektin 3 çeşidi önbellekte: uzun videoda hem hız hem çeşitlilik
     L=hazne.setdefault(ad,[]); 
-    if len(L)<3: L.append(E_[ad]()); return L[-1]
+    if len(L)<3: L.append(ekefekt(ad) if ':' in ad else E_[ad]()); return L[-1]
     return L[int(R.integers(3))]
 # ---- müzik
 def nota(m): return 440*2**((m-69)/12)
@@ -88,7 +92,9 @@ t=0.; i=0
 while t<D-.2:
     if kartta(t+.01):
         t=next(k for k in kart if k-.4<=t+.01<k+7.0)+7.0; i=0; continue
-    h,no=hava(t); k=KAY[no%5]; ch=(UMUT if h=='umut' else YURU[no%3])[i%4]; b=ch[0]+k; ak=tuple(m+k for m in ch[1]); sonr=min([x-.4 for x in kart if x-.4>t]+[D]); d=min(BAR+.6,sonr-t+.25)
+    h,no=hava(t)
+    if h=='yok': i+=1; t+=BAR; continue
+    k=KAY[no%5]; ch=(UMUT if h=='umut' else YURU[no%3])[i%4]; b=ch[0]+k; ak=tuple(m+k for m in ch[1]); sonr=min([x-.4 for x in kart if x-.4>t]+[D]); d=min(BAR+.6,sonr-t+.25)
     if d<.8: t+=BAR; continue
     if h=='gerilim':
         yaz(muz,t,yay((b,b+12),round(d,2),500,.25,.7),.8); yaz(muz,t,yay(tuple(m-12 for m in ak),round(d,2),1300,.5,.8),.7); guc=.7+.4*min(1,(i%16)/12)
@@ -114,14 +120,25 @@ for kt in kart:   # bölüm kartı: üç büyük akor + vuruşlar
         tt=kt+[.1,2.6,4.8][q]; d=[2.8,2.5,2.3][q]; yaz(muz,tt,yay((b,b+12,b+19),d,1500,.08 if q else .6,.7,0),1.7); yaz(muz,tt,yay(ch+(ch[0]+12,),d,2600,.12,.8,8),1.0)
         for u in (0,.75,1.5) if q<2 else (0,): yaz(efk,tt+u,vurus(.6 if u else .9))
 for c in C['cues']:
-    if c['tur'] not in E_: print('UYARI: bilinmeyen efekt',c['tur']); continue
+    if c['tur'] not in E_ and ':' not in c['tur']: print('UYARI: bilinmeyen efekt',c['tur']); continue
     x=efekt(c['tur']); yaz(efk,c['t'],x,c['g']*{'tik':.55,'gok':.8,'vin':.55,'vurus':.6}.get(c['tur'],.75),float(R.uniform(-.25,.25)))
+rms=lambda x:float(np.sqrt((x.astype(np.float64)**2).mean()+1e-12))
+def dolu(x): q=np.abs(x).max(0)>1e-4; return float(np.sqrt((x[:,q].astype(np.float64)**2).mean())) if q.any() else 1.
+if EK.get('muzik'):                                     # her katman çaldığı yerde aynı yükseklikte, sonra planın "g" değeri
+    if np.abs(muz).max()>0: muz*=.05/dolu(muz)
+    for m in EK['muzik']:
+        x=ekdosya(m['dosya'])[:,:N]; x=x*(.05/dolu(x)); g=np.interp(np.arange(x.shape[1])/SR,[u for t,_ in m['guc'] for u in (t,t+EK['olcu']-.05)],[v for _,v in m['guc'] for u in (0,1)]); muz[:,:x.shape[1]]+=(x*g).astype(F)
+ort=np.zeros((2,N),F)
+for o in EK.get('ortam',[]):
+    x=ekdosya(o['dosya']); n=x.shape[1]; x=x*(.018/max(rms(x),1e-6)); r=int(min(.5*SR,n/3)); x[:,:r]*=np.linspace(0,1,r); x[:,-r:]*=np.linspace(1,0,r); j=int(o['t']*SR); n=min(n,N-j); ort[:,j:j+n]+=x[:,:n].astype(F)
 muz=yanki(muz,2.4,.30); efk=yanki(efk,2.8,.28); ses=yanki(ses,.9,.045)
-rms=lambda x:float(np.sqrt((x.astype(np.float64)**2).mean()+1e-12)); nk=np.ones(N,bool)
+nk=np.ones(N,bool)
 for k in kart: nk[int(k*SR):int((k+7)*SR)]=False
+if EK or any(p.get('muzik')=='yok' for p in PL):
+    q=nk&(np.abs(muz).max(0)>1e-3); nk=q if q.any() else nk      # müziksiz planlar ortalamayı düşürüp kalanı bağırtmasın
 if soz.any(): ses/=rms(ses[:,soz])/.13
 muz*=.13*.40/rms(muz[:,nk]); tp=np.abs(efk).max(0); efk*=.30/max(float(np.percentile(tp[tp>1e-4],98)) if (tp>1e-4).any() else 1,1e-3)
-e=sosfilt(butter(1,6,fs=SR,output='sos'),np.abs(ses).max(0)).astype(F); e=np.clip(e/.05,0,1); mix=ses+muz*(1-.42*e)+efk*(1-.25*e); mix=np.tanh(mix*1.35)/1.1; n=int(.5*SR); mix[:,-n:]*=np.linspace(1,0,n)
+e=sosfilt(butter(1,6,fs=SR,output='sos'),np.abs(ses).max(0)).astype(F); e=np.clip(e/.05,0,1); mix=ses+muz*(1-.42*e)+efk*(1-.25*e)+ort; mix=np.tanh(mix*1.35)/1.1; n=int(.5*SR); mix[:,-n:]*=np.linspace(1,0,n)
 p=S/'audio/ham_mix.wav'; q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','2','-i','-',str(p)],stdin=subprocess.PIPE); q.stdin.write(mix.T.astype(F).tobytes()); q.stdin.close(); assert q.wait()==0
 I='I=-14:TP=-1.2:LRA=7'; o=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(p),'-af',f'loudnorm={I}:print_format=json','-f','null','-'],capture_output=True,text=True,errors='replace').stderr; m=json.loads(o[o.rindex('{'):o.rindex('}')+1])
 subprocess.run(['ffmpeg','-v','error','-y','-i',str(p),'-af',f"loudnorm={I}:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}",'-ar',str(SR),str(S/'audio/mix.wav')],check=True); p.unlink()

@@ -284,7 +284,7 @@ sys.stdout.write(json.dumps(out, ensure_ascii=False))
   console.log(`Kelime zamanlari olculuyor (faster-whisper ${model}, yerel)...`);
   const res = spawnSync(
     'uvx',
-    ['--python', '3.12', '--from', 'faster-whisper', 'python', '-c', pyCode, audioPath, cleanText, model],
+    ['--python', '3.12', '--from', 'faster-whisper', 'python', '-c', pyCode, audioPath, cleanText.replace(/\s+/g, ' '), model],
     { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } }
   );
   if (res.status !== 0) throw new Error(`faster-whisper basarisiz: ${(res.stderr || '').trim().split('\n').slice(-3).join(' | ')}`);

@@ -1,8 +1,8 @@
 # İş akışı: istekten teslime
 
 ## 0. İsteği netleştir
-Konu, stil, süre, dil, hesap. Ses: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o, yoksa Gemini (sorma). Kadraj: para,
-kurzgesagt, siluet ya da belgesel seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
+Konu, stil, süre, dil. Ses: `ses-kutusu/`'nda tek ses ya da video dosyası varsa o, yoksa Gemini (sorma). Kadraj: para,
+kurzgesagt, siluet, belgesel, cpp-3d, papercraft, explainer ya da pixelcore seçildiyse ve söylenmediyse "Dikey mi yapalım, yatay mı?" diye sor; yumurta ve cop-adam hep dikey. Söylenmeyeni içerikten çıkar; çıkmıyorsa tek
 mesajda sor. Konu serbest bırakıldıysa kendin seç ve nedenini bir cümleyle söyle.
 
 **Önce `py fabrika.py kutu`.** Kaydın klasörü ne yapılacağını söyler:
@@ -30,11 +30,11 @@ dekor. Motorun örnek hikâyesi en iyi başvuru kaynağı.
 ## 4. Taslak ve kontrol
 ```bash
 py fabrika.py render <stil> <ad> --taslak
-py fabrika.py izle taslaklar/deneme/<stil>-<ad>.mp4
-py fabrika.py olc  taslaklar/deneme/<stil>-<ad>.mp4
+py fabrika.py izle taslaklar/<stil>-<ad>.mp4
+py fabrika.py olc  taslaklar/<stil>-<ad>.mp4
 ```
 Ayrıntı: [kontrol.md](kontrol.md). Yalnız anlatımı bozan hataları düzelt; en fazla birkaç tur.
 
 ## 5. Final
-`py fabrika.py render <stil> <ad> --hesap <hesap>` → `ciktilar/<hesap>/<stil>-<ad>.mp4`. Final dosyayı `olc` ile bir daha
+`py fabrika.py render <stil> <ad>` → `ciktilar/<stil>-<ad>.mp4`. Final dosyayı `olc` ile bir daha
 ölç, `ffprobe` ile süre ve çözünürlüğe bak. Teslim mesajı için `AGENTS.md` → "Teslimde".

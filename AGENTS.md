@@ -1,7 +1,7 @@
 # AI Fabrika: ajan rehberi
 
 Bu klasörde çalışan her yapay zekâ ajanı (Claude, Codex, Antigravity/Gemini, başka biri) önce bu dosyayı okur.
-Burası sosyal medya ve YouTube videosu (Reels, Shorts, TikTok, uzun YouTube) üreten bir fabrika: **6 stil = 6 motor**, hepsi
+Burası sosyal medya ve YouTube videosu (Reels, Shorts, TikTok, uzun YouTube) üreten bir fabrika: **10 stil = 10 motor**, hepsi
 `fabrika.py` ile aynı komutlarla çalışır. Kullanıcıyla Türkçe konuş.
 
 ## Gerekenler
@@ -9,7 +9,8 @@ Burası sosyal medya ve YouTube videosu (Reels, Shorts, TikTok, uzun YouTube) ü
 - **Gemini API anahtarı (zorunlu, ücretsiz):** sesler Gemini ile üretilir, taslaklar Gemini'ye izletilir. Anahtar
   https://aistudio.google.com/apikey adresinden alınır. Kendi ses ya da video dosyasını `ses-kutusu/`'na koyan biri anahtarsız da
   video yapabilir, ama taslak izletme yine anahtar ister.
-- Node.js 18+, Python 3.10+, ffmpeg, Google Chrome; yalnız çöp adam için `uv` (https://docs.astral.sh/uv/).
+- Node.js 22+, Python 3.10+, ffmpeg, Google Chrome; yalnız çöp adam için `uv` (https://docs.astral.sh/uv/); yalnız cpp-3d için
+  bir C++20 derleyicisi (clang++ ya da g++; `kontrol` yoksa nasıl kurulacağını yazar, kurmadan önce kullanıcıya sor).
 - İlk kurulum: `py fabrika.py kur` (motor paketleri ve Python paketleri). macOS/Linux'ta `py` yerine `python3`.
 
 ## Gemini anahtarı yoksa (kullanıcıya böyle sun)
@@ -41,6 +42,7 @@ Anahtarı hiçbir zaman ekrana yazdırma, başka dosyaya kopyalama, kullanıcıy
 - **"Birden fazla Gemini anahtarı koyabilir miyim?"** Evet. `Anahtar Gir.cmd` (ya da `py fabrika.py anahtar`) her girilen
   anahtarı listeye ekler. Biri biterse ya da hata verirse araç sıradakine kendisi geçer.
 - **"İkinci anahtar kotamı artırır mı?"** Aynı Google projesindense hayır, kota projeye bağlıdır.
+- **"Karakterler ayrı seslerle konuşabilir mi?"** Çöp adamda evet: her karaktere sabit bir ses ve üslup verilir, seride hep aynı kalır ([rehber/ses.md](rehber/ses.md)).
 - **"Anahtarlarım nerede duruyor?"** Yalnız bu bilgisayardaki `.env` dosyasında; depoya girmez.
 
 ## Fabrikayı güncelle
@@ -64,6 +66,7 @@ Bir komutun başında `[fabrika] GitHub'da N yeni değişiklik var` satırı gö
 | siluet | `motorlar/siluet/SKILL.md`, `motorlar/siluet/STIL_KITABI.md` |
 | cop-adam | `motorlar/cop-adam/.agents/skills/cop-adam-short/SKILL.md` ve tarzın `references/<tarz>-motor-api.md` dosyası |
 | belgesel | `motorlar/belgesel/SKILL.md`, `motorlar/belgesel/STIL_KITABI.md` |
+| cpp-3d, papercraft, explainer, pixelcore | `motorlar/<stil>/SKILL.md` ve onun söylediği `kaynak/` belgeleri |
 
 Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çelişirse kullanıcının kuralları
 (aşağıda) kazanır, sonra motorunki.
@@ -73,14 +76,15 @@ Motorun `SKILL.md`'si o motorun kuralıdır. Bu dosya ile motorun kuralı çeli�
 ```bash
 py fabrika.py kutu                               # ÖNCE: kutuda kayıt var mı, konu sorulacak mı
 py fabrika.py yeni   <stil> <ad>                 # cop-adam: --tarz roblox|minecraft|tarih|gizemli-kasaba --sure 55
-#   para, kurzgesagt, siluet, belgesel: --kadraj dikey|yatay  (kullanıcıya SOR; yumurta ve cop-adam hep dikey, sorma)
+#   yumurta ve cop-adam hep dikey (sorma); diğer bütün stiller: --kadraj dikey|yatay  (kullanıcıya SOR)
+#   explainer --ornek <stil adı>, cpp-3d --ornek <stil no>: sahne o örnekten başlar
 #   -> metni ve hikâye/sahne kodunu motorun SKILL.md'sine göre yaz (olguları kaynaktan doğrula)
 py fabrika.py ses    <stil> <ad> --ses tr-erkek  # ses-kutusu/'nda tek ses ya da video dosyası varsa o kullanılır, boşsa Gemini
-py fabrika.py render <stil> <ad> --taslak        # yarım boy, hızlı -> taslaklar/<hesap>/<stil>-<ad>.mp4
-py fabrika.py izle   taslaklar/deneme/<stil>-<ad>.mp4   # Gemini taslağı izler
-py fabrika.py olc    taslaklar/deneme/<stil>-<ad>.mp4   # ses yüksekliği, yerelde
+py fabrika.py render <stil> <ad> --taslak        # yarım boy, hızlı -> taslaklar/<stil>-<ad>.mp4
+py fabrika.py izle   taslaklar/<stil>-<ad>.mp4   # Gemini taslağı izler
+py fabrika.py olc    taslaklar/<stil>-<ad>.mp4   # ses yüksekliği, yerelde
 #   -> anlatımı bozan hataları düzelt, tekrar taslak
-py fabrika.py render <stil> <ad> --hesap <hesap>  # final -> ciktilar/<hesap>/<stil>-<ad>.mp4
+py fabrika.py render <stil> <ad>  # final -> ciktilar/<stil>-<ad>.mp4
 ```
 
 Ayrıntı: [rehber/is-akisi.md](rehber/is-akisi.md) · Ses: [rehber/ses.md](rehber/ses.md) ·
@@ -90,13 +94,13 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
 
 ## Fabrikanın kuralları (değiştirme, esnetme)
 
-- **6 stil = 6 motor.** Minecraft, Roblox, tarih ve gizemli-kasaba tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
+- **10 stil = 10 motor.** Minecraft, Roblox, tarih ve gizemli-kasaba tarzları çöp adam motorunun içinde kalır, ayrı stil olmaz. Yeni tarzlar
   (örn. futbol) yalnız çöp adam motoruna eklenir, diğer motorlara dokunulmaz.
-- **Klasör düzeni.** Taslaklar yalnız `taslaklar/<hesap>/` altında (kare doğrulamaları `taslaklar/_kareler/`), final videolar
-  yalnız `ciktilar/<hesap>/` altında; ikisi hiç karışmaz, her hesap ayrı klasörde.
+- **Klasör düzeni.** Taslaklar yalnız `taslaklar/` altında (kare doğrulamaları `taslaklar/_kareler/`), final videolar
+  yalnız `ciktilar/` altında; ikisi hiç karışmaz, hesap klasörü açılmaz.
   **Her videonun tek kopyası olur:** `render` videoyu motor klasöründen taşır, motorun `out/` klasöründe ya da çöp
-  adamın `projects/` klasöründe video bırakma, elle kopyalama. Aynı videodan iki dosya olmaz (yer kaplar). Aynı hesap için ikinci klasör
-  açma. Hesap belli değilse `deneme` kullan. Motorların `stories/`, `projects/` klasörleri yalnız üretim alanıdır.
+  adamın `projects/` klasöründe video bırakma, elle kopyalama. Aynı videodan iki dosya olmaz (yer kaplar). Hesap klasörü
+  açma. Motorların `stories/`, `projects/` klasörleri yalnız üretim alanıdır.
 - **Ses Gemini ile üretilir, ses-kutusu istisnası.** `ses-kutusu/` klasöründe **tek** ses ya da video dosyası varsa (videonun yalnız sesi ayrılır) video o sesle yapılır
   (`fabrika.py ses` onu kendisi alır, hikâyenin `voice/kaynak/`'ına taşır). Kutu boşsa ses Gemini ile üretilir. Birden fazla
   dosya varsa hangisi olduğunu kullanıcıya sor. Metni olmayan kayıtta önce konuşmayı yazıya dök: [rehber/ses.md](rehber/ses.md).
@@ -110,9 +114,12 @@ Kayıttan / viral videodan video: [rehber/kayittan-video.md](rehber/kayittan-vid
 - **Ses canlı olur: mimik etiketleri ve üslup zorunlu.** Gemini'ye seslendirme metni verirken metnin içine ses etiketleri
   koy (`<short pause>`, `<breath>`, `<sigh>`, `<whispering>`, `<gasp>`, `<laugh>`…) ve kısa bir `--uslup` (ya da satır
   başına `"uslup"`) ver. Etiketsiz, üslupsuz düz okuma kabul edilmez. Ayrıntı ve etiket listesi: [rehber/ses.md](rehber/ses.md).
+- **Çok sesli çöp adam.** Birden fazla karakter konuşacaksa `replikler.json` yazılır; seride karakterin sesi ve üslubu hep aynı kalır: [rehber/ses.md](rehber/ses.md).
 - **Tek ses sistemi.** Motorların kendi ses araçları yok (Edge TTS, ElevenLabs, motor içi Gemini aracı kaldırıldı). Ses
   yalnız `fabrika.py ses` ile gelir; motor klasöründe ses üretmeye çalışma, yeni ses aracı ekleme.
-- **Kadraj.** yumurta ve cop-adam yalnız dikeydir: soru sorma, üret. para, kurzgesagt, siluet ve belgesel hem yatay hem dikey çıkar:
+- **cpp-3d, papercraft, explainer, pixelcore.** Konuşma yalnız fabrikanın sesiyle; müzik ve efekt bu motorlarınkiyle karışık, videoya uyan seçilir: [rehber/ses.md](rehber/ses.md).
+  Sahneye ses üretmeden bakmak için `render <stil> <ad> --taslak --sure 5`. cpp-3d işlemciyle çizer ve yavaştır: önce kısa denemeyle hızı ölç.
+- **Kadraj.** yumurta ve cop-adam yalnız dikeydir: soru sorma, üret. Diğer bütün stiller hem yatay hem dikey çıkar:
   bunlardan biri kullanılacaksa ve kullanıcı söylemediyse önce **"Dikey mi yapalım, yatay mı?"** diye sor.
 - **Belgesel süresi.** Dikey belgesel **30 saniyeyi geçmez** (araç aşanı yapmaz; metni kısalt, sesi hızlandırma). Yatay belgesel
   uzun YouTube videosudur: 10-15 dakika. Uzun videoda metni kullanıcıya göster, onay almadan ses üretme.

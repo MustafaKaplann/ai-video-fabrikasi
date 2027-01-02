@@ -40,7 +40,8 @@ def anahtarla_iste(url, govde):
     sys.exit('Gemini şu an cevap vermiyor (dakikalık sınır ya da sunucu yoğunluğu). Bir süre sonra tekrar dene.')
 
 def seslendir(metin, cikti, ses, uslup=None, model=MODEL):
-    vid = ses_kimligi(ses)
+    vid = ses_kimligi(ses); sabit = AYAR.get(ses, {}).get('uslup') if not ses.startswith('_') else None
+    uslup = '; '.join(x for x in (sabit, uslup) if x) or None      # karakterin sabit üslubu her videoda aynı kalır
     parca = {'type': 'text', 'text': metin.strip()}
     if uslup: parca['annotations'] = [{'type': 'speech_metadata', 'style': uslup}]
     govde = {'model': model, 'input': [{'type': 'user_input', 'content': [parca]}],

@@ -1,6 +1,6 @@
 # 🎬 AI Video Fabrikası
 
-**Yapay zekâ ajanına söyle, videoyu fabrika yapsın.** Altı animasyon stili, tek komut satırı, Gemini sesleri.
+**Yapay zekâ ajanına söyle, videoyu fabrika yapsın.** On animasyon stili, tek komut satırı, Gemini sesleri.
 Konuyu sen verirsin; ajan senaryoyu yazar, sesi ürettirir, videoyu çizer, taslağı Gemini'ye izletip düzeltir.
 
 | Stil | Ne yapar | Kadraj |
@@ -11,12 +11,16 @@ Konuyu sen verirsin; ajan senaryoyu yazar, sesi ürettirir, videoyu çizer, tasl
 | 🌑 **siluet** | Silüet karakterlerle "ya şöyle olsaydı?" ve gerilim | dikey / yatay |
 | ✏️ **cop-adam** | Çöp adam Shorts; içinde roblox, minecraft, tarih ve gizemli-kasaba tarzları | dikey |
 | 🎞️ **belgesel** | Karanlık iş ve tarih belgeseli: 30 saniyelik Shorts ya da 10-15 dakikalık YouTube videosu | dikey / yatay |
+| 📱 **explainer** | Uygulama ve ürün tanıtımı, anlatım videosu; 133 hazır görünüm | dikey / yatay |
+| 🏡 **papercraft** | Katlanarak yükselen kâğıt maket dünya: ev, mahalle, şehir | dikey / yatay |
+| 👾 **pixelcore** | Işıklı, katmanlı piksel sanatı; oyun havası | dikey / yatay |
+| 💡 **cpp-3d** | C++ ile çizilen, sinema havasında 3B; 630 hazır görünüm | dikey / yatay |
 
 ## 🚀 Kurulum
 
-**Gerekenler:** [Python 3.10+](https://www.python.org/downloads/), [Node.js 18+](https://nodejs.org/),
+**Gerekenler:** [Python 3.10+](https://www.python.org/downloads/), [Node.js 22+](https://nodejs.org/),
 [ffmpeg](https://ffmpeg.org/download.html), [Google Chrome](https://www.google.com/chrome/), [Git](https://git-scm.com/downloads)
-(çöp adam için ayrıca [uv](https://docs.astral.sh/uv/)).
+(çöp adam için ayrıca [uv](https://docs.astral.sh/uv/); cpp-3d için bir C++ derleyicisi, Windows'ta `winget install BrechtSanders.WinLibs.POSIX.UCRT`).
 
 ```bash
 git clone https://github.com/MustafaKaplann/ai-video-fabrikasi.git AI-Fabrika
@@ -46,7 +50,8 @@ Ajan [`AGENTS.md`](AGENTS.md)'deki rehberi izler: senaryo → ses → taslak →
 
 - 🎙️ **Kendi sesin:** ses dosyanı ya da bir videoyu `ses-kutusu/kendi-sesim/` klasörüne koy (videonun yalnız sesi alınır); ajan konuyu sorar, video o sesle yapılır, ses hızlandırılmaz. Kutu boşsa ses Gemini'den gelir.
 - 🔥 **Viral videodan:** konu vermene gerek yok. Videoyu ya da sesini `ses-kutusu/viral/` klasörüne koy; ajan inceler, klipte ne oluyorsa onu kendi sesiyle canlandırır; hikâyeyi değiştirmez; küfür varsa ses kalır, yalnız altyazı yıldızlanır. İstersen benzer, özgün bir senaryo yazar.
-- 📁 **Taslaklar** `taslaklar/<hesap>/`, **final videolar** `ciktilar/<hesap>/` klasörüne gider; her videonun tek kopyası olur.
+- 🎭 **Çok sesli çöp adam:** her karakter kendi sesiyle konuşur, seri boyunca sesi aynı kalır.
+- 📁 **Taslaklar** `taslaklar/`, **final videolar** `ciktilar/` klasörüne gider; her videonun tek kopyası olur.
 
 <details>
 <summary><b>Komutları elle çalıştırmak</b></summary>
@@ -57,17 +62,18 @@ py fabrika.py kutu                                      # ses kutusunda ne var
 py fabrika.py sesler                                    # hazır sesler
 py fabrika.py yeni   kurzgesagt kara-delik --kadraj dikey
 py fabrika.py ses    kurzgesagt kara-delik --ses tr-kadin --uslup "merakli, akici"
-py fabrika.py render kurzgesagt kara-delik --taslak     # final için --taslak'ı kaldır; --hesap <ad>
-py fabrika.py izle   taslaklar/deneme/kurzgesagt-kara-delik.mp4   # Gemini taslağı izler
-py fabrika.py olc    taslaklar/deneme/kurzgesagt-kara-delik.mp4   # ses yüksekliği, yerelde
+py fabrika.py render kurzgesagt kara-delik --taslak     # final için --taslak'ı kaldır
+py fabrika.py izle   taslaklar/kurzgesagt-kara-delik.mp4   # Gemini taslağı izler
+py fabrika.py olc    taslaklar/kurzgesagt-kara-delik.mp4   # ses yüksekliği, yerelde
 ```
 
 | Stil | Metin nereye yazılır |
 |---|---|
 | yumurta | `motorlar/yumurta/stories/<ad>/voice/script.txt` |
 | para, kurzgesagt, siluet | `motorlar/<stil>/stories/<ad>/voice/satirlar.json` |
-| cop-adam | `motorlar/cop-adam/projects/<ad>/script.txt` |
+| cop-adam | `motorlar/cop-adam/projects/<ad>/script.txt`; çok sesli ise `replikler.json` |
 | belgesel | `motorlar/belgesel/stories/<ad>/hikaye.json` (metin ve sahneler birlikte) |
+| explainer, papercraft, pixelcore, cpp-3d | `motorlar/<stil>/stories/<ad>/hikaye.json`; sahne kodu `sahne/` altında |
 
 Sesler: `tr-erkek`, `tr-kadin`, `en-kadin`, `en-erkek`; bütün Gemini sesleri [`gemini-sesleri.md`](gemini-sesleri.md).
 Metne `<sigh>`, `<whispering>`, `<short pause>` gibi ses etiketleri yazılabilir: [`rehber/ses.md`](rehber/ses.md).
@@ -91,6 +97,8 @@ ZIP olarak indirdiysen de çalışır: ilk `guncelle` kopyayı GitHub'a bağlar.
 Motorlar MIT lisanslı açık kaynak projelerden alındı ve fabrikaya uyarlandı:
 [kodlaciz/yumurta-stili](https://github.com/kodlaciz/yumurta-stili), [para-stili](https://github.com/kodlaciz/para-stili),
 [kurzgesagt-stili](https://github.com/kodlaciz/kurzgesagt-stili), [siluet-stili](https://github.com/kodlaciz/siluet-stili),
-[fornhere/cop-adam-short](https://github.com/fornhere/cop-adam-short). Her motorun lisansı kendi klasöründe.
+[fornhere/cop-adam-short](https://github.com/fornhere/cop-adam-short),
+[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video), [xikhar/papercraft](https://github.com/xikhar/papercraft),
+[xikhar/pixelcore](https://github.com/xikhar/pixelcore), [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles). Her motorun lisansı kendi klasöründe.
 
 ⚠️ Yapay zekâ sesi kullanan videolarda Instagram ve TikTok'un yapay zekâ etiketini açmayı unutma.

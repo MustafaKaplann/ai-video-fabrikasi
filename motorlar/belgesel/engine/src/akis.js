@@ -5,7 +5,7 @@ export const PALET = { kizil: { ton: 0 }, altin: { ton: .20 }, zehir: { ton: 1.3
 const sade = w => w.toLocaleLowerCase('tr').replace(/['’`].*$/, '').replace(/[^\p{L}\p{N}]/gu, '');
 export class Akis {
   constructor({ hikaye, zaman, ozel, DIKEY, W, H }) {
-    this.FPS = 30; this.DUR = zaman.DUR; this.D = DIKEY; this.canli = new Map(); this.tipler = { ...TIPLER, ...(ozel.TIPLER || {}) };
+    this.FPS = hikaye.fps || 30; this.DUR = zaman.DUR; this.D = DIKEY; this.canli = new Map(); this.tipler = { ...TIPLER, ...(ozel.TIPLER || {}) };
     const dil = hikaye.yerel?.kod || 'tr-TR', bolumAdi = hikaye.yerel?.bolum || 'BÖLÜM'; let palet = hikaye.palet || 'kizil', bolumNo = 0, sayac = {};
     if (hikaye.planlar.length !== zaman.planlar.length) throw new Error('hikaye.json ile voice/zaman.json uyuşmuyor: `ses` komutunu yeniden çalıştır');
     this.planlar = hikaye.planlar.map((p, no) => {

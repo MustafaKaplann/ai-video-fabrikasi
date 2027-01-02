@@ -39,7 +39,39 @@ Bütün sesler (2150 ses, 54 dil): `gemini-sesleri.md` / `.csv`. `--ses` doğrud
 | yumurta | `voice/script.txt` | `ham.wav` → Whisper kelime saatleri → boşluk kısaltma → `voice.wav`, `words.json`, `env.json` (dudak) |
 | para, kurzgesagt, siluet | `voice/satirlar.json` (`id`, `kim`, `text`) | `voice/satir/<id>.wav`. Konuşmacıya göre ses: `--kim anlatici=tr-erkek,sen=tr-kadin` |
 | belgesel | `hikaye.json` planlarındaki `metin` | ~130 kelimelik parçalar `voice/parca/`, kelime saatleri `voice/zaman.json`. Kota biterse aynı komut kaldığı yerden sürer |
+| cpp-3d, papercraft, explainer, pixelcore | `hikaye.json` planlarındaki `metin`, `muzik`, `efekt` | belgeselin ses hattı: `voice/zaman.json`, bitmiş karışım `audio/mix.wav`, sahnenin okuduğu zamanlar `sahne/zaman.js` ya da `zaman.hpp`. Konuşma yalnız fabrikanın; müzik ve efekt karışık (aşağıda) |
 | cop-adam | `script.txt` | `voice/voice.wav` → `assets/voice.mp3`, `captions.json`, `captions.js` |
+
+## Çok sesli çöp adam (her karakter kendi sesiyle)
+Projeye `script.txt` yerine `replikler.json` yaz; `py fabrika.py ses cop-adam <ad>` gerisini yapar:
+`[{"kim": "ev-sahibi", "text": "<sigh> Olmaz öyle şey."}, {"kim": "emlakci", "text": "Olur!", "bosluk": 0.1}]`
+- `kim`, `ortak/sesler.json` ya da `ortak/yerel.json` içindeki bir ses ayarıdır ve `"uslup"` alanı zorunludur. Kullanıcının kendi karakterlerini `ortak/yerel.json`'a yaz
+  (yoksa oluştur; depoya girmez, güncelleme dokunmaz): `{"sesler": {"ev-sahibi": {"ses": "Algenib", "dil": "tr", "uslup": "huysuz, tok sesli yaşlı adam; orta tempo", "tarif": "ev sahibi"}}}`.
+  Ses adları: `gemini-sesleri.md`. Kadroyu önce kısa bir denemeyle kullanıcıya dinlet, onaylayınca değiştirme. Karakterin sesi ve üslubu **hiçbir bölümde değişmez**;
+  duyguyu replikteki ses etiketleriyle ver. `"referans"`: onaylanmış kaydın yolu; ses belirgin saparsa araç üç kayıt daha okutup en yakınını seçer, yine sapıksa uyarır.
+- `"ic": true`: karakter içinden konuşur; aynı ses hafif yankıyla çıkar, sahnede ağzı oynamaz (`KONUSMA` içinde de `ic` yazar).
+- `"altyazi"`: altyazıda görünecek yazı (aynı kelime sayısı). Küfür seste kalır, altyazıda yıldızlanır: `"S*****..."`.
+- Karakterin bütün replikleri tek istekte okutulup bölünür: ayrı isteklerde aynı ses başka biri gibi çıkabiliyor.
+- Çıktı: `voice/voice.wav`, `script.txt` (altyazı için) ve `konusma.js` (`KONUSMA`: kim, bas, son; sahnede konuşanı oynatmak için).
+- Kısa videoda en çok 3 konuşan. `ses-kutusu/`'nda dosya varsa yine o kullanılır.
+
+## cpp-3d, papercraft, explainer, pixelcore: müzik ve efekt karışımı
+cpp-3d, papercraft, explainer ve pixelcore videolarında fabrikanın müziği ile dört reponun müzik ve efektleri birlikte kullanılır. Hepsi her motorda çalışır; motorun adına değil videonun havasına bak.
+Bütün müzikler aynı akorları ve aynı tempoyu (96 vuruş) çalar, bu yüzden her karışım uyumludur. Adlar: `py ortak/repo_ses.py liste`.
+
+| Videonun havası | Müzik | Efekt |
+|---|---|---|
+| Uygulama, ürün tanıtımı | `explainer:bento_warm` + `papercraft:arp`; hareketliyse `pixelcore:davul` | `explainer:pop`, `click`, `whoosh`, `chime` |
+| Ev, mahalle, sıcak hikâye | `umut` + `papercraft:piyano` | `papercraft:ac-orta`, `adim-ahsap`, `cpp:tahta`; `ortam`: `ruzgar` |
+| Sinema, gösterişli mekân | `cpp:yayli` + `cpp:telli`; doruk için `cpp:davul` | `explainer:riser`, `sub_drop`, `cpp:altin` |
+| Teknoloji, veri | `explainer:cyber_grid` + `pixelcore:bas` | `explainer:data_tick`, `radar_ping` |
+| Oyun, nostalji | `pixelcore:arpej` + `bas` + `davul` | `pixelcore:pickup`, `jump`, `ui_select` |
+| Gerilim, uyarı | `gerilim` + `cpp:davul` | `vurus`, `gok`, `explainer:glitch` |
+
+- Bir planda en çok bir fabrika müziği (`sakin`, `umut`, `karanlik`, `gerilim`) ve üstüne 1-2 katman; konuşmalı planda daha az. Katman yüksekliği `{"ad": ..., "g": 0.6}`.
+- Yalnız repo müziği olan planın akorları umutludur; koyusu için plana `"hava": "karanlik"` yaz.
+- Müzik ya da efekt değişince `py fabrika.py ses` yeniden çalıştırılır; metin aynıysa konuşma yeniden üretilmez.
+- Repo sesleri başlıksız Chrome'da birkaç saniyede üretilir; konuşma buradan hiç geçmez.
 
 ## Mimik ve duygu: sesi canlandır (zorunlu adım)
 Düz okunan ses videoyu öldürür. Her seslendirmede **iki araç birlikte** kullanılır:

@@ -1,4 +1,4 @@
-# fabrika.py — AI Fabrika: altı video motorunu tek komuttan çalıştırır.
+# fabrika.py — AI Fabrika: on video motorunu tek komuttan çalıştırır.
 #
 #   py fabrika.py stiller                          motorları ve çöp adamın iç tarzlarını listeler
 #   py fabrika.py sesler                           motora bağlı Gemini seslerini listeler
@@ -7,7 +7,8 @@
 #   py fabrika.py ses    <stil> <ad> --dosya kendi_sesim.wav      (Gemini yerine hazır ses; hızı değiştirilmez)
 #     --dosya verilmezse ses-kutusu/kendi-sesim/ ve ses-kutusu/viral/ klasörlerine bakılır: tek ses ya da video varsa onun sesi kullanılır; boşsa Gemini.
 #   py fabrika.py kutu                             ses kutusunda ne var, ona göre ne yapılmalı (konu sorulur mu)
-#   py fabrika.py render <stil> <ad> [--taslak] [--hesap deneme]   taslak -> taslaklar/<hesap>/, final -> ciktilar/<hesap>/
+#   py fabrika.py render <stil> <ad> [--taslak]   taslak -> taslaklar/, final -> ciktilar/
+#     cpp-3d, papercraft, explainer, pixelcore: --sure 5 ile sessiz kısa deneme (ses üretmeden sahneye bakmak için)
 #   py fabrika.py kur                              ilk kurulum: motor paketleri (npm) ve Python paketleri
 #   py fabrika.py anahtar [--yapistir]             Gemini API anahtarı ekler (gizli sorar; --yapistir: standart girdiden)
 #     Birden fazla anahtar eklenebilir; biri biterse ya da hata verirse sıradakine geçilir. --liste: durumları, --sil N: N. anahtarı siler
@@ -18,7 +19,7 @@
 #   py fabrika.py guncelle [--kontrol]            GitHub'daki fabrikanın yeni sürümünü alır (hikâyelere, çıktılara, .env'e dokunmaz)
 #
 # Motorlar motorlar/<stil>/ altında, kendi hâlleriyle durur; her motorun SKILL.md'si o motorun kuralıdır.
-# Taslaklar taslaklar/<hesap>/<stil>-<ad>.mp4, final videolar ciktilar/<hesap>/<stil>-<ad>.mp4 olarak taşınır;
+# Taslaklar taslaklar/<stil>-<ad>.mp4, final videolar ciktilar/<stil>-<ad>.mp4 olarak taşınır;
 # motor klasöründe kopyası kalmaz (aynı videodan iki tane olmaz).
 import os, sys, json, shutil, argparse, subprocess
 from pathlib import Path
@@ -33,6 +34,7 @@ SESLER = json.load(open(ORTAK / 'sesler.json', encoding='utf-8'))
 YEREL = json.load(open(ORTAK / 'yerel.json', encoding='utf-8')) if (ORTAK / 'yerel.json').exists() else {}   # bu bilgisayara özel ek diller ve sesler
 SESLER.update(YEREL.get('sesler', {}))
 
+sys.path.insert(0, str(ORTAK)); import ek_motor as EK
 STILLER = {
     'yumurta':    {'tur': 'kelime', 'ad': 'Yumurta kafalı karakterler, 3B dünya (dikey Shorts)'},
     'para':       {'tur': 'satir',  'ad': 'Para hikâyesi, kâğıt kukla kartlar (yatay)'},
@@ -40,6 +42,7 @@ STILLER = {
     'siluet':     {'tur': 'satir',  'ad': 'Silüet çöp adamlar, katmanlı 3B dünya, "What If" (yatay)'},
     'cop-adam':   {'tur': 'cop',    'ad': 'Çöp adam Shorts; iç tarzlar: cop-adam, roblox, minecraft, tarih, gizemli-kasaba'},
     'belgesel':   {'tur': 'plan',   'ad': 'Karanlık belgesel; dikey Shorts (en çok 30 sn) ya da yatay YouTube (10-15 dk)'},
+    **{s: {'tur': 'ek', 'ad': f'{ad} (dikey ya da yatay)'} for s, ad in EK.MOTORLAR.items()},
 }
 COP_TARZLAR = ['cop-adam', 'roblox', 'minecraft', 'tarih', 'gizemli-kasaba']
 SES_KUTUSU = KOK / 'ses-kutusu'
@@ -87,7 +90,7 @@ def k_sesler(a):
         if not s.startswith('_'): print(f'{s:<9} {v["ses"]:<22} {v["tarif"]}')
 
 
-YATAY_MOTORLAR = ('para', 'kurzgesagt', 'siluet', 'belgesel')   # hem yatay hem dikey çıkar; hangisi olacağını kullanıcıya SOR
+YATAY_MOTORLAR = ('para', 'kurzgesagt', 'siluet', 'belgesel', *EK.MOTORLAR)   # hem yatay hem dikey çıkar; hangisi olacağını kullanıcıya SOR
 
 
 def kadraj_oku(stil, d):
@@ -107,6 +110,7 @@ def k_yeni(a):
         if tarz not in COP_TARZLAR: sys.exit(f'Bilinmeyen tarz: {tarz}. Seçenekler: {", ".join(COP_TARZLAR)}')
         return calistir(['node', '.agents/skills/cop-adam-short/scripts/new-short.mjs', a.ad, a.sure, '--style', tarz], m)
     if a.stil == 'belgesel': return yeni_belgesel(a, m, d)
+    if a.stil in EK.MOTORLAR: return EK.yeni(a.stil, d, a.kadraj, a.ornek)
     sablon = {'para': '_sablon', 'kurzgesagt': '_deneme'}.get(a.stil)
     if sablon: shutil.copytree(m / 'stories' / sablon, d)
     (d / 'voice').mkdir(parents=True, exist_ok=True)
@@ -164,7 +168,7 @@ def k_kutu(a):
 def k_ses(a):
     m, d = hikaye(a.stil, a.ad)
     if not d.exists(): sys.exit(f'Hikâye yok: {d}  (önce: py fabrika.py yeni {a.stil} {a.ad})')
-    a.ses = a.ses or (json.load(open(d / 'hikaye.json', encoding='utf-8')).get('yerel', {}).get('ses') if a.stil == 'belgesel' else None) or 'tr-erkek'
+    a.ses = a.ses or (json.load(open(d / 'hikaye.json', encoding='utf-8')).get('yerel', {}).get('ses') if a.stil == 'belgesel' or a.stil in EK.MOTORLAR else None) or 'tr-erkek'
     gs = [py(), ORTAK / 'gemini_ses.py']
     ek = ['--ses', a.ses] + (['--uslup', a.uslup] if a.uslup else [])
     tur = STILLER[a.stil]['tur']
@@ -184,6 +188,7 @@ def k_ses(a):
         a.dosya = str(yeni)
     if a.dosya: return hazir_ses(a, m, d, tur)
     if tur == 'plan': return calistir([py(), ORTAK / 'plan_ses.py', d, '--kadraj', kadraj_oku(a.stil, d)] + ek, KOK)
+    if tur == 'ek': calistir([py(), ORTAK / 'plan_ses.py', d, '--serbest', '--kadraj', kadraj_oku(a.stil, d)] + ek, KOK); return EK.ses_sonrasi(d)
     if tur == 'satir':
         calistir(gs + [d / 'voice' / 'satirlar.json', d / 'voice' / 'satir', '--satirlar'] + ek + (['--kim', a.kim] if a.kim else []), KOK)
         print('Satır sesleri hazır. Planların süresini gerçek seslere göre ayarla, sonra render.')
@@ -197,7 +202,8 @@ def k_ses(a):
         print('voice.wav, words.json ve env.json hazır. İlk kelimenin süresine bak (uzunsa model fazladan konuşmuştur).')
     else:
         s = d / 'voice'; s.mkdir(exist_ok=True)
-        calistir(gs + [d / 'script.txt', s / 'voice.wav'] + ek, KOK)
+        if (d / 'replikler.json').exists(): calistir([py(), ORTAK / 'replik_ses.py', d], KOK)   # çok sesli: her karakter kendi sesiyle
+        else: calistir(gs + [d / 'script.txt', s / 'voice.wav'] + ek, KOK)
         calistir(['node', '.agents/skills/cop-adam-short/scripts/ses-hizala.mjs', '--project', f'projects/{a.ad}',
                   '--custom-audio', s / 'voice.wav', '--script', temiz_metin(d)], m)
         print('assets/voice.mp3 ve altyazılar hazır.')
@@ -214,6 +220,7 @@ def hazir_ses(a, m, d, tur):
     if not src.exists(): sys.exit(f'Ses dosyası yok: {src}')
     if src.suffix.lower() in VIDEO_UZANTI: src = videodan_ses(src, d)
     if tur == 'plan': return calistir([py(), ORTAK / 'plan_ses.py', d, '--kadraj', kadraj_oku(a.stil, d), '--dosya', src], KOK)
+    if tur == 'ek': calistir([py(), ORTAK / 'plan_ses.py', d, '--serbest', '--kadraj', kadraj_oku(a.stil, d), '--dosya', src], KOK); return EK.ses_sonrasi(d)
     dil = {'tr': 'turkish', 'en': 'english'}[a.dil]
     if tur == 'kelime':
         v = d / 'voice'; v.mkdir(exist_ok=True)
@@ -250,6 +257,12 @@ def satir_bol(src, d, dil):
     print(f'{len(satirlar)} satır kesildi: voice/satir/. Hız değiştirilmedi; satır araları motorun zamanlamasına göre yeniden kurulur.')
 
 
+def paket_yeri(st):
+    # motorun npm paketlerinin klasörü; pixelcore ve cpp-3d paket istemez, papercraft explainer'ın tarayıcı paketini kullanır
+    if st in EK.MOTORLAR: return EK.kaynak(st) if st == 'explainer' else None
+    return motor(st) if st == 'cop-adam' else motor(st) / 'engine'
+
+
 def k_kontrol(a):
     sorun = 0
     def yaz(ok, ad, not_=''):
@@ -258,7 +271,7 @@ def k_kontrol(a):
         try: r = subprocess.run([arac, arg], capture_output=True, text=True); yaz(r.returncode == 0, arac, r.stdout.splitlines()[0][:60])
         except FileNotFoundError: yaz(False, arac, 'kurulu değil')
     for st in STILLER:
-        e = motor(st) if st == 'cop-adam' else motor(st) / 'engine'
+        if not (e := paket_yeri(st)): continue
         yaz((e / 'node_modules').exists(), f'{st} paketleri', '' if (e / 'node_modules').exists() else f'cd "{e}" && npm ci --ignore-scripts')
     try: import numpy; yaz(True, 'python numpy', numpy.__version__)
     except ImportError: yaz(False, 'python numpy', 'pip install numpy')
@@ -267,8 +280,9 @@ def k_kontrol(a):
     try: import torch, transformers, librosa; yaz(True, 'whisper (torch/transformers)', 'yumurta, belgesel ve ses-kutusu satır bölme')
     except ImportError: yaz(False, 'whisper (torch/transformers)', 'py fabrika.py kur')
     krom = [os.environ.get('CHROME_PATH', ''), 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome']
-    yaz(any(c and Path(c).exists() for c in krom), 'Google Chrome', 'yumurta, para, kurzgesagt, siluet, belgesel render için' if any(c and Path(c).exists() for c in krom) else 'kur ya da yolunu CHROME_PATH ile ver')
+    yaz(any(c and Path(c).exists() for c in krom), 'Google Chrome', 'çöp adam ve cpp-3d dışındaki motorların render\'ı için' if any(c and Path(c).exists() for c in krom) else 'kur ya da yolunu CHROME_PATH ile ver')
     yaz(shutil.which('uvx') is not None, 'uv (uvx)', 'yalnız cop-adam altyazı hizalaması için' if shutil.which('uvx') else 'yalnız cop-adam için: https://docs.astral.sh/uv/')
+    print(f'{"tamam" if EK.derleyici() else "yok":<6} {"C++ derleyicisi":<28} ' + (EK.derleyici() or 'isteğe bağlı, yalnız cpp-3d için: ' + EK.DERLEYICI_YOK.split('kur: ')[1]))
     yaz(bool(ANAHTAR.oku()), 'Gemini API anahtarı', f'{len(ANAHTAR.hepsi())} adet (değer yazdırılmaz)' if ANAHTAR.oku() else f'yok: {ANAHTAR.ALMA} adresinden al, sonra: py fabrika.py anahtar')
     print('Hazır.' if not sorun else f'{sorun} eksik var.')
 
@@ -326,7 +340,7 @@ def k_anahtar(a):
 
 def k_kur(a):
     for st in STILLER:
-        e = motor(st) if st == 'cop-adam' else motor(st) / 'engine'
+        if not (e := paket_yeri(st)): continue
         if (e / 'node_modules').exists(): print(f'{st}: paketler zaten kurulu'); continue
         calistir(['npm', 'ci', '--ignore-scripts'], e)
     calistir(['npx', 'hyperframes', 'browser', 'ensure'], motor('cop-adam'))   # çöp adamın render tarayıcısı
@@ -337,10 +351,11 @@ def k_kur(a):
 def k_render(a):
     m, d = hikaye(a.stil, a.ad)
     if not d.exists(): sys.exit(f'Hikâye yok: {d}')
-    # taslaklar ayrı klasörde (taslaklar/<hesap>/), finaller ayrı (ciktilar/<hesap>/)
+    # taslaklar ayrı klasörde (taslaklar/), finaller ayrı (ciktilar/)
     hedef = KOK / ('taslaklar' if a.taslak else 'ciktilar') / a.hesap; hedef.mkdir(parents=True, exist_ok=True)
     son = hedef / f'{a.stil}-{a.ad}.mp4'
-    if a.stil == 'belgesel':
+    if a.stil in EK.MOTORLAR: kaynak = EK.ciz(a.stil, a.ad, d, a.taslak, kadraj_oku(a.stil, d), a.sure)
+    elif a.stil == 'belgesel':
         e = m / 'engine'; kd = kadraj_oku(a.stil, d); z = d / 'voice' / 'zaman.json'
         if not z.exists(): sys.exit(f'Ses yok: önce py fabrika.py ses belgesel {a.ad}')
         sure = json.load(open(z, encoding='utf-8'))['DUR']
@@ -432,7 +447,7 @@ def main():
     alt = p.add_subparsers(dest='komut', required=True)
     alt.add_parser('stiller').set_defaults(f=k_stiller)
     alt.add_parser('sesler').set_defaults(f=k_sesler)
-    y = alt.add_parser('yeni'); y.add_argument('stil'); y.add_argument('ad'); y.add_argument('--tarz'); y.add_argument('--sure', default='60'); y.add_argument('--kadraj', choices=['dikey', 'yatay'], help='yalnız para, kurzgesagt, siluet, belgesel: kullanıcıya sorulur'); y.add_argument('--dil', help='yalnız belgesel'); y.add_argument('--kaynak', help='yalnız belgesel: planları bu hikâyeden kopyala'); y.set_defaults(f=k_yeni)
+    y = alt.add_parser('yeni'); y.add_argument('stil'); y.add_argument('ad'); y.add_argument('--tarz'); y.add_argument('--sure', default='60'); y.add_argument('--kadraj', choices=['dikey', 'yatay'], help='yumurta ve cop-adam dışında: kullanıcıya sorulur'); y.add_argument('--ornek', help='explainer stil adı ya da cpp-3d stil numarası: sahne bundan başlar'); y.add_argument('--dil', help='yalnız belgesel'); y.add_argument('--kaynak', help='yalnız belgesel: planları bu hikâyeden kopyala'); y.set_defaults(f=k_yeni)
     s = alt.add_parser('ses'); s.add_argument('stil'); s.add_argument('ad'); s.add_argument('--ses', help='varsayılan: tr-erkek')
     s.add_argument('--uslup'); s.add_argument('--kim'); s.add_argument('--dosya'); s.add_argument('--gemini', action='store_true', help='ses-kutusu\'nu yok say'); s.add_argument('--dil', default='tr', choices=['tr', 'en'])
     s.set_defaults(f=k_ses)
@@ -444,7 +459,7 @@ def main():
     i = alt.add_parser('izle'); i.add_argument('video'); i.add_argument('--soru'); i.set_defaults(f=k_izle)
     kr = alt.add_parser('kare'); kr.add_argument('video'); kr.add_argument('an', type=float); kr.add_argument('--cevre', type=float, default=0); kr.set_defaults(f=k_kare)
     r = alt.add_parser('render'); r.add_argument('stil'); r.add_argument('ad'); r.add_argument('--taslak', action='store_true')
-    r.add_argument('--hesap', default='deneme'); r.set_defaults(f=k_render)
+    r.add_argument('--hesap', default=''); r.add_argument('--sure', type=float, help='yalnız cpp-3d, papercraft, explainer, pixelcore: sessiz kısa deneme (sn)'); r.set_defaults(f=k_render)
     g = alt.add_parser('guncelle', help='GitHub\'daki yeni sürümü alır'); g.add_argument('--kontrol', action='store_true', help='yalnız bak, alma'); g.set_defaults(f=k_guncelle)
     a = p.parse_args()
     if a.komut != 'guncelle': guncelleme_haberi()

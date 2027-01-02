@@ -9,7 +9,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent)); from etiket import kel
 AZAMI_DIKEY = 30.0                # kural: dikey (Shorts) video 30 saniyeyi geçmez
 UZUN = (600, 900)                 # yatay (YouTube) hedefi: 10-15 dakika
 PARCA = 130
-p = argparse.ArgumentParser(); p.add_argument('hikaye'); p.add_argument('--kadraj', default='yatay'); p.add_argument('--ses', default='tr-erkek'); p.add_argument('--uslup'); p.add_argument('--dosya'); a = p.parse_args()
+p = argparse.ArgumentParser(); p.add_argument('hikaye'); p.add_argument('--kadraj', default='yatay'); p.add_argument('--ses', default='tr-erkek'); p.add_argument('--uslup'); p.add_argument('--dosya'); p.add_argument('--serbest', action='store_true', help='süre sınırı yok (cpp-3d, papercraft, explainer, pixelcore)'); a = p.parse_args()
+if a.serbest: AZAMI_DIKEY = 600.0; UZUN = (0, 1e9)
 S = Path(a.hikaye).resolve(); H = json.load(open(S / 'hikaye.json', encoding='utf-8')); P = H['planlar']; V = S / 'voice'; (V / 'parca').mkdir(parents=True, exist_ok=True); Y = H.get('yerel') or {}; dil = Y.get('whisper', 'turkish')
 if not P: sys.exit('hikaye.json boş: önce planları yaz.')
 n = [len(kelimeler(q.get('metin') or '')) for q in P]; sessiz = [float(q.get('sure', 7 if q['tip'] == 'bolum' else 3)) if not k else 0 for q, k in zip(P, n)]; top = sum(n); hiz = Y.get('hiz', 1.9); a.uslup = a.uslup or H.get('uslup')
