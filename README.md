@@ -91,6 +91,7 @@ py fabrika.py guncelle
 GitHub'daki yeni sürüm kendi kopyana gelir. Hikâyelerin, videoların, ses kutun ve anahtarın olduğu gibi kalır.
 Yeni sürüm çıktığında fabrika bunu komutların başında kendisi haber verir (günde en çok bir kez bakar).
 ZIP olarak indirdiysen de çalışır: ilk `guncelle` kopyayı GitHub'a bağlar.
+Eski bir kopyada "GitHub'a ulaşılamadı" derse (2 Ocak 2027 güncellemesi büyük, yaklaşık 65 MB) bir kez `git pull --rebase --autostash origin main` çalıştır.
 
 ## 📜 Lisans ve teşekkür
 

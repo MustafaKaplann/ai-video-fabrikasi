@@ -390,10 +390,10 @@ def git(*x, zaman=None):
     return subprocess.run(['git', *x], cwd=KOK, capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=zaman)
 
 
-def geride():
+def geride(zaman=15):
     # GitHub'daki fabrikada olup bu kopyada olmayan değişikliklerin sayısı (ağ yoksa None)
     try:
-        if git('fetch', '-q', 'origin', DAL, zaman=15).returncode: return None
+        if git('fetch', '-q', 'origin', DAL, zaman=zaman).returncode: return None
         r = git('rev-list', '--count', f'HEAD..origin/{DAL}')
         return int(r.stdout.strip()) if r.returncode == 0 else None
     except Exception: return None
@@ -424,7 +424,7 @@ def k_guncelle(a):
             git('stash', 'push', '-q', '-m', 'guncelle-oncesi-zip-farklari')
             print('ZIP kopyasındaki eski dosyalar yeni sürümle değiştirildi (eski hâlleri: git stash list).')
         print('Fabrika en son sürümde. Paketler değişmiş olabilir: py fabrika.py kur'); return
-    n = geride()
+    n = geride(900)     # büyük güncelleme yavaş internette dakikalar sürebilir
     if n is None: sys.exit('GitHub\'a ulaşılamadı; internet bağlantısını kontrol et.')
     if n == 0: print('Fabrika güncel: GitHub\'da yeni değişiklik yok.'); return
     print(f'GitHub\'da {n} yeni değişiklik:'); print(git('log', '--oneline', f'HEAD..origin/{DAL}').stdout)
