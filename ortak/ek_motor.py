@@ -129,7 +129,8 @@ def ciz_cpp(d, g, en, boy, fps, kare, taslak, cikti):
     if not f.exists(): sys.exit(f'{f} yok: önce filmini yaz (motorlar/cpp-3d/SKILL.md). Örneğin görünüşü: {s / "reference.webp"}')
     if not cxx: sys.exit(DERLEYICI_YOK)
     film = g / ('film.exe' if os.name == 'nt' else 'film')
-    win = ['-static', '-include', ORTAK / 'cpp_ikili.hpp'] if os.name == 'nt' else []     # kareler bozulmasın: stdout ikili kipte
+    # Windows: stdout ikili kipte (kareler bozulmasın); AVX kapalı (GCC orada yığını 32 bayta hizalamıyor, program çöküyor); yığın Linux'taki gibi geniş
+    win = ['-static', '-include', ORTAK / 'cpp_ikili.hpp', '-mno-avx'] + (['-Wl,--stack,16777216'] if 'g++' in Path(cxx).name.lower().replace('clang++', '') else []) if os.name == 'nt' else []
     kos([cxx, '-std=c++20', '-O3', '-march=native', '-fno-math-errno', '-ffp-contract=fast', '-pthread', *win, '-I', s, f, '-o', film], s)
     B = bolumler(kare, max(1, (os.cpu_count() or 2) - 2)); dos = [g / f'p{i}.mp4' for i in range(len(B))]
     paralel([[film, en, boy, a, n, '|', 'ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{en}x{boy}', '-framerate', fps, '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
